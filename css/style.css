@@ -1019,3 +1019,19 @@ footer {
     }
 
 }
+
+@media screen and (max-width: 380px) {
+
+    .member-card {
+        flex-direction: column;
+    }
+
+    .student-photo {
+        width: 130px;
+    }
+
+    .members-tabs {
+        gap: 14px;
+    }
+
+}
