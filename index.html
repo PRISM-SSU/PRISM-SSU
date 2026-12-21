@@ -1,444 +1,206 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
-
     <title>PRISM Lab | Soongsil University</title>
 
     <!-- Google Fonts -->
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
     <link rel="preconnect"
           href="https://fonts.gstatic.com"
           crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
           rel="stylesheet">
 
     <!-- Pretendard -->
-
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 
     <!-- CSS -->
-
-    <link rel="stylesheet" href="css/style.css?v=3">
-
-    <!-- JavaScript -->
-
-    <script src="js/script.js?v=3" defer></script>
-
+    <link rel="stylesheet" href="css/common.css?v=1">
+    <link rel="stylesheet" href="css/home.css?v=1">
+    <script src="js/common.js?v=1" defer></script>
+    <script src="js/home.js?v=1" defer></script>
 </head>
-
-
-<body>
-
-    <!-- ========================================
-         01. HEADER
-    ========================================= -->
-
-    <header class="header">
-
-        <div class="nav-container">
-
-            <!-- Logo -->
-
-            <a href="./" class="logo">
-
-                <img src="logo.webp"
-                     alt="PRISM Lab">
-
-            </a>
-
-
-            <!-- Mobile Menu Button -->
-
-            <button class="menu-toggle"
-                    aria-label="Open navigation"
-                    aria-controls="main-nav"
-                    aria-expanded="false">
-
-                <span></span>
-                <span></span>
-                <span></span>
-
-            </button>
-
-
-            <!-- Navigation -->
-
-            <nav class="navigation" id="main-nav">
-
-                <a href="./"
-                   class="nav-link active"
-                   aria-current="page">
-
-                    Home
-
-                </a>
-
-
-                <!-- Members Dropdown -->
-
-                <div class="dropdown">
-
-                    <button class="nav-link dropdown-toggle"
-                            aria-expanded="false"
-                            aria-controls="members-menu">
-
-                        Members
-                        <span class="dropdown-arrow"></span>
-
-                    </button>
-
-                    <div class="dropdown-menu" id="members-menu">
-
-                        <a href="members/professor.html">
-
-                            Professor
-
-                        </a>
-
-                        <a href="members/current.html">
-
-                            Current Members
-
-                        </a>
-
-                        <a href="members/alumni.html">
-
-                            Alumni
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <a href="#research" class="nav-link">
-                    Research
-                </a>
-
-                <a href="https://sites.google.com/view/ssu-prism/projects"
-                   class="nav-link">
-                    Projects
-                </a>
-
-                <a href="https://sites.google.com/view/ssu-prism/publications"
-                   class="nav-link">
-                    Publications
-                </a>
-
-                <a href="#news" class="nav-link">
-                    News
-                </a>
-
-                <a href="https://sites.google.com/view/ssu-prism/gallery"
-                   class="nav-link">
-                    Gallery
-                </a>
-
-                <a href="#contact" class="nav-link">
-                    Contact
-                </a>
-
-            </nav>
-
-        </div>
-
+<body data-page="home">
+    <header class="header" id="shared-header">
+        <a href="index.html">PRISM Lab</a>
     </header>
-
 
     <!-- ========================================
          02. INTRO
     ========================================= -->
-
     <section id="intro">
-
         <canvas id="network" aria-hidden="true"></canvas>
-
         <div class="intro-content">
-
             <p class="intro-subtitle">
-
                 SOONGSIL UNIVERSITY
-
             </p>
-
             <h1>
-
                 Welcome to <span>PRISM Lab<b>.</b></span>
-
             </h1>
-
         </div>
-
     </section>
-
 
     <!-- ========================================
          03. MAIN CONTENT
     ========================================= -->
-
     <main>
 
-
         <!-- About PRISM -->
-
         <section class="about section-container">
-
             <div class="about-text">
-
                 <p class="section-label">
-
                     ABOUT PRISM
-
                 </p>
-
                 <h2>
-
                     Process Integration &<br>
                     Systems Modeling Laboratory
-
                 </h2>
-
                 <p class="description">
-
                     PRISM Lab develops physics-based models,
                     process evaluation methods, optimization
                     algorithms, and machine learning approaches
                     for sustainable chemical and energy systems.
-
                 </p>
-
                 <p class="description">
-
                     We combine process simulation with artificial
                     intelligence to improve process performance
                     and investigate how emerging chemical and
                     biological processes can operate at industrial scale.
-
                 </p>
-
             </div>
-
 
             <!-- Laboratory Logo -->
-
             <div class="about-logo">
-
                 <img src="logo-full.webp"
                      alt="Process Integration and Systems Modeling Laboratory">
-
             </div>
-
         </section>
-
 
         <!-- ========================================
              04. POSITIONS AVAILABLE
         ========================================= -->
-
         <section class="positions section-container">
-
             <div class="positions-box">
-
                 <div>
-
                     <h3>
-
                         Positions Available
-
                     </h3>
-
                     <p lang="ko">
-
                         PRISM 연구실에서 함께 연구할 대학원생 및
                         학부연구생을 모집합니다.
-
                     </p>
-
                 </div>
-
                 <a href="mailto:howoun@ssu.ac.kr"
                    class="contact-button">
-
                     Contact Us
-
                     <span>↗</span>
-
                 </a>
-
             </div>
-
         </section>
-
 
         <!-- ========================================
              05. RESEARCH
         ========================================= -->
-
         <section id="research"
                  class="research section-container">
-
             <div class="section-header">
-
                 <h2 class="section-title">
-
                     Research
-
                 </h2>
-
-                <a href="https://sites.google.com/view/ssu-prism/research"
+                <a data-research-link href="https://sites.google.com/view/ssu-prism/research"
                    class="more-link">
-
                     See Full Research Scope ↗
-
                 </a>
-
             </div>
-
-
             <div class="research-grid">
 
-
                 <!-- Research 01 -->
-
                 <article class="research-card">
-
                     <div class="research-graphic graphic-one">
-
                         <svg viewBox="0 0 320 180"
                              aria-hidden="true">
-
                             <g fill="none"
                                stroke="currentColor"
                                stroke-width="1.5">
-
                                 <rect x="55" y="65"
                                       width="45" height="60"
                                       rx="6"/>
-
                                 <rect x="140" y="30"
                                       width="40" height="120"
                                       rx="15"/>
-
                                 <rect x="225" y="65"
                                       width="45" height="60"
                                       rx="6"/>
-
                                 <path d="M15 95 H55
                                          M100 95 H140
                                          M180 95 H225
                                          M270 95 H305"/>
-
                                 <path d="M160 30 V15 H77 V65"/>
-
                                 <path d="M160 150 V165 H248 V125"/>
-
                                 <path d="M140 60 H180
                                          M140 80 H180
                                          M140 100 H180
                                          M140 120 H180"/>
-
                             </g>
-
                         </svg>
-
                     </div>
-
                     <div class="research-info">
-
                         <span>01</span>
-
                         <h3>Process Modeling</h3>
-
                     </div>
-
                 </article>
 
-
                 <!-- Research 02 -->
-
                 <article class="research-card">
-
                     <div class="research-graphic graphic-two">
-
                         <svg viewBox="0 0 320 180"
                              aria-hidden="true">
-
                             <g fill="none"
                                stroke="currentColor"
                                stroke-width="1.4"
                                transform="rotate(-25 160 90)">
-
                                 <ellipse cx="160" cy="90"
                                          rx="125" ry="65"/>
-
                                 <ellipse cx="160" cy="90"
                                          rx="105" ry="54"/>
-
                                 <ellipse cx="160" cy="90"
                                          rx="85" ry="43"/>
-
                                 <ellipse cx="160" cy="90"
                                          rx="65" ry="32"/>
-
                                 <ellipse cx="160" cy="90"
                                          rx="45" ry="21"/>
-
                                 <ellipse cx="160" cy="90"
                                          rx="25" ry="10"/>
-
                             </g>
-
                             <path d="M55 34 L120 135
                                      L195 60 L160 90"
                                   fill="none"
                                   stroke="#40B8B5"
                                   stroke-width="2.5"/>
-
                             <circle cx="160" cy="90"
                                     r="5"
                                     fill="#40B8B5"/>
-
                         </svg>
-
                     </div>
-
                     <div class="research-info">
-
                         <span>02</span>
-
                         <h3>Optimization &amp; ML</h3>
-
                         </p>
-
                     </div>
-
                 </article>
 
-
                 <!-- Research 03 -->
-
                 <article class="research-card">
-
                     <div class="research-graphic graphic-three">
-
                         <svg viewBox="0 0 320 180"
                              aria-hidden="true">
-
                             <g stroke="currentColor"
                                stroke-width="1.2"
                                opacity="0.65">
-
                                 <path d="M65 50 L160 25
                                          M65 50 L160 90
                                          M65 50 L160 155
@@ -451,204 +213,89 @@
                                          M160 90 L255 130
                                          M160 155 L255 50
                                          M160 155 L255 130"/>
-
                             </g>
-
                             <g fill="currentColor">
-
                                 <circle cx="65" cy="50" r="8"/>
                                 <circle cx="65" cy="130" r="8"/>
-
                                 <circle cx="160" cy="25" r="8"/>
                                 <circle cx="160" cy="90" r="8"/>
                                 <circle cx="160" cy="155" r="8"/>
-
                                 <circle cx="255" cy="50" r="8"/>
                                 <circle cx="255" cy="130" r="8"/>
-
                             </g>
-
                         </svg>
-
                     </div>
-
                     <div class="research-info">
-
                         <span>03</span>
-
                         <h3>CCUS</h3>
-
                     </div>
-
                 </article>
-
             </div>
-
         </section>
-
 
         <!-- ========================================
              06. RECENT NEWS
         ========================================= -->
-
         <section id="news"
                  class="news section-container">
-
             <div class="section-header">
-
                 <h2 class="section-title">
-
                     Recent News
-
                 </h2>
-
                 <a href="https://sites.google.com/view/ssu-prism/home"
                    class="more-link">
-
                     View All News ↗
-
                 </a>
-
             </div>
-
-
             <div class="news-list">
-
                 <article class="news-item">
-
                     <time datetime="2026-10">
                         2026.10
                     </time>
-
                     <p lang="ko">
-
                         서해민 석사과정생, 한국화학공학회(KIChE)
                         우수 포스터 발표상 수상
-
                     </p>
-
                 </article>
-
                 <article class="news-item">
-
                     <time datetime="2026-09">
                         2026.09
                     </time>
-
                     <p lang="ko">
-
                         김하연, 박성찬 학생이 PRISM 연구실에
                         학부연구생으로 합류했습니다.
-
                     </p>
-
                 </article>
-
                 <article class="news-item">
-
                     <time datetime="2026-06">
                         2026.06
                     </time>
-
                     <p lang="ko">
-
                         나지환 학생이 PRISM 연구실에
                         학부연구생으로 합류했습니다.
-
                     </p>
-
                 </article>
-
                 <article class="news-item">
-
                     <time datetime="2026-03">
                         2026.03
                     </time>
-
                     <p lang="ko">
-
                         이원준, 서해민 학생이 PRISM 연구실에
                         석사과정으로 합류했습니다.
-
                     </p>
-
                 </article>
-
                 <article class="news-item">
-
                     <time datetime="2026-03">
                         2026.03
                     </time>
-
                     <p lang="ko">
-
                         PRISM 연구실 및 홈페이지 개설
-
                     </p>
-
                 </article>
-
             </div>
-
         </section>
-
+    
     </main>
-
-
-    <!-- ========================================
-         07. FOOTER
-    ========================================= -->
-
-    <footer id="contact">
-
-        <div class="footer-container">
-
-            <div class="footer-left">
-
-                <h2>PRISM Lab<span>.</span></h2>
-
-                <p>
-
-                    Department of Chemical Engineering<br>
-                    Soongsil University
-
-                </p>
-
-            </div>
-
-            <div class="footer-right">
-
-                <h3>Contact</h3>
-
-                <p>Prof. Howoun Jung</p>
-
-                <p>
-
-                    Room 309, Research Building<br>
-                    369 Sangdo-ro, Dongjak-gu,<br>
-                    Seoul 06978, Republic of Korea
-
-                </p>
-
-                <a href="mailto:howoun@ssu.ac.kr">
-
-                    howoun@ssu.ac.kr
-
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="copyright">
-
-            © 2026 PRISM Lab. Soongsil University.
-            All rights reserved.
-
-        </div>
-
-    </footer>
-
+    <footer id="contact"></footer>
 </body>
-
 </html>
