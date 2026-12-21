@@ -181,7 +181,7 @@ const settings = {
     rows: 12,
 
     // 움직임 속도
-    speed: 1.5,
+    speed: 0.75,
 
     // 마우스 반응 범위
     mouseRadius: 110,
