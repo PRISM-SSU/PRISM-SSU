@@ -2,6 +2,25 @@
    01. NAVIGATION
 ======================================== */
 
+document.querySelectorAll(".profile-photo img")
+    .forEach(function (image) {
+
+        function hideMissingImage() {
+
+            image.hidden = true;
+
+        }
+
+        image.addEventListener("error", hideMissingImage);
+
+        if (image.complete && image.naturalWidth === 0) {
+
+            hideMissingImage();
+
+        }
+
+    });
+
 const menuToggle = document.querySelector(".menu-toggle");
 
 const navigation = document.querySelector(".navigation");
@@ -152,7 +171,9 @@ const intro = document.getElementById("intro");
 
 const canvas = document.getElementById("network");
 
-const ctx = canvas.getContext("2d");
+if (intro && canvas) {
+
+    const ctx = canvas.getContext("2d");
 
 const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
@@ -593,3 +614,5 @@ reducedMotion.addEventListener(
 resizeCanvas();
 
 updateAnimation();
+
+}
