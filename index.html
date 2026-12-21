@@ -1,21 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>PRISM Lab | Soongsil University</title>
 
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <h1>PRISM Lab</h1>
-    <p>Soongsil University</p>
+    <!-- ==============================
+         INTRO
+    =============================== -->
 
-    <button id="testButton">Click Me</button>
+    <section id="intro">
 
-    <script src="js/script.js"></script>
+        <!-- Animated Background -->
+        <canvas id="network"></canvas>
+
+        <!-- Welcome Text -->
+        <div class="intro-content">
+
+            <p class="intro-subtitle">
+                SOONGSIL UNIVERSITY
+            </p>
+
+            <h1>
+                Welcome to <span>PRISM Lab<b>.</b></span>
+            </h1>
+
+        </div>
+
+        <!-- Scroll Button -->
+        <a href="#home" class="scroll-button">
+
+            <span>Scroll to explore</span>
+
+            <div class="scroll-arrow"></div>
+
+        </a>
+
+    </section>
+
+
+    <!-- ==============================
+         HOME
+    =============================== -->
+
+    <main id="home">
+
+        <div class="home-content">
+
+            <p class="home-subtitle">
+                SOONGSIL UNIVERSITY
+            </p>
+
+            <h2>PRISM Lab<b>.</b></h2>
+
+            <p class="home-description">
+                Department of Chemical Engineering
+            </p>
+
+            <a href="#intro" class="back-button">
+                Back to Intro ↑
+            </a>
+
+        </div>
+
+    </main>
 
 </body>
+
 </html>
