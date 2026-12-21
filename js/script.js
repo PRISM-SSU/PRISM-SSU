@@ -1,5 +1,163 @@
 /* ========================================
-   01. NAVIGATION
+   00. COMMON HEADER & FOOTER
+======================================== */
+
+const headerPlaceholder =
+    document.getElementById("shared-header");
+
+const footerPlaceholder =
+    document.getElementById("shared-footer");
+
+
+if (headerPlaceholder) {
+
+    headerPlaceholder.innerHTML = `
+
+        <div class="nav-container">
+
+            <a href="../index.html" class="logo">
+
+                <img src="../logo.webp" alt="PRISM Lab">
+
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-controls="main-nav"
+                    aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <nav class="navigation" id="main-nav">
+
+                <a href="../index.html"
+                   class="nav-link">
+                    Home
+                </a>
+
+                <div class="dropdown">
+
+                    <button class="nav-link dropdown-toggle active"
+                            aria-expanded="false"
+                            aria-controls="members-menu">
+
+                        Members
+                        <span class="dropdown-arrow"></span>
+
+                    </button>
+
+                    <div class="dropdown-menu" id="members-menu">
+
+                        <a href="professor.html">
+                            Professor
+                        </a>
+
+                        <a href="current.html">
+                            Current Members
+                        </a>
+
+                        <a href="alumni.html">
+                            Alumni
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <a href="../index.html#research"
+                   class="nav-link">
+                    Research
+                </a>
+
+                <a href="https://sites.google.com/view/ssu-prism/projects"
+                   class="nav-link">
+                    Projects
+                </a>
+
+                <a href="https://sites.google.com/view/ssu-prism/publications"
+                   class="nav-link">
+                    Publications
+                </a>
+
+                <a href="../index.html#news"
+                   class="nav-link">
+                    News
+                </a>
+
+                <a href="https://sites.google.com/view/ssu-prism/gallery"
+                   class="nav-link">
+                    Gallery
+                </a>
+
+                <a href="#contact"
+                   class="nav-link">
+                    Contact
+                </a>
+
+            </nav>
+
+        </div>
+
+    `;
+
+}
+
+
+if (footerPlaceholder) {
+
+    footerPlaceholder.innerHTML = `
+
+        <div class="footer-container" id="contact">
+
+            <div class="footer-left">
+
+                <h2>PRISM Lab<span>.</span></h2>
+
+                <p>
+                    Department of Chemical Engineering<br>
+                    Soongsil University
+                </p>
+
+            </div>
+
+            <div class="footer-right">
+
+                <h3>Contact</h3>
+
+                <p>Prof. Howoun Jung</p>
+
+                <p>
+                    Room 309, Research Building<br>
+                    369 Sangdo-ro, Dongjak-gu,<br>
+                    Seoul 06978, Republic of Korea
+                </p>
+
+                <a href="mailto:howoun@ssu.ac.kr">
+                    howoun@ssu.ac.kr
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © ${new Date().getFullYear()} PRISM Lab.
+            Soongsil University. All rights reserved.
+
+        </div>
+
+    `;
+
+}
+
+
+/* ========================================
+   PROFILE IMAGE FALLBACK
 ======================================== */
 
 document.querySelectorAll(".profile-photo img")
@@ -20,6 +178,10 @@ document.querySelectorAll(".profile-photo img")
         }
 
     });
+
+/* ========================================
+   01. NAVIGATION
+======================================== */
 
 const menuToggle = document.querySelector(".menu-toggle");
 
