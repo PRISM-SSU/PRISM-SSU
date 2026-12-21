@@ -1,5 +1,151 @@
 /* ========================================
-   01. CANVAS SETTINGS
+   01. NAVIGATION
+======================================== */
+
+const menuToggle = document.querySelector(".menu-toggle");
+
+const navigation = document.querySelector(".navigation");
+
+const dropdown = document.querySelector(".dropdown");
+
+const dropdownToggle = document.querySelector(".dropdown-toggle");
+
+const desktop = window.matchMedia("(min-width: 1101px)");
+
+
+function setDropdown(open) {
+
+    dropdown.classList.toggle("open", open);
+
+    dropdownToggle.setAttribute(
+        "aria-expanded",
+        String(open)
+    );
+
+}
+
+
+function closeNavigation() {
+
+    navigation.classList.remove("open");
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        "false"
+    );
+
+    setDropdown(false);
+
+}
+
+
+/* Mobile Menu */
+
+menuToggle.addEventListener("click", function () {
+
+    const open = navigation.classList.toggle("open");
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        String(open)
+    );
+
+    if (!open) {
+        setDropdown(false);
+    }
+
+});
+
+
+/* Members Dropdown */
+
+dropdownToggle.addEventListener("click", function () {
+
+    setDropdown(
+        !dropdown.classList.contains("open")
+    );
+
+});
+
+
+dropdown.addEventListener("mouseenter", function () {
+
+    if (desktop.matches) {
+        setDropdown(true);
+    }
+
+});
+
+
+dropdown.addEventListener("mouseleave", function () {
+
+    if (
+        desktop.matches &&
+        !dropdown.contains(document.activeElement)
+    ) {
+        setDropdown(false);
+    }
+
+});
+
+
+dropdown.addEventListener("focusout", function (event) {
+
+    if (!dropdown.contains(event.relatedTarget)) {
+        setDropdown(false);
+    }
+
+});
+
+
+/* Close Menu */
+
+document.addEventListener("click", function (event) {
+
+    if (!dropdown.contains(event.target)) {
+        setDropdown(false);
+    }
+
+    if (!event.target.closest(".header")) {
+        closeNavigation();
+    }
+
+});
+
+
+document.addEventListener("keydown", function (event) {
+
+    if (event.key === "Escape") {
+
+        if (dropdown.classList.contains("open")) {
+
+            setDropdown(false);
+            dropdownToggle.focus();
+
+        } else if (navigation.classList.contains("open")) {
+
+            closeNavigation();
+            menuToggle.focus();
+
+        }
+
+    }
+
+});
+
+
+navigation.querySelectorAll("a").forEach(function (link) {
+
+    link.addEventListener("click", closeNavigation);
+
+});
+
+
+desktop.addEventListener("change", closeNavigation);
+
+
+/* ========================================
+   02. CANVAS SETTINGS
 ======================================== */
 
 const intro = document.getElementById("intro");
@@ -19,36 +165,41 @@ let time = 0;
 let lastTime = 0;
 let animationFrame;
 
+let isVisible = true;
+
 
 /* ========================================
-   02. GRAPHIC SETTINGS
+   03. GRAPHIC SETTINGS
 ======================================== */
 
 const settings = {
 
     // 입자 사이의 가로 간격
-    particleSpacing: 42,
+    particleSpacing: 40,
 
     // 입자 세로 개수
-    rows: 17,
+    rows: 12,
 
     // 움직임 속도
-    speed: 1,
+    speed: 0.45,
 
     // 마우스 반응 범위
-    mouseRadius: 135,
+    mouseRadius: 110,
 
     // 마우스 반응 강도
-    mouseStrength: 0.34,
+    mouseStrength: 0.18,
 
     // 연결선 두께
-    lineWidth: 0.75,
+    lineWidth: 0.7,
+
+    // 연결선 투명도
+    lineOpacity: 0.22,
 
     // 위쪽 그래픽 색상
-    topColor: "107, 162, 255",
+    topColor: "130, 185, 255",
 
     // 아래쪽 그래픽 색상
-    bottomColor: "83, 225, 226",
+    bottomColor: "95, 225, 220",
 
     // 최대 프레임
     maxFPS: 30
@@ -57,22 +208,27 @@ const settings = {
 
 
 /* ========================================
-   03. MOUSE POSITION
+   04. MOUSE INTERACTION
 ======================================== */
 
 const mouse = {
+
     x: -500,
     y: -500
+
 };
+
 
 intro.addEventListener("pointermove", function (event) {
 
     const rect = intro.getBoundingClientRect();
 
     mouse.x = event.clientX - rect.left;
+
     mouse.y = event.clientY - rect.top;
 
 });
+
 
 intro.addEventListener("pointerleave", function () {
 
@@ -83,12 +239,13 @@ intro.addEventListener("pointerleave", function () {
 
 
 /* ========================================
-   04. CANVAS RESIZE
+   05. CANVAS RESIZE
 ======================================== */
 
 function resizeCanvas() {
 
     width = intro.clientWidth;
+
     height = intro.clientHeight;
 
     const pixelRatio = Math.min(
@@ -97,6 +254,7 @@ function resizeCanvas() {
     );
 
     canvas.width = width * pixelRatio;
+
     canvas.height = height * pixelRatio;
 
     ctx.setTransform(
@@ -109,24 +267,23 @@ function resizeCanvas() {
     );
 
     drawNetwork();
-    updateAnimation();
 
 }
 
 
 /* ========================================
-   05. PARTICLE NETWORK
+   06. NETWORK GRAPHIC
 ======================================== */
 
 function drawNetwork() {
 
     ctx.clearRect(0, 0, width, height);
 
-    const columns = Math.ceil(
-        width / settings.particleSpacing
+    const columns = Math.max(
+        1,
+        Math.ceil(width / settings.particleSpacing)
     );
 
-    // 위쪽과 아래쪽 그래픽 생성
 
     for (const side of [-1, 1]) {
 
@@ -136,29 +293,39 @@ function drawNetwork() {
 
         let previousRow = [];
 
+
         for (let j = 0; j < settings.rows; j++) {
 
             const row = [];
 
             const v = j / (settings.rows - 1);
 
+
             for (let k = -2; k <= columns + 2; k++) {
 
                 const seed = k * 73 + j * 57;
 
                 const u = (
+
                     k
+
                     + 0.34 * Math.sin(seed)
-                    + 0.17 * Math.sin(time + seed)
+
+                    + 0.15 * Math.sin(time + seed)
+
                 ) / columns;
 
 
                 /* Wave Movement */
 
                 const phase =
-                    6 * u
+
+                    5.5 * u
+
                     + side * 0.52 * time
+
                     + v * 2.3;
+
 
                 let x = width * u;
 
@@ -166,44 +333,58 @@ function drawNetwork() {
 
                     0.5 + side * (
 
-                        0.35
+                        0.38
 
-                        + 0.26 * (v - 0.5)
+                        + 0.28 * (v - 0.5)
 
-                        + 0.105 * Math.sin(phase)
+                        + 0.095 * Math.sin(phase)
 
-                        + 0.04 * Math.cos(
-                            phase * 2 - v * 4 + time * 0.3
+                        + 0.035 * Math.cos(
+
+                            phase * 2
+                            - v * 4
+                            + time * 0.3
+
                         )
 
                     )
 
-                ) + 7 * Math.cos(seed);
+                ) + 5 * Math.cos(seed);
 
 
                 /* Mouse Interaction */
 
                 const dx = x - mouse.x;
+
                 const dy = y - mouse.y;
 
                 const distanceSquared = dx * dx + dy * dy;
 
                 const influence = Math.exp(
+
                     -distanceSquared /
-                    (settings.mouseRadius * settings.mouseRadius)
+
+                    (settings.mouseRadius ** 2)
+
                 );
 
                 x += dx * influence * settings.mouseStrength;
+
                 y += dy * influence * settings.mouseStrength;
 
 
                 /* Particle Opacity */
 
                 const alpha =
+
                     0.18
+
                     + 0.8 * Math.pow(
+
                         Math.sin(v * Math.PI),
+
                         2
+
                     );
 
 
@@ -221,6 +402,7 @@ function drawNetwork() {
 
                 ];
 
+
                 for (const point of neighbors) {
 
                     if (point) {
@@ -233,8 +415,13 @@ function drawNetwork() {
 
                 }
 
+
                 const lineOpacity =
-                    0.19 * alpha + 0.32 * influence;
+
+                    settings.lineOpacity * alpha
+
+                    + 0.2 * influence;
+
 
                 ctx.strokeStyle =
                     `rgba(${color}, ${lineOpacity})`;
@@ -247,11 +434,15 @@ function drawNetwork() {
                 /* Particle Size */
 
                 const radius =
-                    0.55
 
-                    + 1.45 * Math.pow(
+                    0.65
+
+                    + 1.2 * Math.pow(
+
                         Math.cos(seed * 1.32),
+
                         12
+
                     )
 
                     + influence;
@@ -260,13 +451,19 @@ function drawNetwork() {
                 /* Particle Drawing */
 
                 const particleOpacity =
+
                     alpha * (
-                        0.68
-                        + 0.3 * Math.sin(time + seed)
+
+                        0.7
+
+                        + 0.25 * Math.sin(time + seed)
+
                     );
+
 
                 ctx.fillStyle =
                     `rgba(${color}, ${particleOpacity})`;
+
 
                 ctx.beginPath();
 
@@ -281,11 +478,11 @@ function drawNetwork() {
                 ctx.fill();
 
 
-                /* Save Current Position */
-
                 row.push({
+
                     x: x,
                     y: y
+
                 });
 
             }
@@ -300,7 +497,7 @@ function drawNetwork() {
 
 
 /* ========================================
-   06. ANIMATION LOOP
+   07. ANIMATION LOOP
 ======================================== */
 
 function animate(currentTime) {
@@ -327,33 +524,6 @@ function animate(currentTime) {
 
 
 /* ========================================
-   07. SCROLL TRANSITION
-======================================== */
-
-function updateScroll() {
-
-    const scrollPosition = window.scrollY;
-
-    const introHeight = intro.offsetHeight;
-
-    const progress = Math.min(
-        scrollPosition / introHeight,
-        1
-    );
-
-    const opacity = reducedMotion.matches
-        ? 1
-        : Math.max(0, 1 - progress * 1.45);
-
-    intro.style.setProperty(
-        "--intro-opacity",
-        opacity
-    );
-
-}
-
-
-/* ========================================
    08. PERFORMANCE MANAGEMENT
 ======================================== */
 
@@ -361,16 +531,14 @@ function updateAnimation() {
 
     cancelAnimationFrame(animationFrame);
 
-    const introRect = intro.getBoundingClientRect();
-
-    const isVisible =
-        introRect.bottom > 0
-        && introRect.top < window.innerHeight;
-
     if (
+
         isVisible
+
         && !document.hidden
+
         && !reducedMotion.matches
+
     ) {
 
         animationFrame = requestAnimationFrame(animate);
@@ -380,18 +548,32 @@ function updateAnimation() {
 }
 
 
+/* Stop animation outside viewport */
+
+const observer = new IntersectionObserver(
+
+    function (entries) {
+
+        isVisible = entries[0].isIntersecting;
+
+        updateAnimation();
+
+    },
+
+    {
+        threshold: 0
+    }
+
+);
+
+observer.observe(intro);
+
+
 /* ========================================
    09. EVENT LISTENERS
 ======================================== */
 
 window.addEventListener("resize", resizeCanvas);
-
-window.addEventListener("scroll", function () {
-
-    updateScroll();
-    updateAnimation();
-
-}, { passive: true });
 
 document.addEventListener(
     "visibilitychange",
@@ -410,4 +592,4 @@ reducedMotion.addEventListener(
 
 resizeCanvas();
 
-updateScroll();
+updateAnimation();
