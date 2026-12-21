@@ -612,10 +612,6 @@ img {
     transition: transform 0.5s ease;
 }
 
-.research-card:hover svg {
-    transform: scale(1.07);
-}
-
 .research-info {
     padding: 20px 0;
     text-align: center;
