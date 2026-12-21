@@ -1,24 +1,394 @@
+/* ========================================
+   01. GLOBAL DESIGN SYSTEM
+======================================== */
+
+:root {
+
+    /* Brand Colors */
+    --primary: #0C2852;
+    --secondary: #456DB7;
+    --accent: #40B8B5;
+
+    /* Background Colors */
+    --intro-background: #081426;
+    --background: #FFFFFF;
+    --sub-background: #F8FAFC;
+
+    /* Text Colors */
+    --text: #1E293B;
+    --text-muted: #64748B;
+
+    /* Border */
+    --border: #E2E8F0;
+
+    /* Typography */
+    --font-heading: 'Manrope', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-korean: 'Pretendard', sans-serif;
+
+}
+
+
+/* ========================================
+   02. BASIC SETTINGS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #111d32;
-    color: white;
-    font-family: Arial, sans-serif;
+    font-family: var(--font-body);
+    background-color: var(--background);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ========================================
+   03. INTRO BACKGROUND
+======================================== */
+
+#intro {
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 90% 90%,
+            #07344A 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 0% 0%,
+            #112D58 0%,
+            transparent 60%
+        ),
+        var(--intro-background);
+}
+
+
+/* Animated Canvas */
+
+#network {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: 0;
+
+    opacity: var(--intro-opacity, 1);
+}
+
+
+/* ========================================
+   04. INTRO TYPOGRAPHY
+======================================== */
+
+.intro-content {
+    position: relative;
+    z-index: 1;
+
     text-align: center;
-    padding: 100px 20px;
+
+    pointer-events: none;
+
+    opacity: var(--intro-opacity, 1);
 }
 
-h1 {
-    font-size: 80px;
+
+/* Soongsil University */
+
+.intro-subtitle {
+    font-family: var(--font-heading);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 5px;
+
+    color: #BCE7F3;
+
+    margin-bottom: 24px;
+
+    animation: fadeInUp 1.2s ease-out both;
 }
 
-p {
-    font-size: 24px;
-    color: #a8efd2;
+
+/* Welcome to PRISM Lab. */
+
+.intro-content h1 {
+    font-family: var(--font-heading);
+
+    font-size: clamp(48px, 6.4vw, 108px);
+    font-weight: 800;
+
+    line-height: 1.15;
+    letter-spacing: -0.055em;
+
+    color: #FFFFFF;
+
+    animation: fadeInUp 1.2s ease-out 0.3s both;
 }
 
-button {
-    padding: 15px 30px;
-    background-color: #a8efd2;
-    border: none;
-    border-radius: 10px;
+.intro-content h1 span {
+    white-space: nowrap;
+}
+
+.intro-content h1 b {
+    color: var(--accent);
+}
+
+
+/* ========================================
+   05. SCROLL BUTTON
+======================================== */
+
+.scroll-button {
+    position: absolute;
+
+    bottom: 5%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 12px;
+
+    color: #FFFFFF;
+
     cursor: pointer;
+
+    transition: color 0.3s ease;
+}
+
+.scroll-button span {
+    font-family: var(--font-heading);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+}
+
+.scroll-button:hover {
+    color: var(--accent);
+}
+
+
+/* Down Arrow */
+
+.scroll-arrow {
+    width: 13px;
+    height: 13px;
+
+    border-right: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+
+    transform: rotate(45deg);
+
+    animation: arrowBounce 2s ease-in-out infinite;
+}
+
+
+/* ========================================
+   06. ANIMATIONS
+======================================== */
+
+/* Text Fade-in */
+
+@keyframes fadeInUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Scroll Arrow Animation */
+
+@keyframes arrowBounce {
+
+    0%, 100% {
+        transform: translateY(0) rotate(45deg);
+    }
+
+    50% {
+        transform: translateY(10px) rotate(45deg);
+    }
+
+}
+
+
+/* ========================================
+   07. HOME — TEMPORARY
+======================================== */
+
+#home {
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--background);
+}
+
+.home-content {
+    text-align: center;
+}
+
+.home-subtitle {
+    font-family: var(--font-heading);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 5px;
+
+    color: var(--secondary);
+
+    margin-bottom: 20px;
+}
+
+.home-content h2 {
+    font-family: var(--font-heading);
+
+    font-size: clamp(48px, 6vw, 90px);
+    font-weight: 800;
+
+    letter-spacing: -0.055em;
+
+    color: var(--primary);
+
+    margin-bottom: 20px;
+}
+
+.home-content h2 b {
+    color: var(--accent);
+}
+
+.home-description {
+    font-size: 18px;
+
+    color: var(--text-muted);
+
+    margin-bottom: 50px;
+}
+
+.back-button {
+    font-family: var(--font-heading);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: var(--secondary);
+
+    transition: color 0.3s ease;
+}
+
+.back-button:hover {
+    color: var(--primary);
+}
+
+
+/* ========================================
+   08. MOBILE RESPONSIVE
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    .intro-content {
+        padding: 0 20px;
+    }
+
+    .intro-content h1 {
+        font-size: 11vw;
+        line-height: 1.2;
+    }
+
+    .intro-content h1 span {
+        display: block;
+    }
+
+    .intro-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .scroll-button span {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .home-content {
+        padding: 0 20px;
+    }
+
+    .home-description {
+        font-size: 15px;
+    }
+
+}
+
+
+/* ========================================
+   09. REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        animation: none !important;
+    }
+
 }
