@@ -55,12 +55,13 @@
 html:has(.research-detail[open]) { overflow: hidden; }
 .research-detail {
     margin: auto;
-    width: min(1000px,92vw);
+    width: min(var(--popup-width, 1000px), 92vw);
     max-height: 88vh;
     max-height: 88dvh;
     border: none;
     padding: 0;
     color: var(--primary);
+    overflow-y: auto;
     overscroll-behavior: contain;
 }
 .research-detail::backdrop { background: rgba(5,22,48,.63); }
@@ -69,6 +70,7 @@ html:has(.research-detail[open]) { overflow: hidden; }
     from { opacity: 0; transform: translateY(10px); }
 }
 .detail-head {
+    z-index: 1;
     position: sticky;
     top: 0;
     display: flex;
@@ -90,7 +92,7 @@ html:has(.research-detail[open]) { overflow: hidden; }
 }
 .detail-columns {
     display: grid;
-    grid-template-columns: 1fr 1.1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
     align-items: start;
     gap: 4%;
 }
@@ -125,3 +127,15 @@ html:has(.research-detail[open]) { overflow: hidden; }
     .topic-label { min-height: 0; }
 }
 
+/* Bilingual content */
+.detail-text { overflow-wrap: anywhere; }
+.detail-text strong { color: var(--primary); font-weight: 700; }
+.detail-text .associated-member {
+    margin-top: 12px;
+    color: #08736F;
+    font-weight: 600;
+    line-height: 1.6;
+}
+@media (min-width: 721px) and (min-height: 620px) {
+    .detail-art { position: sticky; top: 100px; }
+}
