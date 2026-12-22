@@ -57,7 +57,7 @@ document.getElementById("shared-header").innerHTML = `
                     News
                 </a>
                 <a href="${base}gallery.html" data-nav="gallery" class="nav-link">Gallery</a>
-                <a href="#contact" class="nav-link">
+                <a href="${base}contact.html" data-nav="contact" class="nav-link">
                     Contact
                 </a>
             </nav>
