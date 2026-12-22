@@ -1,1 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery | PRISM Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link rel="stylesheet" href="css/common.css?v=1">
+    <link rel="stylesheet" href="css/gallery.css?v=1">
+    <script src="js/common.js?v=6" defer></script>
+    <script src="js/gallery.js?v=1" defer></script>
+</head>
+<body data-page="gallery">
+    <header class="header" id="shared-header">
+        <a href="index.html">PRISM Lab</a>
+    </header>
+
+    <main class="section-container gallery-page">
+        <div class="page-heading"><h1>Gallery</h1></div>
+        <div id="gallery-archive"></div>
+    </main>
+
+    <dialog id="gallery-viewer" aria-label="Gallery photo">
+        <button class="gallery-close" type="button" aria-label="Close photo">×</button>
+        <img alt="">
+        <p lang="ko" aria-live="polite"></p>
+    </dialog>
+
+    <footer id="contact"></footer>
+</body>
+</html>
 
