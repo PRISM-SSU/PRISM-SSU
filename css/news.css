@@ -1,1 +1,95 @@
+.news-page { padding-bottom: 96px; }
+.news-page .page-heading { padding-block: 58px 48px; }
+.news-year + .news-year { margin-top: 56px; }
+.news-year h2 {
+    color: var(--primary);
+    font: 700 28px/1.25 var(--font-heading);
+    letter-spacing: -.03em;
+    padding-left: 18px;
+    border-left: 4px solid var(--accent);
+    margin-bottom: 16px;
+}
+.news-entry {
+    padding: 25px 4px;
+    border-top: 1px solid var(--border);
+}
+.news-entry:last-child { border-bottom: 1px solid var(--border); }
+.news-meta {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 9px;
+}
+.news-date {
+    font: 700 16px/1.5 var(--font-heading);
+    color: #08736f;
+    font-variant-numeric: tabular-nums;
+}
+.news-label {
+    padding: 3px 9px;
+    border-radius: 5px;
+    background: #f1f5f9;
+    color: #526276;
+    font: 500 13px/1.45 var(--font-body);
+}
+.news-body {
+    font: 400 17px/1.75 Pretendard, sans-serif;
+    color: var(--text);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+.news-body strong { font-weight: 700; }
+.news-photo[hidden] { display: none; }
+.news-photo {
+    display: block;
+    margin-top: 16px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: white;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+.news-photo:hover { border-color: var(--accent); }
+.news-photo img {
+    display: block;
+    max-width: min(72vw, 340px);
+    max-height: 210px;
+    width: auto;
+    height: auto;
+}
+html:has(#news-viewer[open]) { overflow: hidden; }
+#news-viewer {
+    margin: auto;
+    border: 0;
+    background: transparent;
+    max-width: 94vw;
+    max-height: 95dvh;
+}
+#news-viewer::backdrop { background: rgba(6, 20, 42, .82); }
+#news-viewer button {
+    display: block;
+    margin: 0 0 8px auto;
+    background: white;
+    border-radius: 50%;
+    border: 0;
+    color: var(--primary);
+    font-size: 28px;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+}
+#news-viewer img {
+    display: block;
+    width: 92vw;
+    height: calc(92dvh - 50px);
+    object-fit: contain;
+    cursor: zoom-out;
+}
+@media (max-width: 700px) {
+    .news-page { padding-bottom: 64px; }
+    .news-page .page-heading { padding-block: 38px 32px; }
+    .news-year h2 { font-size: 23px; padding-left: 12px; }
+    .news-entry { padding: 20px 0; }
+    .news-body { font-size: 16px; }
+}
 
