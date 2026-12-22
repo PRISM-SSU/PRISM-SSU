@@ -47,13 +47,13 @@
        02. GOOGLE MAPS SETTINGS
     ======================================== */
 
-    const mapData = {
+        const mapData = {
 
         /* Office - 연구관 309호 */
 
         "숭실대학교 연구관": {
 
-            embed: "https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357ca2012d5c39cf%3A0xd6fbaeb0dbbca931!2z7ISc7Jq47Yq567OE7IucIEZYVzUrSE04!5e0!3m2!1sko!2skr!4v1797937500651!5m2!1sko!2skr",
+            embed: "https://www.google.com/maps?q=37.4964125,126.959203125&z=18&output=embed",
 
             link: "https://maps.app.goo.gl/xfwSMFSYz9Hm5SWy7"
 
@@ -64,7 +64,7 @@
 
         "숭실대학교 형남공학관": {
 
-            embed: "https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357ca2012d5c39cf%3A0xd0af6b9bad388be4!2z7ISc7Jq47Yq567OE7IucIEZYVzQrOEgz!5e0!3m2!1sko!2skr!4v1797937548429!5m2!1sko!2skr",
+            embed: "https://www.google.com/maps?q=37.4957625,126.956421875&z=18&output=embed",
 
             link: "https://maps.app.goo.gl/L1hmmrH7nQS8Bfkb6"
 
