@@ -1,73 +1,116 @@
-.publications-page {
-    padding-bottom: 104px;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Publications | PRISM Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link rel="stylesheet" href="css/common.css?v=1">
+    <link rel="stylesheet" href="css/publications.css?v=1">
+    <script src="js/common.js?v=4" defer></script>
+</head>
+<body data-page="publications">
+    <header class="header" id="shared-header">
+        <a href="index.html">PRISM Lab</a>
+    </header>
 
-.publications-page .page-heading {
-    padding-block: 58px 48px;
-}
+    <main class="section-container publications-page">
+        <div class="page-heading"><h1>Publications</h1></div>
 
-.publication-group + .publication-group {
-    margin-top: 56px;
-}
+        <section class="publication-group">
+            <h2>2026</h2>
+            <ul class="publication-list" role="list">
+                <li>
+                    <span class="publication-number">[14]</span>
+                    <p>Jiyeon Baek, Yeongbae Jeon, Seunga Lee, Ahee Choi, Joonmok Shim, Kyungho Lee, <strong>Howoun Jung</strong>, Sun Hyung Kim, Churl Hee Cho*, Hyung Chul Yoon*, Yun Jeong Hwang*, Jae Hyung Kim*, Bipolar Palladium Membrane Enabling Crossover‐Free Selective Proton Transport, <em>Advanced Science</em>, e76415, 2026.</p>
+                </li>
+            </ul>
+        </section>
 
-.publication-group h2 {
-    color: var(--primary);
-    font: 700 28px/1.25 var(--font-heading);
-    letter-spacing: -.03em;
-    border-left: 4px solid var(--accent);
-    padding-left: 18px;
-    margin-bottom: 16px;
-}
+        <section class="publication-group">
+            <h2>2025</h2>
+            <ul class="publication-list" role="list">
+                <li>
+                    <span class="publication-number">[13]</span>
+                    <p>Yunsung Lim, Woohyun Jeong, <strong>Howoun Jung</strong>, Hye Leen Choi, Tae-Hyun Bae, Jay H Lee*, Jihan Kim*, Tuning Pore Chemistry of Metal–Organic Frameworks Using Anionic Pillars for Humid-Tolerant CO2 Capture, <em>Chemistry of Materials</em>, 37(21), 8797-8808, 2026.</p>
+                </li>
 
-.publication-list {
-    list-style: none;
-    border-top: 1px solid var(--border);
-    padding-top: 22px;
-    display: grid;
-    gap: 20px;
-}
+                <li>
+                    <span class="publication-number">[12]</span>
+                    <p>Doheon Lee, Sun Hyung Kim, Jae Hyung Kim, Joonmok Shim, Hee-Tae Beum, <strong>Howoun Jung</strong>, Hyung Chul Yoon*, Kyubock Lee*, Kyungho Lee*, Mechanistically designed pH buffer-integrated Fe2+-EDTA system for long-term simultaneous removal of NO and SO2 at ambient conditions, <em>Chemical Engineering Journal</em>, 524, 169491, 2025.</p>
+                </li>
 
-.publication-list li {
-    display: grid;
-    grid-template-columns: 2.1em minmax(0, 1fr);
-    gap: 16px;
-    font: 400 16px/1.8 var(--font-body);
-    color: var(--text);
-    overflow-wrap: anywhere;
-}
+                <li>
+                    <span class="publication-number">[11]</span>
+                    <p>Haroon Ur Rasheed, Joonmok Shim, Jae Hyung Kim, Kyungho Lee, Sun Hyung Kim, <strong>Howoun Jung</strong>, Hyung Chul Yoon*, Enhanced electrochemical nitric oxide reduction to ammonia via boron-doped carbon catalysts and gas diffusion electrodes, <em>Electrochimica Acta</em>, 530, 146412, 2025.</p>
+                </li>
 
-.publication-number {
-    color: var(--text-muted);
-    font-variant-numeric: tabular-nums;
-    text-align: right;
-}
+                <li>
+                    <span class="publication-number">[10]</span>
+                    <p><strong>Howoun Jung</strong>, Kyunam Kim, Jinhong Jeong, Aqil Jamal, Dong-Yeun Koh*, Jay H Lee*, Exploring the impact of hourly variability of air condition on the efficiency of direct air capture, <em>Chemical Engineering Journal</em>, 508, 160840, 2025.</p>
+                </li>
+            </ul>
+        </section>
 
-.publication-list strong {
-    font-weight: 700;
-}
+        <section class="publication-group">
+            <h2>2024</h2>
+            <ul class="publication-list" role="list">
+                <li>
+                    <span class="publication-number">[9]</span>
+                    <p><strong>Howoun Jung</strong>, Nohjin Park, Jay H Lee*, Optimizing economic feasibility of CO2 capture processes with rotating packed bed (RPB): Strategies for scale and modularization, <em>Journal of Cleaner Production</em>, 479, 143998, 2024.</p>
+                </li>
 
-.publication-list em {
-    font-style: italic;
-}
+                <li>
+                    <span class="publication-number">[8]</span>
+                    <p>Wonsuk Chung, Jukbin Kim, <strong>Howoun Jung</strong>, Jay H Lee*, Hybrid modeling of vacuum swing adsorption carbon capture process for rapid process-level evaluation of adsorbents, <em>Chemical Engineering Journal</em>, 495, 153664, 2024.</p>
+                </li>
 
-@media (max-width: 700px) {
-    .publications-page {
-        padding-bottom: 64px;
-    }
-    .publications-page .page-heading {
-        padding-block: 38px 32px;
-    }
-    .publication-group + .publication-group {
-        margin-top: 40px;
-    }
-    .publication-group h2 {
-        font-size: 23px;
-        padding-left: 12px;
-    }
-    .publication-list li {
-        font-size: 15px;
-        line-height: 1.7;
-        gap: 10px;
-    }
-}
+                <li>
+                    <span class="publication-number">[7]</span>
+                    <p><strong>Howoun Jung</strong>, Nohjin Park, Jay H Lee*, Evaluating the efficiency and cost-effectiveness of RPB-based CO2 capture: A comprehensive approach to simultaneous design and operating condition optimization, <em>Applied Energy</em>, 365, 123251, 2025.</p>
+                </li>
+            </ul>
+        </section>
 
+        <section class="publication-group">
+            <h2>~2023</h2>
+            <ul class="publication-list" role="list">
+                <li>
+                    <span class="publication-number">[6]</span>
+                    <p><strong>Howoun Jung</strong>, Jay H Lee*, Flexible operation of post-combustion CO2 capture process enabled by NARX-MPC using neural network, <em>Computers &amp; Chemical Engineering</em>, 179, 108447, 2023.</p>
+                </li>
+
+                <li>
+                    <span class="publication-number">[5]</span>
+                    <p><strong>Howoun Jung</strong>, Jay H Lee*, Nonlinear Model Predictive Control of Post-combustion CO2 Capture Process for Flexible Operation, <em>IFAC-PapersOnLine</em>, 55 (7), 435-440, 2022.</p>
+                </li>
+
+                <li>
+                    <span class="publication-number">[4]</span>
+                    <p><strong>Howoun Jung</strong>, Seongmin Heo*, Jay H Lee*, Model predictive control for amine-based CO2 capture process with advanced flash stripper, <em>Control Engineering Practice</em>, 114, 104885, 2021.</p>
+                </li>
+
+                <li>
+                    <span class="publication-number">[3]</span>
+                    <p>Dasom Im, <strong>Howoun Jung</strong>, Seongmin Heo*, Jay H Lee*, Modeling, simulation and optimization of the rotating packed bed (RPB) absorber and stripper for MEA-based carbon capture, <em>Computers &amp; Chemical Engineering</em>, 143, 107102, 2020.</p>
+                </li>
+
+                <li>
+                    <span class="publication-number">[2]</span>
+                    <p><strong>Howoun Jung</strong>, Dasom Im, Seongmin Heo, Boeun Kim, Jay H Lee*, Dynamic analysis and linear model predictive control for operational flexibility of post-combustion CO2 capture processes, <em>Computers &amp; Chemical Engineering</em>, 140, 106968, 2020.</p>
+                </li>
+
+                <li>
+                    <span class="publication-number">[1]</span>
+                    <p><strong>Howoun Jung</strong>, Dasom Im, Sun Hyung Kim, Jay H Lee*, Dynamic modeling and analysis of amine-based carbon capture systems, <em>IFAC-PapersOnLine</em>, 51(18), 91-96, 2018.</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="contact"></footer>
+</body>
+</html>
