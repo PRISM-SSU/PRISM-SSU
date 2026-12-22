@@ -1,1 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | PRISM Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link rel="stylesheet" href="css/common.css?v=1">
+    <link rel="stylesheet" href="css/projects.css?v=1">
+    <script src="js/common.js?v=3" defer></script>
+</head>
+<body data-page="projects">
+    <header class="header" id="shared-header">
+        <a href="index.html">PRISM Lab</a>
+    </header>
+
+    <main class="section-container projects-page">
+        <div class="page-heading"><h1>Projects</h1></div>
+
+        <!-- 01. Government / Research Institutes -->
+        <section class="project-group" aria-labelledby="government">
+            <div class="project-heading">
+                <div>
+                    <h2 id="government">Government / Research Institutes-Funded</h2>
+                    <p lang="ko">정부 및 연구기관 위탁과제</p>
+                </div>
+            </div>
+
+            <article class="project-row">
+                <div class="project-sponsor">
+                    <img src="images/projects/nrf.webp" alt="NRF"
+                         onerror="this.replaceWith(document.createTextNode(this.alt))">
+                </div>
+                <div class="project-info" lang="ko">
+                    <h3>차세대 바이오리파이너리를 위한 세포공장 구축</h3>
+                    <dl>
+                        <dt>사업명</dt><dd>석유대체 친환경 화학기술개발 사업</dd>
+                        <dt>과제기간</dt><dd>2026.04. – 2027.01.</dd>
+                        <dt>지원기관</dt><dd>한국연구재단 (NRF)</dd>
+                        <dt>참여형태</dt><dd>연구참여자</dd>
+                    </dl>
+                </div>
+            </article>
+        </section>
+
+        <!-- 02. Industry -->
+        <section class="project-group" aria-labelledby="industry">
+            <div class="project-heading">
+                <div>
+                    <h2 id="industry">Industry-Funded</h2>
+                    <p lang="ko">산업체 위탁과제</p>
+                </div>
+            </div>
+
+            <article class="project-row">
+                <div class="project-sponsor">
+                    <img src="images/projects/gs-enc.webp" alt="GS E&amp;C"
+                         onerror="this.replaceWith(document.createTextNode(this.alt))">
+                </div>
+                <div class="project-info" lang="ko">
+                    <h3>RPB 기반 최적 운전조건 도출 및 ACM 모델 검증</h3>
+                    <p class="project-translation" lang="en">Identification of Optimal Operating Conditions for an RPB-based Process and Validation of the ACM Model</p>
+                    <dl>
+                        <dt>과제기간</dt><dd>2026.04. – 2026.05. (연장: 2026.12.)</dd>
+                        <dt>지원기관</dt><dd>GS건설</dd>
+                        <dt>참여형태</dt><dd>연구책임자</dd>
+                    </dl>
+                </div>
+            </article>
+        </section>
+
+        <!-- Move the corresponding article here when a project ends, replacing the empty message. -->
+        <section class="project-group is-completed" aria-labelledby="completed-government">
+            <div class="project-heading">
+                <div><h2 id="completed-government">Completed (Government / Research Institutes-Funded)</h2></div>
+            </div>
+            <p class="project-empty">No completed projects yet.</p>
+        </section>
+
+        <section class="project-group is-completed" aria-labelledby="completed-industry">
+            <div class="project-heading">
+                <div><h2 id="completed-industry">Completed (Industry-Funded)</h2></div>
+            </div>
+            <p class="project-empty">No completed projects yet.</p>
+        </section>
+    </main>
+
+    <footer id="contact"></footer>
+</body>
+</html>
 
