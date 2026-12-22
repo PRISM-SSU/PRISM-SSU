@@ -1,8 +1,7 @@
 // 공통 메뉴와 하단 연락처. 프로젝트 하위 경로와 로컬 파일 모두 지원.
 const base = new URL("../", document.currentScript.src).href;
 const page = document.body.dataset.page;
-// 새 Research 페이지 배포 시 아래 한 줄을 const researchURL = base + "research.html"; 로 변경
-const researchURL = "https://sites.google.com/view/ssu-prism/research";
+const researchURL = base + "research.html";
 document.getElementById("shared-header").innerHTML = `
         <div class="nav-container">
 
