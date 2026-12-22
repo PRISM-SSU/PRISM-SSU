@@ -1,1 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | PRISM Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link rel="stylesheet" href="css/common.css?v=1">
+    <link rel="stylesheet" href="css/contact.css?v=1">
+    <script src="js/common.js?v=7" defer></script>
+    <script src="js/contact.js?v=1" defer></script>
+</head>
+<body data-page="contact">
+    <header class="header" id="shared-header">
+        <a href="index.html">PRISM Lab</a>
+    </header>
+
+    <main class="section-container contact-page">
+        <div class="page-heading"><h1>Contact</h1></div>
+        <section class="email-panel" aria-labelledby="email-title">
+            <h2 id="email-title">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+                Email
+            </h2>
+            <a id="contact-email" href="mailto:howoun@ssu.ac.kr">howoun@ssu.ac.kr</a>
+            <p>Prof. Howoun Jung</p>
+            <button id="copy-email" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>
+                <span aria-live="polite">Copy Email</span>
+            </button>
+        </section>
+
+        <div class="address-grid">
+            <section class="address-card">
+                <h2>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V3h8v4M2 12h20M12 11v3"/></svg>
+                    Office
+                </h2>
+                <address>
+                    <strong>Research Building, Room 309</strong>
+                    <p>369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea</p>
+                    <p lang="ko">서울특별시 동작구 상도로 369 숭실대학교 연구관 309호</p>
+                </address>
+                <p class="phone">Tel. <a href="tel:+8228501492">02-850-1492</a></p>
+            </section>
+            <section class="address-card">
+                <h2>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h20M5 21V3h14v18M9 7h1m4 0h1m-6 4h1m4 0h1m-5 10v-6h4v6"/></svg>
+                    Laboratory
+                </h2>
+                <address>
+                    <strong>Hyungnam Engineering Building, Room 821</strong>
+                    <p>369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea</p>
+                    <p lang="ko">서울특별시 동작구 상도로 369 숭실대학교 형남공학관 821호</p>
+                </address>
+                <p class="phone">Tel. <span>To Be Updated</span></p>
+            </section>
+        </div>
+
+        <section class="location" aria-labelledby="map-title">
+            <div class="map-heading">
+                <h2 id="map-title">Location</h2>
+                <div role="group" aria-label="Show on map">
+                    <button type="button" data-place="숭실대학교 연구관" aria-pressed="true">Office</button>
+                    <button type="button" data-place="숭실대학교 형남공학관" aria-pressed="false">Laboratory</button>
+                </div>
+            </div>
+            <div class="map-panel">
+                <iframe title="숭실대학교 연구관 지도" loading="lazy" allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade"
+                    src="https://www.google.com/maps?q=숭실대학교%20연구관&amp;z=17&amp;output=embed"></iframe>
+                <div class="map-links">
+                    <strong>Soongsil University</strong>
+                    <a id="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=숭실대학교%20연구관" target="_blank" rel="noopener noreferrer">View on Google Maps ↗</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="contact"></footer>
+</body>
+</html>
 
