@@ -51,10 +51,7 @@ document.getElementById("shared-header").innerHTML = `
                 <a data-nav="research" href="${researchURL}" class="nav-link">
                     Research
                 </a>
-                <a href="https://sites.google.com/view/ssu-prism/projects"
-                   class="nav-link">
-                    Projects
-                </a>
+                <a href="${base}projects.html" data-nav="projects" class="nav-link">Projects</a>
                 <a href="https://sites.google.com/view/ssu-prism/publications"
                    class="nav-link">
                     Publications
