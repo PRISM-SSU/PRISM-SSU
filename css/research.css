@@ -56,8 +56,8 @@ html:has(.research-detail[open]) { overflow: hidden; }
 .research-detail {
     margin: auto;
     width: min(var(--popup-width, 1500px), 92vw);
-    max-height: 88vh;
-    max-height: 88dvh;
+    max-height: 90vh;
+    max-height: 90dvh;
     border: none;
     padding: 0;
     color: var(--primary);
@@ -93,10 +93,21 @@ html:has(.research-detail[open]) { overflow: hidden; }
 .detail-columns {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-    align-items: start;
+    align-items: center;
     gap: 4%;
 }
-.detail-art { background: var(--wash); padding: 12% 4%; }
+.detail-art {
+    background: transparent;
+    padding: 0;
+    align-self: center;
+}
+
+.detail-art img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
 .detail-text { color: #33465d; font-size: 16px; line-height: 1.75; }
 .detail-text [lang="ko"] {
     padding-top: 16px;
@@ -135,7 +146,4 @@ html:has(.research-detail[open]) { overflow: hidden; }
     color: #08736F;
     font-weight: 600;
     line-height: 1.6;
-}
-@media (min-width: 721px) and (min-height: 620px) {
-    .detail-art { position: sticky; top: 100px; }
 }
