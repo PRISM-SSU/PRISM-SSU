@@ -56,10 +56,7 @@ document.getElementById("shared-header").innerHTML = `
                 <a href="${base}news.html" data-nav="news" class="nav-link">
                     News
                 </a>
-                <a href="https://sites.google.com/view/ssu-prism/gallery"
-                   class="nav-link">
-                    Gallery
-                </a>
+                <a href="${base}gallery.html" data-nav="gallery" class="nav-link">Gallery</a>
                 <a href="#contact" class="nav-link">
                     Contact
                 </a>
