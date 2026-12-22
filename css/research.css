@@ -55,7 +55,7 @@
 html:has(.research-detail[open]) { overflow: hidden; }
 .research-detail {
     margin: auto;
-    width: min(var(--popup-width, 1500px), 92vw);
+    width: min(var(--popup-width, 1400px), 92vw);
     max-height: 90vh;
     max-height: 90dvh;
     border: none;
