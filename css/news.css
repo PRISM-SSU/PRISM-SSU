@@ -32,6 +32,22 @@
     color: #526276;
     font: 500 13px/1.45 var(--font-body);
 }
+.news-label[data-category="Awards"] {
+    background: #FFF3D6;
+    color: #946200;
+}
+.news-label[data-category="Projects"] {
+    background: #E8EFFB;
+    color: #345B9E;
+}
+.news-label[data-category="Publications"] {
+    background: #EEE8F8;
+    color: #70529E;
+}
+.news-label[data-category="Lab News"] {
+    background: #E0F3F1;
+    color: #187C76;
+}
 .news-body {
     font: 400 17px/1.75 Pretendard, sans-serif;
     color: var(--text);
@@ -92,4 +108,3 @@ html:has(#news-viewer[open]) { overflow: hidden; }
     .news-entry { padding: 20px 0; }
     .news-body { font-size: 16px; }
 }
-
