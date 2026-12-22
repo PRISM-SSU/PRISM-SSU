@@ -29,7 +29,7 @@
             date: "2026-03",
             category: "Lab News",
             text: "PRISM 연구실을 설립하였습니다."
-        }
+        },
         {
             date: "2026-03",
             category: "Lab News",
