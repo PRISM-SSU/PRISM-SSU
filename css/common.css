@@ -92,8 +92,9 @@ img {
 }
 
 .logo img {
-    width: 165px;
-    height: 55px;
+    width: 360px;
+    height: auto;
+    max-width: none;
     object-fit: contain;
 }
 /* Navigation */
