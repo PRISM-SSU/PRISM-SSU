@@ -7,7 +7,7 @@ document.getElementById("shared-header").innerHTML = `
 
             <!-- Logo -->
             <a href="${base}index.html" class="logo">
-                <img src="${base}logo.webp"
+                <img src="${base}Logo.png"
                      alt="PRISM Lab">
             </a>
 
