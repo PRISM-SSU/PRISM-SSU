@@ -24,7 +24,7 @@
         },
         {
             date: "2026.03", description: "PRISM 연구실 개설",
-            logo: "logo.webp"
+            logo: "images/logo/Logo_full.webp"
         }
     ];
 
