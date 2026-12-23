@@ -93,7 +93,7 @@ img {
 
 .logo img {
     width: 360px;
-    height: auto;
+    height: 55px;
     max-width: none;
     object-fit: contain;
 }
