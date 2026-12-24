@@ -152,7 +152,7 @@
 
 .positions-box h3 {
     font-family: var(--font-heading);
-    font-size: 23px;
+    font-size: 25px;
     font-weight: 700;
     letter-spacing: -0.025em;
     color: var(--primary);
@@ -160,7 +160,7 @@
 }
 
 .positions-box p {
-    font-size: 17px;
+    font-size: 18px;
     line-height: 1.6;
     color: #475569;
 }
@@ -173,7 +173,7 @@
     background: var(--primary);
     color: #FFFFFF;
     font-family: var(--font-heading);
-    font-size: 15px;
+    font-size: 19px;
     font-weight: 600;
     white-space: nowrap;
     transition: background 0.25s ease;
