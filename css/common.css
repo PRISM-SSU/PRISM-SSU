@@ -92,8 +92,8 @@ img {
 }
 
 .logo img {
-    width: 360px;
-    height: 55px;
+    width: 300px;
+    height: 45px;
     max-width: none;
     object-fit: contain;
 }
