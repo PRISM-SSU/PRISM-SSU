@@ -72,7 +72,7 @@ img {
     top: 0;
     width: 100%;
     height: var(--header-height);
-    background: #FFFFFF;
+    background: var(--background);
     border-bottom: 1px solid var(--border);
     z-index: 1000;
 }
