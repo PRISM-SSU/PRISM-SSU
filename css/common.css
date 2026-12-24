@@ -241,58 +241,116 @@ img {
 /* ========================================
    11. FOOTER
 ======================================== */
+
 footer {
-    background: var(--primary);
-    color: #FFFFFF;
-    padding-top: 65px;
+    background: #F3F4F6;
+    border-top: 1px solid #E2E8F0;
+    padding-top: 38px;
 }
 
 .footer-container {
     width: min(88%, var(--content-width));
     margin: 0 auto;
     display: flex;
-    justify-content: space-between;
-    gap: 50px;
-    padding-bottom: 55px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    padding-bottom: 26px;
 }
 
-.footer-left h2 {
+
+/* Footer Logos */
+
+.footer-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+}
+
+.footer-prism-logo,
+.footer-ssu-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    transition: opacity 0.25s ease;
+}
+
+.footer-prism-logo:hover,
+.footer-ssu-logo:hover {
+    opacity: 0.75;
+}
+
+
+/* PRISM Logo */
+
+.footer-prism-logo img {
+    width: 260px;
+    height: 55px;
+    object-fit: contain;
+}
+
+
+/* Soongsil University Logo */
+
+.footer-ssu-logo img {
+    width: 230px;
+    height: 55px;
+    object-fit: contain;
+}
+
+
+/* Vertical Divider */
+
+.footer-divider {
+    width: 1px;
+    height: 48px;
+    background: #CBD5E1;
+    flex-shrink: 0;
+}
+
+
+/* University Information */
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.footer-department {
     font-family: var(--font-heading);
-    font-size: 34px;
-    font-weight: 800;
-    letter-spacing: -0.04em;
-    margin-bottom: 18px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #334155;
 }
 
-.footer-left h2 span {
-    color: var(--accent);
-}
-
-.footer-container p {
+.footer-address {
+    font-family: var(--font-body);
     font-size: 14px;
-    line-height: 1.8;
-    color: #CBD5E1;
-    margin-bottom: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #64748B;
 }
 
-.footer-right h3 {
-    font-family: var(--font-heading);
-    font-size: 18px;
-    margin-bottom: 15px;
-}
 
-.footer-right a {
-    color: #8CE3DF;
-    font-size: 14px;
-}
+/* Copyright */
 
 .copyright {
     width: min(88%, var(--content-width));
     margin: 0 auto;
-    padding: 25px 0;
-    border-top: 1px solid rgba(255,255,255,0.15);
+    padding: 18px 0 22px;
+    border-top: 1px solid #D1D5DB;
+    text-align: center;
+    font-family: var(--font-body);
     font-size: 12px;
-    color: #B7C6D9;
+    line-height: 1.6;
+    color: #64748B;
 }
 
 /* ========================================
@@ -405,9 +463,50 @@ footer {
         width: 135px;
         height: 45px;
     }
+        /* Mobile Footer */
+
+    footer {
+        padding-top: 30px;
+    }
+
     .footer-container {
-        flex-direction: column;
-        gap: 35px;
+        gap: 20px;
+        padding-bottom: 22px;
+    }
+
+    .footer-logos {
+        gap: 18px;
+    }
+
+    .footer-prism-logo img {
+        width: 145px;
+        height: 38px;
+    }
+
+    .footer-ssu-logo img {
+        width: 130px;
+        height: 38px;
+    }
+
+    .footer-divider {
+        height: 32px;
+    }
+
+    .footer-info {
+        gap: 6px;
+    }
+
+    .footer-department {
+        font-size: 13px;
+    }
+
+    .footer-address {
+        font-size: 12px;
+    }
+
+    .copyright {
+        font-size: 11px;
+        padding: 15px 0 18px;
     }
 }
 
