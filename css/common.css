@@ -245,7 +245,7 @@ img {
 footer {
     background: #E2E8F0;
     border-top: 1px solid #D1D5DB;
-    padding-top: 42px;
+    padding-top: 48px;
 }
 
 .footer-container {
@@ -256,7 +256,7 @@ footer {
     align-items: center;
     text-align: center;
     gap: 24px;
-    padding-bottom: 26px;
+    padding-bottom: 30px;
 }
 
 
@@ -345,7 +345,7 @@ footer {
 .copyright {
     width: min(88%, var(--content-width));
     margin: 0 auto;
-    padding: 18px 0 26px;
+    padding: 18px 0 32px;
     border-top: 1px solid #D1D5DB;
     text-align: center;
     font-family: var(--font-body);
