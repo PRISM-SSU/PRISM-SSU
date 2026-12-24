@@ -78,7 +78,7 @@ document.getElementById("contact").innerHTML = `
             <a href="${base}index.html"
                class="footer-prism-logo">
 
-                <img src="${base}images/Logo/Prism_lab.webp"
+                <img src="${base}images/logo/Prism_lab.webp"
                      alt="PRISM Lab">
 
             </a>
@@ -90,7 +90,7 @@ document.getElementById("contact").innerHTML = `
                target="_blank"
                rel="noopener noreferrer">
 
-                <img src="${base}images/Logo/Soongsil_university.webp"
+                <img src="${base}images/logo/Soongsil_university.webp"
                      alt="Soongsil University">
 
             </a>
