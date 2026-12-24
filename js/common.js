@@ -63,33 +63,70 @@ document.getElementById("shared-header").innerHTML = `
             </nav>
         </div>
     `;
+/* ========================================
+   FOOTER
+======================================== */
+
 document.getElementById("contact").innerHTML = `
-        <div class="footer-container">
-            <div class="footer-left">
-                <h2>PRISM Lab<span>.</span></h2>
-                <p>
-                    Department of Chemical Engineering<br>
-                    Soongsil University
-                </p>
-            </div>
-            <div class="footer-right">
-                <h3>Contact</h3>
-                <p>Prof. Howoun Jung</p>
-                <p>
-                    Room 309, Research Building<br>
-                    369 Sangdo-ro, Dongjak-gu,<br>
-                    Seoul 06978, Republic of Korea
-                </p>
-                <a href="mailto:howoun@ssu.ac.kr">
-                    howoun@ssu.ac.kr
-                </a>
-            </div>
+
+    <div class="footer-container">
+
+        <!-- Footer Logos -->
+
+        <div class="footer-logos">
+
+            <a href="${base}index.html"
+               class="footer-prism-logo">
+
+                <img src="${base}images/Logo/Prism_lab.webp"
+                     alt="PRISM Lab">
+
+            </a>
+
+            <div class="footer-divider"></div>
+
+            <a href="https://ssu.ac.kr/"
+               class="footer-ssu-logo"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="${base}images/Logo/Soongsil_university.webp"
+                     alt="Soongsil University">
+
+            </a>
+
         </div>
-        <div class="copyright">
-            © ${new Date().getFullYear()} PRISM Lab. Soongsil University.
-            All rights reserved.
+
+
+        <!-- University Information -->
+
+        <div class="footer-info">
+
+            <p class="footer-department">
+                Department of Chemical Engineering,
+                Soongsil University
+            </p>
+
+            <p class="footer-address">
+                369 Sangdo-ro, Dongjak-gu,
+                Seoul 06978, Republic of Korea
+            </p>
+
         </div>
-    `;
+
+    </div>
+
+
+    <!-- Copyright -->
+
+    <div class="copyright">
+
+        © ${new Date().getFullYear()} PRISM Lab.
+        Soongsil University. All rights reserved.
+
+    </div>
+
+`;
 document.querySelectorAll("[data-research-link]").forEach(link => {
     link.href = researchURL;
 });
