@@ -243,7 +243,7 @@ img {
 ======================================== */
 
 footer {
-    background: #F1F5F9;
+    background: #E8EDF3;
     border-top: 1px solid #E2E8F0;
     padding-top: 38px;
 }
@@ -288,8 +288,8 @@ footer {
 /* PRISM Logo */
 
 .footer-prism-logo img {
-    width: 260px;
-    height: 55px;
+    width: 240px;
+    height: 50px;
     object-fit: contain;
 }
 
@@ -297,8 +297,8 @@ footer {
 /* Soongsil University Logo */
 
 .footer-ssu-logo img {
-    width: 230px;
-    height: 55px;
+    width: 210px;
+    height: 50px;
     object-fit: contain;
 }
 
