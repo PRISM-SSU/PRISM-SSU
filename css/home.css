@@ -156,7 +156,7 @@
     font-weight: 700;
     letter-spacing: -0.025em;
     color: var(--primary);
-    margin-bottom: 9px;
+    margin-bottom: 8.5px;
 }
 
 .positions-box p {
@@ -168,12 +168,12 @@
 .contact-button {
     display: inline-flex;
     align-items: center;
-    gap: 24px;
+    gap: 22px;
     padding: 15px 24px;
     background: var(--primary);
     color: #FFFFFF;
     font-family: var(--font-heading);
-    font-size: 19px;
+    font-size: 17px;
     font-weight: 600;
     white-space: nowrap;
     transition: background 0.25s ease;
