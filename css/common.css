@@ -223,6 +223,7 @@ body[data-page="members"] .subpage-graphic {
     height: auto;
     max-width: none;
     object-fit: contain;
+    transform: translateY(3px);
 }
 /* Navigation */
 
