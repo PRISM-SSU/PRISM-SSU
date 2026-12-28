@@ -16,41 +16,144 @@
     color: var(--primary);
     margin-bottom: 22px;
 }
+/* ========================================
+   RESEARCH TOPIC CARD
+======================================== */
+
 .topic {
     display: flex;
     flex-direction: column;
     align-items: stretch;
+
     width: 100%;
+
     text-align: left;
     color: var(--primary);
-    background: var(--wash);
-    border: 1px solid transparent;
-    padding: 22px 22px 14px;
-    margin-bottom: 22px;
-    transition: border-color .2s, transform .2s;
+
+    background: #FFFFFF;
+
+    border: 1px solid #CBD5E1;
+    border-top: 3px solid var(--ink);
+
+    padding: 20px 18px 18px;
+
+    margin-bottom: 25px;
+
+    transition:
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
 }
+
+
+/* Research Topic Title */
+
 .topic-label {
     display: flex;
     justify-content: space-between;
     gap: 12px;
+
     min-height: 3em;
-    font: 700 clamp(16px,1.25vw,19px)/1.42 var(--font-heading);
-    letter-spacing: -.018em;
+
+    font-family: var(--font-heading);
+    font-size: clamp(16px, 1.25vw, 19px);
+    font-weight: 700;
+    line-height: 1.42;
+
+    letter-spacing: -0.018em;
     text-wrap: balance;
+
+    margin-bottom: 14px;
 }
+
+
+/* Plus Icon */
+
 .topic-label::after {
     content: "+";
-    font: 400 25px/1 var(--font-body);
+
+    font-family: var(--font-body);
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1;
+
     color: var(--ink);
 }
-.topic svg, .detail-art svg { display: block; width: 100%; color: var(--ink); }
-.topic svg { height: clamp(112px, 10vw, 154px); margin-top: 8px; }
+
+
+/* ========================================
+   RESEARCH IMAGE FRAME
+======================================== */
+
+.topic-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    padding: 8px;
+
+    overflow: hidden;
+}
+
+
+/* Research Image */
+
+.topic-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    object-fit: contain;
+    object-position: center;
+
+    transition: transform 0.35s ease;
+}
+
+
+/* Original SVG Graphic */
+
+.topic svg,
+.detail-art svg {
+    display: block;
+    width: 100%;
+    color: var(--ink);
+}
+
+.topic-image svg {
+    width: 90%;
+    height: 90%;
+    margin: 0;
+}
 .topic:focus-visible, .detail-close:focus-visible {
     outline: 3px solid var(--secondary);
     outline-offset: 4px;
 }
-@media (hover:hover) {
-    .topic:hover { border-color: var(--ink); transform: translateY(-3px); }
+@media (hover: hover) {
+
+    .topic:hover {
+        border-color: var(--ink);
+
+        transform: translateY(-3px);
+
+        box-shadow:
+            0 8px 20px rgba(12, 40, 82, 0.08);
+    }
+
+    .topic:hover .topic-image img {
+        transform: scale(1.02);
+    }
+
 }
 html:has(.research-detail[open]) { overflow: hidden; }
 .research-detail {
