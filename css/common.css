@@ -36,25 +36,8 @@ html {
 }
 body {
     font-family: var(--font-body);
-    background: #F6F7F9;
+    background: var(--background);
     color: var(--text);
-}
-
-body:not([data-page="home"]) {
-    background:
-        radial-gradient(
-            ellipse at top left,
-            rgba(69, 109, 183, 0.4) 0%,
-            transparent 50%
-        ),
-        radial-gradient(
-            ellipse at bottom right,
-            rgba(64, 184, 181, 0.4) 0%,
-            transparent 50%
-        ),
-        #F6F7F9;
-
-    background-attachment: fixed;
 }
 a {
     color: inherit;
