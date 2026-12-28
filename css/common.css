@@ -93,46 +93,84 @@ img {
 
     background: linear-gradient(
         110deg,
-        #E3ECF8 0%,
-        #F1F5FA 50%,
-        #DFEFEE 100%
+        #214B80 0%,
+        #102E56 55%,
+        #17516A 100%
     );
 }
 
 
 /* ========================================
-   NETWORK GRAPHIC
+   LEFT PRISM GRAPHIC
 ======================================== */
 
 .subpage-graphic::before {
     content: "";
     position: absolute;
-    inset: 0;
+    top: 0;
+    left: 0;
+    width: 35%;
+    height: 100%;
     pointer-events: none;
 
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='180' viewBox='0 0 400 180'%3E%3Cg fill='none' stroke='%23456DB7' stroke-width='0.8'%3E%3Cpath d='M0 20 L65 5 L125 38 L195 12 L260 40 L330 8 L400 20 M0 20 L35 75 L125 38 L105 100 L195 12 L215 78 L260 40 L310 92 L330 8 L400 20 M35 75 L105 100 L165 145 L215 78 L260 140 L310 92 L375 155 L400 110 M0 110 L35 75 L30 155 L105 100 L95 180 M0 110 L30 155 L95 180 L165 145 L220 180 L260 140 L325 180 L375 155 L400 110 M310 92 L400 110 L400 20 M65 5 L35 75 M125 38 L215 78 M105 100 L215 78 M215 78 L310 92 M330 8 L400 110'/%3E%3C/g%3E%3Cg fill='%23456DB7'%3E%3Ccircle cx='0' cy='20' r='2.5'/%3E%3Ccircle cx='65' cy='5' r='2.5'/%3E%3Ccircle cx='125' cy='38' r='3'/%3E%3Ccircle cx='195' cy='12' r='2'/%3E%3Ccircle cx='260' cy='40' r='3'/%3E%3Ccircle cx='330' cy='8' r='2.5'/%3E%3Ccircle cx='35' cy='75' r='3'/%3E%3Ccircle cx='105' cy='100' r='2.5'/%3E%3Ccircle cx='215' cy='78' r='3'/%3E%3Ccircle cx='310' cy='92' r='2.5'/%3E%3Ccircle cx='0' cy='110' r='2'/%3E%3Ccircle cx='30' cy='155' r='2.5'/%3E%3Ccircle cx='165' cy='145' r='3'/%3E%3Ccircle cx='260' cy='140' r='2.5'/%3E%3Ccircle cx='375' cy='155' r='3'/%3E%3C/g%3E%3C/svg%3E");
+    background:
+        linear-gradient(
+            135deg,
+            rgba(69, 109, 183, 0.30) 0%,
+            rgba(69, 109, 183, 0.30) 40%,
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            transparent 30%,
+            rgba(166, 200, 255, 0.10) 30%,
+            rgba(166, 200, 255, 0.10) 45%,
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            transparent 52%,
+            rgba(166, 200, 255, 0.25) 52%,
+            rgba(166, 200, 255, 0.25) 52.3%,
+            transparent 52.3%
+        );
+}
 
-    background-repeat: repeat-x;
-    background-position: center;
-    background-size: 400px 180px;
 
-    opacity: 0.28;
+/* ========================================
+   RIGHT PRISM GRAPHIC
+======================================== */
 
-    -webkit-mask-image: linear-gradient(
-        to right,
-        black 0%,
-        transparent 45%,
-        transparent 55%,
-        black 100%
-    );
+.subpage-graphic::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 35%;
+    height: 100%;
+    pointer-events: none;
 
-    mask-image: linear-gradient(
-        to right,
-        black 0%,
-        transparent 45%,
-        transparent 55%,
-        black 100%
-    );
+    background:
+        linear-gradient(
+            135deg,
+            transparent 45%,
+            rgba(64, 184, 181, 0.13) 45%,
+            rgba(64, 184, 181, 0.13) 100%
+        ),
+        linear-gradient(
+            135deg,
+            transparent 60%,
+            rgba(64, 184, 181, 0.16) 60%,
+            rgba(64, 184, 181, 0.16) 73%,
+            transparent 73%
+        ),
+        linear-gradient(
+            135deg,
+            transparent 36%,
+            rgba(166, 220, 230, 0.28) 36%,
+            rgba(166, 220, 230, 0.28) 36.3%,
+            transparent 36.3%
+        );
 }
 
 
@@ -145,10 +183,10 @@ img {
     z-index: 1;
     font-family: var(--font-heading);
     font-size: 38px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
+    font-weight: 600;
+    letter-spacing: 0;
     line-height: 1.2;
-    color: var(--primary);
+    color: #FFFFFF;
     text-align: center;
 }
 
