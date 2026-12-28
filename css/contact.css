@@ -15,7 +15,7 @@
 }
 .email-panel, .address-card, .map-panel {
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 6px;
     background: white;
 }
 .email-panel {
@@ -55,6 +55,23 @@
     color: var(--teal);
     text-decoration: underline;
     text-underline-offset: 4px;
+}
+/* Phone Label */
+
+.phone strong {
+    font-weight: 600;
+}
+
+/* Office */
+
+.address-card:first-child .phone strong {
+    color: var(--secondary);
+}
+
+/* Laboratory */
+
+.address-card:last-child .phone strong {
+    color: #08736F;
 }
 .address-grid {
     margin-top: 32px;
