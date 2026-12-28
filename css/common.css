@@ -83,11 +83,11 @@ img {
 
 .subpage-graphic {
     width: 100%;
-    height: 110px;
+    height: 100px;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 65px;
+    margin-bottom: 80px;
 
     background: linear-gradient(
         110deg,
@@ -99,7 +99,7 @@ img {
 
 .subpage-graphic h1 {
     font-family: var(--font-heading);
-    font-size: 36px;
+    font-size: 33px;
     font-weight: 600;
     letter-spacing: 0;
     line-height: 1.2;
