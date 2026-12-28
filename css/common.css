@@ -72,7 +72,7 @@ img {
     top: 0;
     width: 100%;
     height: var(--header-height);
-    background: var(--background);
+    background: #FFFFFF;
     border-bottom: 1px solid var(--border);
     z-index: 1000;
 }
@@ -240,7 +240,7 @@ body[data-page="members"] .subpage-graphic {
     display: flex;
     align-items: center;
     font-family: var(--font-heading);
-    font-size: 17px;
+    font-size: 17.6px;
     font-weight: 600;
     color: var(--text);
     white-space: nowrap;
