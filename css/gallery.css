@@ -55,11 +55,14 @@
 ======================================== */
 
 .gallery-card {
+    display: flex;
+    flex-direction: column;
+
     overflow: hidden;
     background: #FFFFFF;
 
-    border: 1.5px solid #DCE2EA;
-    border-radius: 6px;
+    border: 1px solid #DCE2EA;
+    border-radius: 4px;
 
     transition:
         border-color 0.25s ease,
@@ -70,7 +73,6 @@
     border-color: #B8C7DB;
     box-shadow: 0 5px 16px rgba(12, 40, 82, 0.07);
 }
-
 
 /* ========================================
    05. PHOTO FRAME
@@ -83,9 +85,11 @@
 
     width: 100%;
     aspect-ratio: 4 / 3;
+    flex-shrink: 0;
 
     overflow: hidden;
-    background: #F0F3F7;
+    background: #F1F3F6;
+
     border-bottom: 1px solid var(--border);
 }
 
@@ -96,6 +100,7 @@
     width: 100%;
     height: 100%;
 
+    padding: 0;
     cursor: zoom-in;
 }
 
@@ -105,8 +110,8 @@
     width: 100%;
     height: 100%;
 
-    object-fit: cover;
-    object-position: center;
+    object-fit: contain;
+    object-position: center center;
 }
 
 
@@ -132,46 +137,82 @@
     text-align: center;
 }
 
-
 /* ========================================
    06. EVENT INFORMATION
 ======================================== */
 
 .gallery-info {
-    padding: 16px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 1;
+    padding: 18px 20px 20px;
+
+    text-align: left;
 }
+
+
+/* Event Date */
+
+.gallery-date {
+    display: block;
+
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+
+    color: #08736F;
+
+    margin-bottom: 5px;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* English Title */
 
 .gallery-info h3 {
     font-family: var(--font-heading);
-    font-size: 18.5px;
-    font-weight: 650;
+    font-size: 19px;
+    font-weight: 700;
     line-height: 1.4;
     letter-spacing: -0.025em;
 
     color: var(--primary);
+
+    margin: 0;
+    overflow-wrap: anywhere;
 }
+
+
+/* Korean Description */
 
 .gallery-info p {
-    margin-top: 8px;
-
-    font-size: 15.5px;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 15px;
     font-weight: 400;
     line-height: 1.6;
+    letter-spacing: -0.01em;
 
-    color: #475569;
+    color: #64748B;
+
+    margin-top: 6px;
+
     word-break: keep-all;
+    overflow-wrap: anywhere;
 }
 
-.gallery-date {
-    font-family: var(--font-heading);
-    font-size: 15px;
+
+/* Events without English Title */
+
+.gallery-info h3[lang="ko"] {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 19px;
     font-weight: 700;
-
-    color: #08736F;
-    margin-right: 5px;
-    white-space: nowrap;
+    color: var(--primary);
 }
-
 
 /* ========================================
    07. PHOTO COUNTER
