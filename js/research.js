@@ -13,7 +13,7 @@
         pibo: "images/research/PrBO.webp",
 
         // Machine Learning-based Operation
-        operation: null,     #사진 받으면 여기서 변경
+        operation: null,     // 사진 받으면 여기서 변경
 
         // Direct Air Capture
         dac: "images/research/DAC.webp",
