@@ -442,15 +442,19 @@ body[data-page="members"] .subpage-graphic {
 }
 
 .more-link {
+    display: inline-flex;
+    align-items: center;
     font-family: var(--font-heading);
-    font-size: 17px;
+    font-size: 15px;
     font-weight: 600;
     color: var(--secondary);
-    transition: color 0.25s ease;
+    transition: color 0.25s ease,
+                transform 0.25s ease;
 }
 
 .more-link:hover {
     color: var(--primary);
+    transform: translateY(-3px);
 }
 
 /* ========================================
