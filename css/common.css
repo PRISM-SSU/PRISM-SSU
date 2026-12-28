@@ -39,25 +39,6 @@ body {
     background: var(--background);
     color: var(--text);
 }
-/* ========================================
-   PAGE FADE IN
-======================================== */
-
-@keyframes pageFadeIn {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
-}
-
-body:not([data-page="home"]) .subpage-graphic,
-body:not([data-page="home"]) > main,
-body:not([data-page="home"]) > footer {
-    animation: pageFadeIn 0.8s ease-out;
-}
 a {
     color: inherit;
     text-decoration: none;
@@ -104,18 +85,41 @@ img {
     position: relative;
     width: 100%;
     height: 100px;
+
     display: flex;
     justify-content: center;
     align-items: center;
+
     overflow: hidden;
     margin-bottom: 100px;
 
-    background: linear-gradient(
-        110deg,
-        #214B80 0%,
-        #102E56 55%,
-        #17516A 100%
-    );
+    background:
+        linear-gradient(
+            140deg,
+            transparent 20%,
+            rgba(180, 225, 255, 0.03) 35%,
+            rgba(180, 225, 255, 0.12) 50%,
+            rgba(180, 225, 255, 0.03) 65%,
+            transparent 80%
+        ),
+        linear-gradient(
+            110deg,
+            #214B80 0%,
+            #102E56 55%,
+            #17516A 100%
+        );
+
+    background-size:
+        35% 100%,
+        100% 100%;
+
+    background-repeat: no-repeat;
+
+    background-position:
+        -60% 0,
+        center;
+
+        animation: prismShine 10s ease-in-out infinite;
 }
 
 
@@ -126,11 +130,15 @@ img {
 .subpage-graphic::before {
     content: "";
     position: absolute;
+
     top: 0;
     left: 0;
+
     width: 55%;
     height: 100%;
+
     pointer-events: none;
+    transform-origin: left center;
 
     background:
         linear-gradient(
@@ -153,6 +161,8 @@ img {
             rgba(166, 200, 255, 0.25) 52.3%,
             transparent 52.3%
         );
+
+    animation: prismLeft 14s ease-in-out infinite;
 }
 
 
@@ -163,11 +173,15 @@ img {
 .subpage-graphic::after {
     content: "";
     position: absolute;
+
     top: 0;
     right: 0;
+
     width: 43%;
     height: 100%;
+
     pointer-events: none;
+    transform-origin: right center;
 
     background:
         linear-gradient(
@@ -190,8 +204,62 @@ img {
             rgba(166, 220, 230, 0.28) 36.3%,
             transparent 36.3%
         );
+
+    animation: prismRight 14s ease-in-out infinite;
 }
 
+
+/* ========================================
+   PRISM ANIMATION
+======================================== */
+
+/* Left Graphic */
+
+@keyframes prismLeft {
+
+    0%, 100% {
+        transform: scaleX(1);
+    }
+
+    50% {
+        transform: scaleX(1.12);
+    }
+
+}
+
+
+/* Right Graphic */
+
+@keyframes prismRight {
+
+    0%, 100% {
+        transform: scaleX(1);
+    }
+
+    50% {
+        transform: scaleX(1.15);
+    }
+
+}
+
+
+/* Light Sweep */
+
+@keyframes prismShine {
+
+    0% {
+        background-position:
+            -60% 0,
+            center;
+    }
+
+    45%, 100% {
+        background-position:
+            160% 0,
+            center;
+    }
+
+}
 
 /* ========================================
    BANNER TITLE
