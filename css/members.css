@@ -52,6 +52,7 @@
     overflow: hidden;
     flex-shrink: 0;
     aspect-ratio: 3 / 4;
+    border: 1px solid #CBD5E1;
 }
 
 .profile-photo img {
