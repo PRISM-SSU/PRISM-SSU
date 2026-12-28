@@ -168,19 +168,21 @@
 .contact-button {
     display: inline-flex;
     align-items: center;
-    gap: 22px;
+    gap: 24px;
     padding: 15px 24px;
     background: var(--primary);
     color: #FFFFFF;
     font-family: var(--font-heading);
-    font-size: 17px;
+    font-size: 15px;
     font-weight: 600;
     white-space: nowrap;
-    transition: background 0.25s ease;
+    transition: background 0.25s ease,
+                transform 0.25s ease;
 }
 
 .contact-button:hover {
     background: var(--secondary);
+    transform: translateY(-3px);
 }
 
 .contact-button span {
