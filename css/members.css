@@ -167,7 +167,7 @@
 ======================================== */
 
 .cv-section {
-    margin-top: 70px;
+    margin-top: 50px;
 }
 
 .members-section-title {
@@ -182,37 +182,38 @@
 
 .cv-item {
     display: grid;
-    grid-template-columns: 215px 1fr;
-    gap: 30px;
-    padding: 28px 0;
+    grid-template-columns: 180px 1fr;
+    gap: 25px;
+    padding: 18px 0;
     border-bottom: 1px solid var(--border);
 }
 
 .cv-date {
     font-family: var(--font-heading);
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 600;
     color: var(--secondary);
+    line-height: 1.5;
 }
 
 .cv-content h3 {
     font-family: var(--font-heading);
-    font-size: 18px;
+    font-size: 19px;
     font-weight: 700;
     letter-spacing: -0.02em;
     color: var(--text);
-    margin-bottom: 8px;
+    margin-bottom: 5px;
 }
 
 .cv-content p {
-    font-size: 15px;
-    line-height: 1.8;
+    font-size: 16px;
+    line-height: 1.5;
     color: #475569;
 }
 
 .cv-content .advisor {
-    margin-top: 5px;
-    font-size: 14px;
+    margin-top: 3px;
+    font-size: 15px;
     color: var(--text-muted);
 }
 
@@ -235,82 +236,86 @@
 .members-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 55px;
-    row-gap: 55px;
-    margin-top: 40px;
+    column-gap: 25px;
+    row-gap: 25px;
+    margin-top: 30px;
 }
 
 .member-card {
     display: flex;
     align-items: flex-start;
-    gap: 25px;
+    gap: 22px;
     min-width: 0;
+    padding: 24px;
+    background: #FFFFFF;
+    border: 1px solid #DCE3EB;
+    border-radius: 4px;
 }
 
 .student-photo {
-    width: 140px;
+    width: 165px;
 }
 
 .member-info {
     flex: 1;
     min-width: 0;
-    padding-top: 4px;
+    padding-top: 0;
 }
 
 .member-info h3 {
     font-family: var(--font-heading);
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 700;
     letter-spacing: -0.035em;
     color: var(--primary);
-    line-height: 1.4;
-    margin-bottom: 4px;
+    line-height: 1.25;
+    margin-bottom: 3px;
 }
 
 .member-korean {
     font-family: 'Pretendard', sans-serif;
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 500;
     color: #475569;
-    margin-bottom: 14px;
+    margin-bottom: 9px;
 }
 
 .member-degree {
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 500;
     color: var(--secondary);
-    line-height: 1.6;
-    margin-bottom: 7px;
+    line-height: 1.4;
+    margin-bottom: 4px;
 }
 
 .member-education {
-    font-size: 13px;
+    font-size: 14px;
     color: var(--text-muted);
-    line-height: 1.6;
-    margin-bottom: 14px;
+    line-height: 1.4;
+    margin-bottom: 9px;
 }
 
 .member-research {
-    margin-bottom: 15px;
+    margin-bottom: 9px;
 }
 
 .member-research strong {
     display: block;
     font-family: var(--font-heading);
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     color: var(--primary);
-    margin-bottom: 4px;
+    margin-bottom: 3px;
 }
 
 .member-research p {
-    font-size: 14px;
-    line-height: 1.65;
+    font-size: 15px;
+    line-height: 1.4;
     color: #475569;
 }
 
 .member-email {
-    font-size: 13px;
+    font-size: 14px;
     color: var(--secondary);
     overflow-wrap: anywhere;
 }
