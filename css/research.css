@@ -1,5 +1,5 @@
 /* Research only */
-.research-page { padding-bottom: 200px; }
+.research-page { padding-bottom: 160px; }
 .research-page .page-heading { padding-block: 58px 48px; }
 .topic-grid {
     display: grid;
@@ -70,7 +70,7 @@
     flex-shrink: 0;
 
     font-family: var(--font-heading);
-    font-size: 17px;
+    font-size: 17.5px;
     font-weight: 700;
     line-height: 1.4;
     letter-spacing: -0.01em;
