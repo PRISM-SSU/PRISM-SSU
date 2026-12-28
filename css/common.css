@@ -372,7 +372,7 @@ body[data-page="members"] .subpage-graphic {
 footer {
     background: #E2E8F0;
     border-top: 1px solid #D1D5DB;
-    padding-top: 65px;
+    padding-top: 48px;
     margin-top: 40px;
 }
 
@@ -384,7 +384,7 @@ footer {
     align-items: center;
     text-align: center;
     gap: 24px;
-    padding-bottom: 40px;
+    padding-bottom: 20px;
 }
 
 
@@ -473,7 +473,7 @@ footer {
 .copyright {
     width: min(88%, var(--content-width));
     margin: 0 auto;
-    padding: 22px 0 42px;
+    padding: 18px 0 32px;
     border-top: 1px solid #D1D5DB;
     text-align: center;
     font-family: var(--font-body);
