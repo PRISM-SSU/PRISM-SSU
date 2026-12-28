@@ -5,17 +5,17 @@
 .members-tabs {
     display: flex;
     justify-content: center;
-    gap: 45px;
-    margin-top: -20px;
+    gap: 50px;
+    margin-top: -15px;
     margin-bottom: 75px;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 2px solid var(--border);
 }
 
 .members-tabs a {
     position: relative;
     padding: 18px 5px;
     font-family: var(--font-heading);
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 600;
     color: var(--text-muted);
     transition: color 0.25s ease;
