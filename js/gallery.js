@@ -11,7 +11,7 @@
             date: "2026.10",
             title: "2026 KIChE Fall Meeting",
             description: "2026 한국화학공학회 추계 학술대회",
-            folder: "KICHE_Fall",
+            folder: "KIChE_Fall",
             count: 3
         },
 
@@ -19,7 +19,7 @@
             date: "2026.08",
             title: "2026 PSE Workshop",
             description: "2026 공정한 만남 워크샵",
-            folder: "PSE",
+            folder: "PSE_Workshop",
             count: 1
         },
 
@@ -27,7 +27,7 @@
             date: "2026.08",
             title: "2026 PRISM Summer Workshop",
             description: "2026 PRISM 하계 워크샵",
-            folder: "PRISM_Summer",
+            folder: "PRISM_Summe_Workshop",
             count: 3
         },
 
@@ -43,8 +43,7 @@
             date: "2026.03",
             description: "PRISM 연구실 개설",
             folder: "Lab_Opening",
-            count: 1,
-            logo: true
+            count: 2,
         }
 
     ];
