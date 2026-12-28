@@ -455,14 +455,13 @@ desktop.addEventListener(
     closeNavigation
 );
 
-
 /* ========================================
-   09. SUBPAGE GRAPHIC BANNER
+   09. SUBPAGE BANNER
 ======================================== */
 
 (() => {
 
-    // Home 페이지 제외
+    // Home 제외
 
     if (
         page === "home" ||
@@ -473,430 +472,69 @@ desktop.addEventListener(
     const header =
         document.getElementById("shared-header");
 
-    const originalHeading =
+    const heading =
         document.querySelector(".page-heading");
 
-    const originalTitle =
-        originalHeading?.querySelector("h1");
-
-    if (!header || !originalTitle) return;
+    const original =
+        heading?.querySelector("h1");
 
 
-    const reducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    );
+    if (!header || !original) return;
 
 
-    /* ========================================
-       10. BANNER TITLE
-    ======================================== */
-
-    const isMembers =
-        page === "members" ||
-        document.querySelector(".members-tabs");
-
-
-    const title = document.createElement("h1");
-
-
-    // Members 세 페이지 제목 통일
-
-    title.textContent = isMembers
-        ? "Members"
-        : originalTitle.textContent.trim();
-
-
-    if (!title.textContent) return;
-
-
-    /* ========================================
-       11. GRAPHIC SETTINGS
-    ======================================== */
-
-    const settings = {
-
-        // 점 사이 간격
-        particleSpacing: 40,
-
-        // 그래픽 세로 밀도
-        rows: 8,
-
-        // 애니메이션 속도
-        speed: 0.45,
-
-        // 연결선 두께
-        lineWidth: 0.7,
-
-        // 연결선 투명도
-        lineOpacity: 0.22,
-
-        // 점 크기
-        pointSize: 1.3,
-
-        // 위쪽 그래픽 색상
-        topColor: "130, 185, 255",
-
-        // 아래쪽 그래픽 색상
-        bottomColor: "95, 225, 220",
-
-        // 최대 프레임
-        maxFPS: 30
-
-    };
-
-
-    /* ========================================
-       12. CREATE BANNER
-    ======================================== */
+    // 배너 생성
 
     const banner = document.createElement("div");
 
     banner.className = "subpage-graphic";
 
 
-    const canvas = document.createElement("canvas");
+    // 제목 설정
 
-    canvas.setAttribute("aria-hidden", "true");
+    const title = document.createElement("h1");
+
+    const isMembers =
+        page === "members" ||
+        document.querySelector(".members-tabs");
 
 
-    banner.appendChild(canvas);
+    title.textContent = isMembers
+        ? "Members"
+        : original.textContent.trim();
+
+
+    if (!title.textContent) return;
+
 
     banner.appendChild(title);
 
 
-    const ctx = canvas.getContext("2d");
-
-    if (!ctx) return;
-
-
-    let width;
-    let height;
-    let time = 0;
-    let lastTime = 0;
-    let animationFrame;
-    let isVisible = false;
-
-
-    /* ========================================
-       13. CANVAS RESIZE
-    ======================================== */
-
-    function resizeCanvas() {
-
-        if (!banner.isConnected) return;
-
-        width = banner.clientWidth;
-
-        height = banner.clientHeight;
-
-
-        const ratio = Math.min(
-            window.devicePixelRatio || 1,
-            2
-        );
-
-
-        canvas.width = width * ratio;
-
-        canvas.height = height * ratio;
-
-
-        ctx.setTransform(
-            ratio,
-            0,
-            0,
-            ratio,
-            0,
-            0
-        );
-
-
-        drawNetwork();
-
-    }
-
-
-    /* ========================================
-       14. NETWORK GRAPHIC
-    ======================================== */
-
-    function drawNetwork() {
-
-        ctx.clearRect(
-            0,
-            0,
-            width,
-            height
-        );
-
-
-        const columns = Math.ceil(
-            width / settings.particleSpacing
-        );
-
-
-        for (const side of [-1, 1]) {
-
-            const color = side === 1
-                ? settings.bottomColor
-                : settings.topColor;
-
-
-            let previousRow = [];
-
-
-            for (let j = 0; j < settings.rows; j++) {
-
-                const row = [];
-
-                const v = j / (settings.rows - 1);
-
-
-                for (let k = -2; k <= columns + 2; k++) {
-
-                    const seed = k * 73 + j * 57;
-
-
-                    const x =
-                        k * settings.particleSpacing
-                        + 12 * Math.sin(seed)
-                        + 5 * Math.sin(time + seed);
-
-
-                    /* Wave Movement */
-
-                    const wave =
-                        10 * Math.sin(k * 0.25 + time)
-                        + 5 * Math.sin(k * 0.5 - time + j)
-                        + 4 * Math.sin(seed + time);
-
-
-                    const y =
-                        side === -1
-                        ? height * 0.42 * v + wave
-                        : height - height * 0.42 * v + wave;
-
-
-                    const point = { x, y };
-
-                    const index = row.length;
-
-
-                    // 중앙으로 갈수록 그래픽이 연해짐
-
-                    const opacity =
-                        settings.lineOpacity *
-                        (1 - v * 0.75);
-
-
-                    ctx.strokeStyle =
-                        `rgba(${color}, ${opacity})`;
-
-
-                    ctx.lineWidth =
-                        settings.lineWidth;
-
-
-                    /* Connecting Lines */
-
-                    function connect(target) {
-
-                        if (!target) return;
-
-                        ctx.beginPath();
-
-                        ctx.moveTo(x, y);
-
-                        ctx.lineTo(
-                            target.x,
-                            target.y
-                        );
-
-                        ctx.stroke();
-
-                    }
-
-
-                    connect(row[index - 1]);
-
-                    connect(previousRow[index]);
-
-                    connect(previousRow[index - 1]);
-
-
-                    /* Particle */
-
-                    ctx.beginPath();
-
-
-                    ctx.arc(
-                        x,
-                        y,
-                        settings.pointSize,
-                        0,
-                        Math.PI * 2
-                    );
-
-
-                    ctx.fillStyle =
-                        `rgba(${color}, ${0.7 - v * 0.45})`;
-
-
-                    ctx.fill();
-
-
-                    row.push(point);
-
-                }
-
-
-                previousRow = row;
-
-            }
-
-        }
-
-    }
-
-
-    /* ========================================
-       15. ANIMATION
-    ======================================== */
-
-    function animate(timestamp) {
-
-        const elapsed = timestamp - lastTime;
-
-
-        if (elapsed >= 1000 / settings.maxFPS) {
-
-            time +=
-                Math.min(elapsed, 100)
-                / 1000
-                * settings.speed;
-
-
-            drawNetwork();
-
-
-            lastTime = timestamp;
-
-        }
-
-
-        animationFrame =
-            requestAnimationFrame(animate);
-
-    }
-
-
-    function updateAnimation() {
-
-        cancelAnimationFrame(animationFrame);
-
-
-        if (
-            isVisible &&
-            banner.isConnected &&
-            !reducedMotion.matches &&
-            !document.hidden
-        ) {
-
-            lastTime = performance.now();
-
-            animationFrame =
-                requestAnimationFrame(animate);
-
-        }
-
-    }
-
-
-    /* ========================================
-       16. VISIBILITY
-    ======================================== */
-
-    const observer = new IntersectionObserver(entries => {
-
-        isVisible = entries[0].isIntersecting;
-
-        updateAnimation();
-
-    });
-
-
-    /* ========================================
-       17. DISPLAY BANNER
-    ======================================== */
+    // 배너 표시
 
     function updateBanner() {
 
+        heading.hidden = desktop.matches;
+
         if (desktop.matches) {
-
-            // 기존 페이지 제목 숨기기
-
-            originalHeading.hidden = true;
-
-
-            // 상단바 바로 아래 배너 삽입
 
             header.insertAdjacentElement(
                 "afterend",
                 banner
             );
 
-
-            resizeCanvas();
-
-            observer.observe(banner);
-
-
         } else {
 
-            // 모바일 기존 디자인 유지
-
-            originalHeading.hidden = false;
-
-            observer.disconnect();
-
-            isVisible = false;
-
             banner.remove();
-
-            updateAnimation();
 
         }
 
     }
 
 
-    /* ========================================
-       18. EVENT LISTENERS
-    ======================================== */
-
-    window.addEventListener(
-        "resize",
-        resizeCanvas
-    );
-
-
     desktop.addEventListener(
         "change",
         updateBanner
     );
-
-
-    reducedMotion.addEventListener(
-        "change",
-        updateAnimation
-    );
-
-
-    document.addEventListener(
-        "visibilitychange",
-        updateAnimation
-    );
-
 
     updateBanner();
 
