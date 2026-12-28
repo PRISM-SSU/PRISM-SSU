@@ -106,7 +106,7 @@
 
 .professor-info h2 {
     font-family: var(--font-heading);
-    font-size: 36px;
+    font-size: 34px;
     font-weight: 700;
     letter-spacing: -0.04em;
     line-height: 1.3;
@@ -116,7 +116,7 @@
 
 .professor-korean {
     font-family: 'Pretendard', sans-serif;
-    font-size: 21px;
+    font-size: 20px;
     font-weight: 500;
     color: var(--text);
     margin-bottom: 25px;
@@ -124,10 +124,10 @@
 
 .professor-position {
     font-family: var(--font-heading);
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 600;
     color: var(--secondary);
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
 .professor-affiliation {
@@ -141,7 +141,7 @@
 .profile-contact {
     display: grid;
     grid-template-columns: 85px 1fr;
-    row-gap: 12px;
+    row-gap: 8px;
     font-size: 15px;
 }
 
