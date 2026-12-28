@@ -83,11 +83,11 @@ img {
 
 .subpage-graphic {
     width: 100%;
-    height: 100px;
+    height: 90px;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 80px;
+    margin-bottom: 85px;
 
     background: linear-gradient(
         110deg,
@@ -98,12 +98,15 @@ img {
 }
 
 .subpage-graphic h1 {
+    width: min(92%, 1380px);
+    margin: 0 auto;
     font-family: var(--font-heading);
-    font-size: 33px;
+    font-size: 32px;
     font-weight: 600;
     letter-spacing: 0;
     line-height: 1.2;
     color: #FFFFFF;
+    text-align: left;
 }
 
 body[data-page="members"] .subpage-graphic {
