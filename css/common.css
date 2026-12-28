@@ -56,7 +56,7 @@ body {
 body:not([data-page="home"]) .subpage-graphic,
 body:not([data-page="home"]) > main,
 body:not([data-page="home"]) > footer {
-    animation: pageFadeIn 0.5s ease-out;
+    animation: pageFadeIn 1s ease-out;
 }
 a {
     color: inherit;
