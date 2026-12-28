@@ -458,8 +458,13 @@ body[data-page="members"] .subpage-graphic {
 ======================================== */
 
 footer {
-    background: #E2E8F0;
-    border-top: 1px solid #D1D5DB;
+    background: linear-gradient(
+        110deg,
+        #214B80 0%,
+        #102E56 55%,
+        #17516A 100%
+    );
+    border-top: none;
     padding-top: 48px;
     margin-top: 70px;
 }
@@ -525,10 +530,9 @@ footer {
 .footer-divider {
     width: 1px;
     height: 48px;
-    background: #CBD5E1;
+    background: rgba(255, 255, 255, 0.3);
     flex-shrink: 0;
 }
-
 
 /* University Information */
 
@@ -544,15 +548,15 @@ footer {
     font-size: 15px;
     font-weight: 600;
     line-height: 1.5;
-    color: #334155;
+    color: #FFFFFF;
 }
 
 .footer-address {
     font-family: var(--font-body);
     font-size: 14px;
     font-weight: 400;
-    line-height: 1.5;
-    color: #64748B;
+    line-height: 1.6;
+    color: #CBD5E1;
 }
 
 
@@ -562,12 +566,11 @@ footer {
     width: min(88%, var(--content-width));
     margin: 0 auto;
     padding: 18px 0 32px;
-    border-top: 1px solid #D1D5DB;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
     text-align: center;
-    font-family: var(--font-body);
     font-size: 12px;
     line-height: 1.6;
-    color: #64748B;
+    color: #CBD5E1;
 }
 
 /* ========================================
