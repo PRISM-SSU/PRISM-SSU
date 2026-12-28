@@ -39,6 +39,25 @@ body {
     background: var(--background);
     color: var(--text);
 }
+/* ========================================
+   PAGE FADE IN
+======================================== */
+
+@keyframes pageFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+body:not([data-page="home"]) .subpage-graphic,
+body:not([data-page="home"]) > main,
+body:not([data-page="home"]) > footer {
+    animation: pageFadeIn 0.5s ease-out;
+}
 a {
     color: inherit;
     text-decoration: none;
