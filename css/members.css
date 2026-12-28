@@ -246,10 +246,10 @@
     align-items: flex-start;
     gap: 22px;
     min-width: 0;
-    padding: 24px;
-    background: #FFFFFF;
-    border: 1px solid #DCE3EB;
-    border-radius: 4px;
+    padding: 16px;
+    background: transparent;
+    border: 1px solid #CBD5E1;
+    border-radius: 0;
 }
 
 .student-photo {
