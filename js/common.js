@@ -175,19 +175,9 @@ document.getElementById("contact").innerHTML = `
 
     <div class="footer-container">
 
-        <!-- Footer Logos -->
+        <!-- Soongsil University Logo -->
 
         <div class="footer-logos">
-
-            <a href="${base}index.html"
-               class="footer-prism-logo">
-
-                <img src="${base}images/logo/Prism_lab.webp"
-                     alt="PRISM Lab">
-
-            </a>
-
-            <div class="footer-divider"></div>
 
             <a href="https://ssu.ac.kr/"
                class="footer-ssu-logo"
@@ -235,7 +225,6 @@ document.getElementById("contact").innerHTML = `
     </div>
 
 `;
-
 
 /* ========================================
    04. ACTIVE PAGE & LINKS
