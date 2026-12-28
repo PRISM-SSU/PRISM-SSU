@@ -31,7 +31,6 @@
 
 .news-date {
     display: block;
-    width: 100px;
     flex-shrink: 0;
     white-space: nowrap;
     font: 700 16px/1.5 var(--font-heading);
