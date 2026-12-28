@@ -201,38 +201,116 @@
     gap: 30px;
 }
 
+/* Research Card */
+
 .research-card {
     overflow: hidden;
 }
 
+
+/* Image Frame */
+
 .research-graphic {
+    position: relative;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 16 / 10;
     display: flex;
     justify-content: center;
     align-items: center;
     overflow: hidden;
+
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
+
+/* Hover Effect */
+
+.research-graphic:hover {
+    border-color: #94A3B8;
+    box-shadow: 0 4px 14px rgba(12, 40, 82, 0.06);
+}
+
+
+/* Original SVG Fallback */
+
 .graphic-one {
-    background: #EFF4FB;
     color: #456DB7;
 }
 
 .graphic-two {
-    background: #EDF7F7;
     color: #287D83;
 }
 
 .graphic-three {
-    background: #EAF0F8;
     color: #244F84;
 }
 
 .research-graphic svg {
     width: 85%;
     height: 85%;
-    transition: transform 0.5s ease;
+}
+
+
+/* Research Images */
+
+.research-slide {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 12px;
+
+    object-fit: contain;
+    object-position: center;
+
+    opacity: 0;
+
+    transition: opacity 0.8s ease-in-out;
+}
+
+.research-slide.active {
+    opacity: 1;
+}
+
+
+/* Slideshow Indicators */
+
+.research-dots {
+    position: absolute;
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    z-index: 2;
+    pointer-events: none;
+}
+
+.research-dots span {
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: #CBD5E1;
+
+    transition: background 0.3s ease;
+}
+
+.research-dots span.active {
+    background: var(--secondary);
 }
 
 .research-info {
