@@ -568,7 +568,9 @@ desktop.addEventListener(
 
         });
 
-        const latestYear = Math.max(...years);
+        const latestYears = [...new Set(years)]
+    .sort((a, b) => b - a)
+    .slice(0, 2);
 
 
         /* Create Accordion */
@@ -584,8 +586,7 @@ desktop.addEventListener(
 
             const yearText = heading.textContent.trim();
 
-            const isOpen = years[index] === latestYear;
-
+            const isOpen = latestYears.includes(years[index]);
 
             /* Section */
 
