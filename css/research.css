@@ -201,6 +201,9 @@ html:has(.research-detail[open]) { overflow: hidden; }
     letter-spacing: 0;
     color: var(--secondary);
 }
+#detail-group {
+    transform: translateY(3px);
+}
 .detail-close { color: var(--primary); width: 44px; height: 44px; font-size: 32px; }
 .detail-close:hover { background: var(--sub-background); }
 .detail-body {
