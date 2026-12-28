@@ -6,14 +6,14 @@
 
     const researchImages = {
 
-        // Separation Process Modeling and Evaluation
+        // Separation Process Modeling
         separation: "images/research/Process_evaluation.webp",
 
         // Prior-informed Bayesian Optimization
         pibo: "images/research/PrBO.webp",
 
-        // Machine Learning-based Operation
-        operation: null,     // 사진 받으면 여기서 변경
+        // Machine Learning
+        operation: null, // 사진 받으면 여기서 변경
 
         // Direct Air Capture
         dac: "images/research/DAC.webp",
@@ -25,7 +25,201 @@
 
 
     /* ========================================
-       02. BASIC SETTINGS
+       02. HOME SLIDESHOW SETTINGS
+    ======================================== */
+
+    const slideInterval = 3500;
+
+    const homeGroups = [
+
+        // Process Modeling
+        ["separation"],
+
+        // Optimization & ML
+        ["pibo", "operation"],
+
+        // CCUS
+        ["dac", "rpb"]
+
+    ];
+
+
+    /* ========================================
+       03. HOME RESEARCH IMAGES
+    ======================================== */
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    );
+
+    document.querySelectorAll(
+        ".research-grid .research-graphic"
+    ).forEach(function (frame, index) {
+
+        const topics = homeGroups[index];
+
+        if (!topics) return;
+
+        const paths = topics
+            .map(topic => researchImages[topic])
+            .filter(Boolean);
+
+        if (!paths.length) return;
+
+
+        // 이미지 미리 불러오기
+
+        const loading = paths.map(function (path) {
+
+            return new Promise(function (resolve) {
+
+                const image = new Image();
+
+                image.alt = "";
+
+                image.className = "research-slide";
+
+                image.onload = () => resolve(image);
+
+                image.onerror = () => resolve(null);
+
+                image.src = path;
+
+            });
+
+        });
+
+
+        Promise.all(loading).then(function (results) {
+
+            const images = results.filter(Boolean);
+
+            if (!images.length) return;
+
+            frame.replaceChildren();
+
+            images.forEach(function (image, i) {
+
+                if (i === 0) {
+                    image.classList.add("active");
+                }
+
+                frame.appendChild(image);
+
+            });
+
+
+            // 이미지가 한 장이면 고정
+
+            if (images.length === 1) return;
+
+
+            // 슬라이드 위치 표시
+
+            const dots = document.createElement("div");
+
+            dots.className = "research-dots";
+
+            dots.setAttribute("aria-hidden", "true");
+
+            images.forEach(function (_, i) {
+
+                const dot = document.createElement("span");
+
+                if (i === 0) {
+                    dot.classList.add("active");
+                }
+
+                dots.appendChild(dot);
+
+            });
+
+            frame.appendChild(dots);
+
+
+            /* Fade Slideshow */
+
+            let current = 0;
+
+            let timer = null;
+
+            let paused = false;
+
+
+            function nextSlide() {
+
+                images[current].classList.remove("active");
+
+                dots.children[current]
+                    .classList.remove("active");
+
+                current = (current + 1) % images.length;
+
+                images[current].classList.add("active");
+
+                dots.children[current]
+                    .classList.add("active");
+
+            }
+
+
+            function updateSlideshow() {
+
+                clearInterval(timer);
+
+                if (
+                    paused ||
+                    document.hidden ||
+                    reducedMotion.matches
+                ) return;
+
+                timer = setInterval(
+                    nextSlide,
+                    slideInterval
+                );
+
+            }
+
+
+            // 마우스를 올리면 일시정지
+
+            frame.addEventListener("mouseenter", () => {
+
+                paused = true;
+
+                updateSlideshow();
+
+            });
+
+
+            frame.addEventListener("mouseleave", () => {
+
+                paused = false;
+
+                updateSlideshow();
+
+            });
+
+
+            document.addEventListener(
+                "visibilitychange",
+                updateSlideshow
+            );
+
+            reducedMotion.addEventListener(
+                "change",
+                updateSlideshow
+            );
+
+            updateSlideshow();
+
+        });
+
+    });
+
+
+    /* ========================================
+       04. RESEARCH PAGE SETTINGS
     ======================================== */
 
     const details =
@@ -40,11 +234,63 @@
 
 
     /* ========================================
-       03. OPEN RESEARCH DETAIL
+       05. RESEARCH CARD IMAGES
     ======================================== */
 
     document.querySelectorAll(".topic")
         .forEach(function (button) {
+
+            const topic = button.dataset.topic;
+
+            const imagePath = researchImages[topic];
+
+            const svg = button.querySelector("svg");
+
+
+            // 카드 이미지 프레임
+
+            const frame = document.createElement("span");
+
+            frame.className = "topic-image";
+
+            button.appendChild(frame);
+
+
+            // 기존 SVG를 대체 이미지로 보관
+
+            if (svg) {
+
+                frame.appendChild(svg);
+
+            }
+
+
+            // 실제 이미지 불러오기
+
+            if (imagePath) {
+
+                const image = new Image();
+
+                image.alt = "";
+
+                image.onload = function () {
+
+                    if (svg) {
+                        svg.style.display = "none";
+                    }
+
+                    frame.appendChild(image);
+
+                };
+
+                image.src = imagePath;
+
+            }
+
+
+            /* ========================================
+               06. OPEN RESEARCH DETAIL
+            ======================================== */
 
             button.addEventListener("click", function () {
 
@@ -56,11 +302,6 @@
                 const colors =
                     getComputedStyle(group);
 
-                const topic =
-                    button.dataset.topic;
-
-
-                /* Category Colors */
 
                 details.style.setProperty(
                     "--ink",
@@ -73,7 +314,7 @@
                 );
 
 
-                /* Category */
+                // Category
 
                 details.querySelector(
                     "#detail-group"
@@ -81,7 +322,7 @@
                     group.querySelector("h2").textContent;
 
 
-                /* Research Title */
+                // Title
 
                 const title =
                     button.querySelector(
@@ -94,7 +335,7 @@
 
 
                 /* ========================================
-                   04. RESEARCH IMAGE
+                   07. DETAIL IMAGE
                 ======================================== */
 
                 const art =
@@ -102,28 +343,19 @@
 
                 art.replaceChildren();
 
-                const imagePath = researchImages[topic];
-
-
-                // 기존 SVG 그래픽 표시
 
                 function showDefaultGraphic() {
 
-                    const svg =
-                        button.querySelector("svg");
+                    if (!svg) return;
 
-                    if (svg) {
+                    const copySVG = svg.cloneNode(true);
 
-                        art.replaceChildren(
-                            svg.cloneNode(true)
-                        );
+                    copySVG.style.display = "block";
 
-                    }
+                    art.replaceChildren(copySVG);
 
                 }
 
-
-                // 실제 연구 이미지 표시
 
                 if (imagePath) {
 
@@ -133,13 +365,12 @@
                     const imageLink =
                         document.createElement("a");
 
-
                     image.alt = title;
 
                     image.decoding = "async";
 
 
-                    // 사진 클릭 시 원본 확인
+                    // 클릭 시 원본 이미지 열기
 
                     imageLink.href = imagePath;
 
@@ -159,15 +390,14 @@
                     );
 
 
-                    // 이미지 업로드 전 또는 경로 오류 시
-                    // 기존 SVG 그래픽으로 대체
-
                     image.addEventListener(
                         "error",
                         function () {
 
                             if (art.contains(image)) {
+
                                 showDefaultGraphic();
+
                             }
 
                         }
@@ -188,7 +418,7 @@
 
 
                 /* ========================================
-                   05. RESEARCH DESCRIPTION
+                   08. RESEARCH DESCRIPTION
                 ======================================== */
 
                 const copy =
@@ -199,7 +429,8 @@
 
                 text.replaceChildren();
 
-                if (copy) {
+
+                if (copy && copy.content) {
 
                     text.appendChild(
                         copy.content.cloneNode(true)
@@ -208,9 +439,7 @@
                 }
 
 
-                /* ========================================
-                   06. SHOW MODAL
-                ======================================== */
+                /* Show Modal */
 
                 details.showModal();
 
@@ -222,7 +451,7 @@
 
 
     /* ========================================
-       07. CLOSE BUTTON
+       09. CLOSE BUTTON
     ======================================== */
 
     closeButton.addEventListener("click", function () {
@@ -233,7 +462,7 @@
 
 
     /* ========================================
-       08. CLOSE ON BACKDROP CLICK
+       10. BACKDROP CLICK
     ======================================== */
 
     details.addEventListener("click", function (event) {
@@ -257,7 +486,7 @@
 
 
     /* ========================================
-       09. RESTORE FOCUS
+       11. RESTORE FOCUS
     ======================================== */
 
     details.addEventListener("close", function () {
