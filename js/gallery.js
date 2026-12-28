@@ -41,7 +41,8 @@
 
         {
             date: "2026.03.03.",
-            description: "PRISM 연구실 개설",
+            title: "PRISM Lab Opening",
+            description: "PRISM 연구실 개설 & 첫 회식!🥳",
             folder: "Lab_Opening",
             count: 2,
         }
