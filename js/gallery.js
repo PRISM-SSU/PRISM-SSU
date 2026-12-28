@@ -12,7 +12,7 @@
             title: "2026 KIChE Fall Meeting",
             description: "2026 한국화학공학회 추계 학술대회",
             folder: "KIChE_Fall",
-            count: 3
+            count: 4
         },
 
         {
@@ -20,7 +20,7 @@
             title: "2026 PSE Workshop",
             description: "2026 공정한 만남 워크샵",
             folder: "PSE_Workshop",
-            count: 1
+            count: 3
         },
 
         {
