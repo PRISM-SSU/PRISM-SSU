@@ -24,7 +24,7 @@
         },
 
         {
-            date: "2026.08",
+            date: "2026.08.",
             title: "2026 PRISM Summer Workshop",
             description: "2026 PRISM 하계 워크샵",
             folder: "PRISM_Summer_Workshop",
