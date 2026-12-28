@@ -7,7 +7,7 @@
             date: "2026-10",
             category: "Awards",
             text: "**서해민** 석사과정생이 2026 추계 한국화학공학회(KIChE)에서 우수 포스터 발표상을 수상하였습니다.",
-            photo: "images/news/2026-10-haemin-award.webp",
+            photo: "images/news/2026_fall_Haemin_PSE_chair_award.webp",
             alt: "서해민 석사과정생의 우수 포스터 발표상 상장"
         },
         {
@@ -81,7 +81,7 @@
     posts.forEach((post, index) => {
         if (!archive && (!recent || index >= 5)) return;
         const row = make("div", archive ? "news-entry" : "news-item");
-        const date = make("time", "news-date", post.date.replace("-", "."));
+        const date = make("time", "news-date", post.date.replaceAll("-", "."));
         date.dateTime = post.date;
         if (archive) {
             if (year !== post.date.slice(0, 4)) {
