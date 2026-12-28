@@ -8,7 +8,7 @@
     const events = [
 
         {
-            date: "2026.10",
+            date: "2026.10.06. - 10.08.",
             title: "2026 KIChE Fall Meeting",
             description: "2026 한국화학공학회 추계 학술대회",
             folder: "KIChE_Fall",
@@ -16,7 +16,7 @@
         },
 
         {
-            date: "2026.08",
+            date: "2026.08.19. - 08.20.",
             title: "2026 PSE Workshop",
             description: "2026 공정한 만남 워크샵",
             folder: "PSE_Workshop",
@@ -32,7 +32,7 @@
         },
 
         {
-            date: "2026.07–08",
+            date: "2026.07. – 08.",
             title: "2026 Summer Co-curricular Program",
             description: "2026 하계 비교과 프로그램 (AI기반 화학공정 데이터 분석 및 최적화)",
             folder: "Summer_Program",
@@ -40,7 +40,7 @@
         },
 
         {
-            date: "2026.03",
+            date: "2026.03.03.",
             description: "PRISM 연구실 개설",
             folder: "Lab_Opening",
             count: 2,
@@ -283,17 +283,31 @@
 
 
     /* ========================================
-       08. SORT EVENTS
-    ======================================== */
+   08. SORT EVENTS
+======================================== */
 
-    events.sort((a, b) =>
-        b.date.slice(0, 7).localeCompare(
-            a.date.slice(0, 7)
-        )
+function getEventDate(date) {
+
+    const match = date.match(
+        /^(\d{4})\.(\d{2})(?:\.(\d{2}))?/
     );
 
+    if (!match) return 0;
 
-    /* ========================================
+    const year = Number(match[1]);
+    const month = Number(match[2]);
+    const day = Number(match[3] || 0);
+
+    return year * 10000 + month * 100 + day;
+
+}
+
+events.sort((a, b) =>
+    getEventDate(b.date) - getEventDate(a.date)
+);
+
+
+        /* ========================================
        09. CREATE GALLERY
     ======================================== */
 
@@ -346,7 +360,11 @@
         );
 
         frame.append(
-            make("span", "gallery-empty", "사진 준비 중")
+            make(
+                "span",
+                "gallery-empty",
+                "사진 준비 중"
+            )
         );
 
 
@@ -357,35 +375,58 @@
             "gallery-info"
         );
 
+
+        // Event Date
+
+        const date = make(
+            "span",
+            "gallery-date",
+            event.date
+        );
+
+        info.append(date);
+
+
+        // English Title
+
         if (event.title) {
 
-            info.append(
-                make("h3", "", event.title)
+            const title = make(
+                "h3",
+                "",
+                event.title
             );
+
+            info.append(title);
 
         }
 
-        const line = make(
-            event.title ? "p" : "h3",
-            "gallery-caption"
-        );
 
-        line.lang = "ko";
+        // Korean Description
 
-        line.append(
-            make(
-                "span",
-                "gallery-date",
-                "[" + event.date + "]"
-            ),
-            " " + event.description
-        );
+        if (event.description) {
 
-        info.append(line);
+            const description = make(
+                event.title ? "p" : "h3",
+                "gallery-caption",
+                event.description
+            );
+
+            description.lang = "ko";
+
+            info.append(description);
+
+        }
+
+
+        // Assemble Card
 
         card.append(frame, info);
 
         grid.append(card);
+
+
+        // Load Photos
 
         loadPhotos(event, frame);
 
