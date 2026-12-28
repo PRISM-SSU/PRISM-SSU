@@ -659,6 +659,109 @@ footer {
 }
 
 /* ========================================
+   15. YEAR ACCORDION
+======================================== */
+
+/* Year Button */
+
+.year-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    padding: 0 10px 0 0;
+
+    background: transparent;
+    border: none;
+
+    font: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: color 0.25s ease;
+}
+
+
+/* Hover Effect */
+
+.year-toggle:hover {
+    color: var(--secondary);
+}
+
+
+/* Arrow */
+
+.year-arrow {
+    display: block;
+    flex-shrink: 0;
+
+    width: 12px;
+    height: 12px;
+
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+
+    transform: rotate(45deg);
+    margin-bottom: 6px;
+
+    transition:
+        transform 0.3s ease,
+        margin 0.3s ease;
+}
+
+
+/* Open Arrow */
+
+.year-toggle[aria-expanded="true"] .year-arrow {
+    transform: rotate(225deg);
+    margin-bottom: -6px;
+}
+
+
+/* Accordion Animation */
+
+.year-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+
+    opacity: 0;
+
+    transition:
+        grid-template-rows 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.year-panel.is-open {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+
+.year-panel-inner {
+    min-height: 0;
+    min-width: 0;
+    overflow: hidden;
+}
+
+
+/* Closed Section Divider */
+
+.year-section:not(.is-open) {
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* Keyboard Accessibility */
+
+.year-toggle:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 5px;
+}
+
+/* ========================================
    14. REDUCED MOTION
 ======================================== */
 
