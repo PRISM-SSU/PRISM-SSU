@@ -78,56 +78,36 @@ img {
 }
 
 /* ========================================
-   SUBPAGE GRAPHIC BANNER
+   SUBPAGE BANNER
 ======================================== */
 
 .subpage-graphic {
-    position: relative;
     width: 100%;
-    height: 100px;
+    height: 110px;
     display: flex;
     justify-content: center;
     align-items: center;
-    overflow: hidden;
-    margin-bottom: 85px;
+    margin-bottom: 65px;
 
-    background:
-        radial-gradient(
-            ellipse at 100% 100%,
-            #17516A 0%,
-            transparent 60%
-        ),
-        radial-gradient(
-            ellipse at 0% 0%,
-            #214B80 0%,
-            transparent 65%
-        ),
-        #102E56;
-}
-
-.subpage-graphic canvas {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    opacity: 0.75;
-    pointer-events: none;
+    background: linear-gradient(
+        110deg,
+        #214B80 0%,
+        #102E56 55%,
+        #17516A 100%
+    );
 }
 
 .subpage-graphic h1 {
-    position: relative;
-    z-index: 1;
     font-family: var(--font-heading);
     font-size: 36px;
-    font-weight: 700;
-    letter-spacing: -0.035em;
+    font-weight: 600;
+    letter-spacing: 0;
     line-height: 1.2;
     color: #FFFFFF;
-    text-align: center;
 }
 
 body[data-page="members"] .subpage-graphic {
-    margin-bottom: 50px;
+    margin-bottom: 40px;
 }
 
 .page-heading[hidden] {
