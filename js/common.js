@@ -539,3 +539,185 @@ desktop.addEventListener(
     updateBanner();
 
 })();
+
+/* ========================================
+   10. YEAR ACCORDION
+   Publications / News / Gallery
+======================================== */
+
+(() => {
+
+    function initializeYearAccordion() {
+
+        const sections = document.querySelectorAll(
+            ".publication-group, .news-year, .gallery-year"
+        );
+
+        if (!sections.length) return;
+
+
+        /* Find Latest Year */
+
+        const years = Array.from(sections, section => {
+
+            const heading = section.querySelector("h2");
+
+            const match = heading?.textContent.match(/\d{4}/);
+
+            return match ? Number(match[0]) : 0;
+
+        });
+
+        const latestYear = Math.max(...years);
+
+
+        /* Create Accordion */
+
+        sections.forEach((section, index) => {
+
+            const heading = section.querySelector("h2");
+
+            if (!heading) return;
+
+            if (heading.querySelector(".year-toggle")) return;
+
+
+            const yearText = heading.textContent.trim();
+
+            const isOpen = years[index] === latestYear;
+
+
+            /* Section */
+
+            section.classList.add("year-section");
+
+            section.classList.toggle(
+                "is-open",
+                isOpen
+            );
+
+
+            /* Year Button */
+
+            const button = document.createElement("button");
+
+            button.type = "button";
+
+            button.className = "year-toggle";
+
+            button.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
+
+
+            /* Year Text */
+
+            const label = document.createElement("span");
+
+            label.textContent = yearText;
+
+
+            /* Arrow */
+
+            const arrow = document.createElement("span");
+
+            arrow.className = "year-arrow";
+
+            arrow.setAttribute("aria-hidden", "true");
+
+
+            button.append(label, arrow);
+
+            heading.replaceChildren(button);
+
+
+            /* Content Panel */
+
+            const panel = document.createElement("div");
+
+            panel.className = "year-panel";
+
+            panel.id = "year-panel-" + index;
+
+            panel.classList.toggle("is-open", isOpen);
+
+            panel.inert = !isOpen;
+
+            button.setAttribute(
+                "aria-controls",
+                panel.id
+            );
+
+
+            /* Inner Content */
+
+            const inner = document.createElement("div");
+
+            inner.className = "year-panel-inner";
+
+
+            while (heading.nextSibling) {
+
+                inner.appendChild(
+                    heading.nextSibling
+                );
+
+            }
+
+
+            panel.appendChild(inner);
+
+            section.appendChild(panel);
+
+
+            /* Click Event */
+
+            button.addEventListener("click", () => {
+
+                const open =
+                    button.getAttribute("aria-expanded")
+                    !== "true";
+
+                button.setAttribute(
+                    "aria-expanded",
+                    String(open)
+                );
+
+                section.classList.toggle(
+                    "is-open",
+                    open
+                );
+
+                panel.classList.toggle(
+                    "is-open",
+                    open
+                );
+
+                panel.inert = !open;
+
+            });
+
+        });
+
+    }
+
+
+    /* Wait until News and Gallery are created */
+
+    if (document.readyState === "loading" ||
+        document.readyState === "interactive") {
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            initializeYearAccordion,
+            { once: true }
+        );
+
+    } else {
+
+        initializeYearAccordion();
+
+    }
+
+})();
