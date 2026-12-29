@@ -452,18 +452,46 @@
     .cv-content h3 {
         font-size: 17px;
     }
+    /* Current Members: keep the portrait prominent on phones. */
+    .current-page .members-section-title {
+        font-size: 21px;
+    }
+    .members-grid {
+        row-gap: 32px;
+        margin-top: 24px;
+    }
     .student-photo {
-        width: clamp(86px, 24vw, 120px);
+        width: clamp(132px, 34vw, 155px);
     }
     .student-photo span {
         font-size: 25px;
     }
     .member-card {
-        gap: 16px;
-        padding-inline: 0;
+        gap: clamp(12px, 3.6vw, 18px);
+        padding: 0;
     }
     .member-info h3 {
-        font-size: 20px;
+        font-size: 17px;
+        margin-bottom: 2px;
+    }
+    .member-korean {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+    .member-degree,
+    .member-education,
+    .member-research strong,
+    .member-research p,
+    .member-email {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+    .member-education,
+    .member-research {
+        margin-bottom: 6px;
+    }
+    .member-research strong {
+        margin-bottom: 1px;
     }
     .member-group {
         margin-bottom: 65px;
@@ -476,14 +504,17 @@
 }
 
 @media screen and (max-width: 380px) {
-    .member-card {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-    .student-photo {
-        width: 130px;
-    }
     .members-tabs {
         gap: 6px;
+    }
+}
+
+@media screen and (max-width: 359px) {
+    .member-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .student-photo {
+        width: 150px;
     }
 }
