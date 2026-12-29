@@ -95,86 +95,160 @@
 
 .professor-profile {
     display: flex;
-    justify-content: center;
     align-items: center;
-    gap: 75px;
-    background: #ffffff;
-    border: 1px solid #dce2ea;
-    border-left: 5px solid var(--primary);
-    padding: 50px 40px;
-    border-radius: 4px;
-    margin-bottom: 85px;
-}
-.professor-photo {
-    width: 260px;
+    justify-content: flex-start;
+    gap: 7%;
+    padding: 31px 5%;
+    margin-bottom: 68px;
+    background: #fff;
+    border: 0;
+    border-top: 3px solid #102e56;
+    border-bottom: 1px solid #bdcddd;
+    border-radius: 0;
 }
 
-.professor-photo span {
-    font-size: 65px;
+.professor-photo {
+    width: 218px;
+    margin: 0;
+    border: 1px solid #d9e2ec;
+    border-radius: 3px;
 }
+
+.professor-photo span { font-size: 65px; }
 
 .professor-info {
-    flex: 0 1 auto;
-    max-width: 550px;
     text-align: left;
+    flex: 1;
+    min-width: 0;
+    max-width: none;
 }
 
 .professor-info h2 {
-    font-family: var(--font-heading);
-    font-size: 34px;
-    font-weight: 700;
-    letter-spacing: -0.04em;
-    line-height: 1.3;
     color: var(--primary);
-    margin-bottom: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 18px;
+    margin: 0;
+    font: 700 39px/1.25 var(--font-heading);
+    letter-spacing: -0.045em;
 }
 
 .professor-korean {
-    font-family: "Pretendard", sans-serif;
-    font-size: 20px;
     font-weight: 500;
-    color: var(--text);
-    margin-bottom: 25px;
+    margin: 0;
+    color: #556980;
+    font-size: 20px;
+    letter-spacing: -0.025em;
+    white-space: nowrap;
 }
 
 .professor-position {
-    font-family: var(--font-heading);
-    font-size: 17px;
-    font-weight: 600;
-    color: var(--secondary);
-    margin-bottom: 8px;
+    color: #3964aa;
+    margin: 19px 0 7px;
+    font: 700 18px/1.4 var(--font-heading);
 }
 
 .professor-affiliation {
     font-size: 16px;
-    line-height: 1.8;
-    color: #475569;
-    margin-bottom: 25px;
+    margin: 0;
+    line-height: 1.6;
+    color: #425972;
 }
-/* Contact Information */
 
 .profile-contact {
-    display: grid;
-    grid-template-columns: 85px 1fr;
-    row-gap: 8px;
     font-size: 15px;
-}
-
-.profile-contact dt {
-    font-weight: 600;
-    color: var(--primary);
-}
-
-.profile-contact dd {
-    color: #475569;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 36px;
+    border-top: 1px solid #dce5ee;
+    padding-top: 13px;
+    margin-top: 25px;
 }
 
 .profile-contact a {
-    color: var(--secondary);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+    font-weight: 500;
+    color: #234f85;
 }
 
-.profile-contact a:hover {
-    text-decoration: underline;
+.profile-contact a:hover { text-decoration: underline; }
+
+.profile-contact svg {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    stroke: #3e69ad;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+
+@media (max-width: 1000px) {
+    .professor-profile {
+        gap: 5%;
+        padding: 28px 4%;
+        margin-bottom: 54px;
+    }
+
+    .professor-photo { width: 26%; }
+    .professor-info h2 { font-size: 32px; }
+    .profile-contact {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 16px;
+        padding-top: 10px;
+        gap: 0;
+    }
+}
+
+@media (max-width: 650px) {
+    .professor-profile {
+        flex-direction: column;
+        padding: 26px 14px 20px;
+        gap: 20px;
+        margin-bottom: 44px;
+    }
+
+    .professor-photo { width: 148px; }
+
+    .professor-info {
+        width: 100%;
+        text-align: center;
+    }
+
+    .professor-info h2 {
+        justify-content: center;
+        font-size: 26px;
+        column-gap: 10px;
+    }
+
+    .professor-korean { font-size: 16px; }
+    .professor-position {
+        margin: 10px 0 5px;
+        font-size: 15px;
+    }
+
+    .professor-affiliation {
+        font-size: 14px;
+        text-wrap: balance;
+    }
+
+    .profile-contact {
+        align-items: center;
+        margin-top: 18px;
+        padding-top: 10px;
+        font-size: 14px;
+    }
+}
+
+@media (pointer: coarse) {
+    .profile-contact a { min-height: 44px; }
 }
 
 /* EDUCATION & EXPERIENCE */
@@ -366,12 +440,6 @@
     .member-card {
         gap: 20px;
     }
-    .professor-profile {
-        gap: 50px;
-    }
-    .professor-photo {
-        width: 220px;
-    }
 }
 
 @media screen and (max-width: 850px) {
@@ -381,12 +449,6 @@
     }
     .student-photo {
         width: 145px;
-    }
-    .professor-profile {
-        gap: 35px;
-    }
-    .professor-info h2 {
-        font-size: 30px;
     }
     .cv-item {
         grid-template-columns: 170px 1fr;
@@ -416,27 +478,6 @@
         white-space: normal;
         text-align: center;
         line-height: 1.25;
-    }
-    .professor-profile {
-        padding: 28px 5%;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 30px;
-        margin-bottom: 60px;
-    }
-    .professor-photo {
-        width: 190px;
-        margin: 0 auto;
-    }
-    .profile-contact {
-        grid-template-columns: 60px minmax(0, 1fr);
-        overflow-wrap: anywhere;
-    }
-    .professor-info {
-        width: 100%;
-    }
-    .professor-info h2 {
-        font-size: 28px;
     }
     .members-section-title {
         font-size: 24px;
