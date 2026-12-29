@@ -2,7 +2,7 @@
    16. MEMBERS SUB NAVIGATION
 ======================================== */
 
-.member-tabs {
+.members-tabs {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -15,7 +15,7 @@
     border-bottom: none;
 }
 
-.member-tabs a {
+.members-tabs a {
     display: inline-flex;
     justify-content: center;
     align-items: center;
@@ -51,7 +51,7 @@
 
 /* Active Tab */
 
-.member-tabs a.active {
+.members-tabs a.active {
     filter: grayscale(0%);
     opacity: 1;
 
@@ -62,7 +62,7 @@
 
 /* Tab Hover */
 
-.member-tabs a:hover {
+.members-tabs a:hover {
     filter: grayscale(0%);
     opacity: 1;
 
