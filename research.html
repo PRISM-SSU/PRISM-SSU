@@ -1,200 +1,425 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Research | PRISM Lab</title>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Research | PRISM Lab</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+            rel="stylesheet"
+        />
 
-    <!-- Pretendard -->
-    <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+        <!-- Pretendard -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css"
+        />
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/common.css?v=2">
-    <link rel="stylesheet" href="css/research.css?v=6">
-    <script src="js/common.js?v=2" defer></script>
-    <script src="js/research.js?v=6" defer></script>
-</head>
-<body data-page="research">
-    <header class="header" id="shared-header">
-        <a href="index.html">PRISM Lab</a>
-    </header>
-    <main class="section-container research-page">
-        <div class="page-heading"><h1>Research</h1></div>
-        <div class="topic-grid">
-            <section class="topic-group">
-                <h2>Process Modeling</h2>
-                <button type="button" class="topic" data-topic="separation" aria-haspopup="dialog">
-                    <span class="topic-label">
-    Separation Process Modeling and Evaluation
-</span>
+        <!-- CSS -->
+        <link rel="stylesheet" href="css/common.css?v=11" />
+        <link rel="stylesheet" href="css/research.css?v=11" />
+        <script src="js/common.js?v=10" defer></script>
+        <script src="js/research.js?v=10" defer></script>
+    </head>
+    <body data-page="research">
+        <header class="header" id="shared-header">
+            <a href="index.html">PRISM Lab</a>
+        </header>
+        <main class="section-container research-page">
+            <div class="page-heading"><h1>Research</h1></div>
+            <div class="topic-grid">
+                <section class="topic-group">
+                    <h2>Process Modeling</h2>
+                    <button
+                        type="button"
+                        class="topic"
+                        data-topic="separation"
+                        aria-haspopup="dialog"
+                    >
+                        <span class="topic-label">
+                            Separation Process Modeling and Evaluation
+                        </span>
 
-<span class="topic-action">
-    View details
-    <span aria-hidden="true">↗</span>
-</span>
-                    <svg viewBox="0 0 320 160" aria-hidden="true" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M25 85H126M150 23V10H248V30M248 60V74H289M248 74V90H174M150 137V150H250V130M265 115H290"/>
-                        <rect x="126" y="23" width="48" height="114" rx="18" fill="white"/>
-                        <circle cx="248" cy="45" r="15" fill="white"/><circle cx="250" cy="115" r="15" fill="white"/>
-                        <path d="M235 52l8-13 10 12 8-12M237 119l9-12 9 13 8-12M114 80l10 5-10 5M282 69l8 5-8 5M282 110l8 5-8 5"/>
-                        <path stroke="#26aaa5" d="M127 44h35m11 14h-35m-11 14h35m11 14h-35m-11 14h35m11 14h-35"/>
-                        <circle cx="25" cy="85" r="4" fill="#26aaa5" stroke="none"/><circle cx="248" cy="74" r="4" fill="#26aaa5" stroke="none"/>
-                    </svg>
-                </button>
-            </section>
-            <section class="topic-group">
-                <h2>Optimization &amp; ML</h2>
-                <button type="button" class="topic" data-topic="pibo" aria-haspopup="dialog">
-                    <span class="topic-label">
-    Prior-informed <br>Bayesian Optimization (Pr-BO)
-</span>
+                        <span class="topic-action">
+                            View details
+                            <span aria-hidden="true">↗</span>
+                        </span>
+                        <svg
+                            viewBox="0 0 320 160"
+                            aria-hidden="true"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path
+                                d="M25 85H126M150 23V10H248V30M248 60V74H289M248 74V90H174M150 137V150H250V130M265 115H290"
+                            />
+                            <rect x="126" y="23" width="48" height="114" rx="18" fill="white" />
+                            <circle cx="248" cy="45" r="15" fill="white" />
+                            <circle cx="250" cy="115" r="15" fill="white" />
+                            <path
+                                d="M235 52l8-13 10 12 8-12M237 119l9-12 9 13 8-12M114 80l10 5-10 5M282 69l8 5-8 5M282 110l8 5-8 5"
+                            />
+                            <path
+                                stroke="#26aaa5"
+                                d="M127 44h35m11 14h-35m-11 14h35m11 14h-35m-11 14h35m11 14h-35"
+                            />
+                            <circle cx="25" cy="85" r="4" fill="#26aaa5" stroke="none" />
+                            <circle cx="248" cy="74" r="4" fill="#26aaa5" stroke="none" />
+                        </svg>
+                    </button>
+                </section>
+                <section class="topic-group">
+                    <h2>Optimization &amp; ML</h2>
+                    <button type="button" class="topic" data-topic="pibo" aria-haspopup="dialog">
+                        <span class="topic-label">
+                            Prior-informed <br />Bayesian Optimization (Pr-BO)
+                        </span>
 
-<span class="topic-action">
-    View details
-    <span aria-hidden="true">↗</span>
-</span>
-                    <svg viewBox="0 0 320 160" aria-hidden="true" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M26 14V138H298" opacity=".4"/>
-                        <path d="M27 104C67 88 74 18 113 44S159 126 198 58S262 11 295 45L295 101C250 62 245 98 214 117S154 137 105 84S70 130 27 129Z" fill="#a0c5f4" opacity=".46" stroke="none"/>
-                        <path stroke-dasharray="5 6" d="M28 110Q92 2 156 81T294 52" opacity=".5"/>
-                        <path d="M27 117C70 108 77 29 111 65S163 141 202 85S258 36 295 71"/>
-                        <path d="M250 44V137" stroke="#26aaa5" stroke-dasharray="3 5"/>
-                        <circle cx="52" cy="101" r="5" fill="currentColor" stroke="none"/><circle cx="110" cy="64" r="5" fill="currentColor" stroke="none"/><circle cx="155" cy="108" r="5" fill="currentColor" stroke="none"/><circle cx="204" cy="82" r="5" fill="currentColor" stroke="none"/><circle cx="250" cy="44" r="7" fill="#26aaa5" stroke="none"/><circle cx="250" cy="44" r="14" stroke="#26aaa5"/>
-                    </svg>
-                </button>
-                <button type="button" class="topic" data-topic="operation" aria-haspopup="dialog">
-                    <span class="topic-label">
-    Machine Learning (ML)<br>-based Operation
-</span>
+                        <span class="topic-action">
+                            View details
+                            <span aria-hidden="true">↗</span>
+                        </span>
+                        <svg
+                            viewBox="0 0 320 160"
+                            aria-hidden="true"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path d="M26 14V138H298" opacity=".4" />
+                            <path
+                                d="M27 104C67 88 74 18 113 44S159 126 198 58S262 11 295 45L295 101C250 62 245 98 214 117S154 137 105 84S70 130 27 129Z"
+                                fill="#a0c5f4"
+                                opacity=".46"
+                                stroke="none"
+                            />
+                            <path
+                                stroke-dasharray="5 6"
+                                d="M28 110Q92 2 156 81T294 52"
+                                opacity=".5"
+                            />
+                            <path d="M27 117C70 108 77 29 111 65S163 141 202 85S258 36 295 71" />
+                            <path d="M250 44V137" stroke="#26aaa5" stroke-dasharray="3 5" />
+                            <circle cx="52" cy="101" r="5" fill="currentColor" stroke="none" />
+                            <circle cx="110" cy="64" r="5" fill="currentColor" stroke="none" />
+                            <circle cx="155" cy="108" r="5" fill="currentColor" stroke="none" />
+                            <circle cx="204" cy="82" r="5" fill="currentColor" stroke="none" />
+                            <circle cx="250" cy="44" r="7" fill="#26aaa5" stroke="none" />
+                            <circle cx="250" cy="44" r="14" stroke="#26aaa5" />
+                        </svg>
+                    </button>
+                    <button
+                        type="button"
+                        class="topic"
+                        data-topic="operation"
+                        aria-haspopup="dialog"
+                    >
+                        <span class="topic-label">
+                            Machine Learning (ML)<br />-based Operation
+                        </span>
 
-<span class="topic-action">
-    View details
-    <span aria-hidden="true">↗</span>
-</span>
-                    <svg viewBox="0 0 320 160" aria-hidden="true" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 49h14l8-16 10 31 9-15h28M12 111h18l8-15 11 30 7-15h25M226 80h48l-8-8m8 8-8 8" stroke="#26aaa5"/>
-                        <path opacity=".46" d="M82 49L148 21L223 80"/><path opacity=".46" d="M82 49L148 60L223 80"/><path opacity=".46" d="M82 49L148 100L223 80"/><path opacity=".46" d="M82 49L148 139L223 80"/><path opacity=".46" d="M82 111L148 21L223 80"/><path opacity=".46" d="M82 111L148 60L223 80"/><path opacity=".46" d="M82 111L148 100L223 80"/><path opacity=".46" d="M82 111L148 139L223 80"/>
-                        <circle cx="148" cy="21" r="8" fill="currentColor" stroke="none"/><circle cx="148" cy="60" r="8" fill="currentColor" stroke="none"/><circle cx="148" cy="100" r="8" fill="currentColor" stroke="none"/><circle cx="148" cy="139" r="8" fill="currentColor" stroke="none"/><circle cx="82" cy="49" r="8" fill="#26aaa5" stroke="none"/><circle cx="82" cy="111" r="8" fill="#26aaa5" stroke="none"/><circle cx="223" cy="80" r="10" fill="#26aaa5" stroke="none"/><rect x="280" y="54" width="26" height="52" rx="4"/><path d="M293 64v30"/><circle cx="293" cy="76" r="5" fill="#26aaa5" stroke="none"/>
-                    </svg>
-                </button>
-            </section>
-            <section class="topic-group">
-                <h2>CCUS</h2>
-                <button type="button" class="topic" data-topic="dac" aria-haspopup="dialog">
-                    <span class="topic-label">
-    Direct Air Capture (DAC)
-</span>
+                        <span class="topic-action">
+                            View details
+                            <span aria-hidden="true">↗</span>
+                        </span>
+                        <svg
+                            viewBox="0 0 320 160"
+                            aria-hidden="true"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path
+                                d="M12 49h14l8-16 10 31 9-15h28M12 111h18l8-15 11 30 7-15h25M226 80h48l-8-8m8 8-8 8"
+                                stroke="#26aaa5"
+                            />
+                            <path opacity=".46" d="M82 49L148 21L223 80" />
+                            <path opacity=".46" d="M82 49L148 60L223 80" />
+                            <path opacity=".46" d="M82 49L148 100L223 80" />
+                            <path opacity=".46" d="M82 49L148 139L223 80" />
+                            <path opacity=".46" d="M82 111L148 21L223 80" />
+                            <path opacity=".46" d="M82 111L148 60L223 80" />
+                            <path opacity=".46" d="M82 111L148 100L223 80" />
+                            <path opacity=".46" d="M82 111L148 139L223 80" />
+                            <circle cx="148" cy="21" r="8" fill="currentColor" stroke="none" />
+                            <circle cx="148" cy="60" r="8" fill="currentColor" stroke="none" />
+                            <circle cx="148" cy="100" r="8" fill="currentColor" stroke="none" />
+                            <circle cx="148" cy="139" r="8" fill="currentColor" stroke="none" />
+                            <circle cx="82" cy="49" r="8" fill="#26aaa5" stroke="none" />
+                            <circle cx="82" cy="111" r="8" fill="#26aaa5" stroke="none" />
+                            <circle cx="223" cy="80" r="10" fill="#26aaa5" stroke="none" />
+                            <rect x="280" y="54" width="26" height="52" rx="4" />
+                            <path d="M293 64v30" />
+                            <circle cx="293" cy="76" r="5" fill="#26aaa5" stroke="none" />
+                        </svg>
+                    </button>
+                </section>
+                <section class="topic-group">
+                    <h2>CCUS</h2>
+                    <button type="button" class="topic" data-topic="dac" aria-haspopup="dialog">
+                        <span class="topic-label"> Direct Air Capture (DAC) </span>
 
-<span class="topic-action">
-    View details
-    <span aria-hidden="true">↗</span>
-</span>
-                    <svg viewBox="0 0 320 160" aria-hidden="true" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M14 54H104m-76 26h76m-90 26h90M213 54h77m-77 26h91m-91 26h77" opacity=".55"/>
-                        <path d="M96 48l9 6-9 6m0 14 9 6-9 6m0 14 9 6-9 6M281 48l9 6-9 6m14 14 9 6-9 6m-14 14 9 6-9 6"/>
-                        <rect x="113" y="16" width="94" height="128" rx="9" fill="white"/>
-                        <path d="M124 29v102" opacity=".48"/><path d="M136 29v102" opacity=".48"/><path d="M148 29v102" opacity=".48"/><path d="M160 29v102" opacity=".48"/><path d="M172 29v102" opacity=".48"/><path d="M184 29v102" opacity=".48"/><path d="M196 29v102" opacity=".48"/>
-                        <circle cx="37" cy="41" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="84" cy="89" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="60" cy="117" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="128" cy="44" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="141" cy="68" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="151" cy="105" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="175" cy="90" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="186" cy="116" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="191" cy="54" r="4.6" fill="#26aaa5" stroke="none"/><circle cx="161" cy="36" r="4.6" fill="#26aaa5" stroke="none"/>
-                    </svg>
-                </button>
-                <button type="button" class="topic" data-topic="rpb" aria-haspopup="dialog">
-                    <span class="topic-label">
-    Rotating Packed Bed (RPB)<br>-based CO₂ Capture
-</span>
+                        <span class="topic-action">
+                            View details
+                            <span aria-hidden="true">↗</span>
+                        </span>
+                        <svg
+                            viewBox="0 0 320 160"
+                            aria-hidden="true"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path
+                                d="M14 54H104m-76 26h76m-90 26h90M213 54h77m-77 26h91m-91 26h77"
+                                opacity=".55"
+                            />
+                            <path
+                                d="M96 48l9 6-9 6m0 14 9 6-9 6m0 14 9 6-9 6M281 48l9 6-9 6m14 14 9 6-9 6m-14 14 9 6-9 6"
+                            />
+                            <rect x="113" y="16" width="94" height="128" rx="9" fill="white" />
+                            <path d="M124 29v102" opacity=".48" />
+                            <path d="M136 29v102" opacity=".48" />
+                            <path d="M148 29v102" opacity=".48" />
+                            <path d="M160 29v102" opacity=".48" />
+                            <path d="M172 29v102" opacity=".48" />
+                            <path d="M184 29v102" opacity=".48" />
+                            <path d="M196 29v102" opacity=".48" />
+                            <circle cx="37" cy="41" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="84" cy="89" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="60" cy="117" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="128" cy="44" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="141" cy="68" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="151" cy="105" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="175" cy="90" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="186" cy="116" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="191" cy="54" r="4.6" fill="#26aaa5" stroke="none" />
+                            <circle cx="161" cy="36" r="4.6" fill="#26aaa5" stroke="none" />
+                        </svg>
+                    </button>
+                    <button type="button" class="topic" data-topic="rpb" aria-haspopup="dialog">
+                        <span class="topic-label">
+                            Rotating Packed Bed (RPB)<br />-based CO₂ Capture
+                        </span>
 
-<span class="topic-action">
-    View details
-    <span aria-hidden="true">↗</span>
-</span>
-                    <svg viewBox="0 0 320 160" aria-hidden="true" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="160" cy="80" r="69" fill="white"/><circle cx="160" cy="80" r="54" stroke-width="24" stroke-dasharray="2 4" opacity=".65"/><circle cx="160" cy="80" r="30"/>
-                        <path transform="rotate(0 160 80)" stroke="#26aaa5" d="M160 68V21m-5 6 5-6 5 6"/><path transform="rotate(60 160 80)" stroke="#26aaa5" d="M160 68V21m-5 6 5-6 5 6"/><path transform="rotate(120 160 80)" stroke="#26aaa5" d="M160 68V21m-5 6 5-6 5 6"/><path transform="rotate(180 160 80)" stroke="#26aaa5" d="M160 68V21m-5 6 5-6 5 6"/><path transform="rotate(240 160 80)" stroke="#26aaa5" d="M160 68V21m-5 6 5-6 5 6"/><path transform="rotate(300 160 80)" stroke="#26aaa5" d="M160 68V21m-5 6 5-6 5 6"/>
-                        <path d="M50 62a110 110 0 0 1 29-46l-12 2m12-2-1 12M270 98a110 110 0 0 1-29 46l12-2m-12 2 1-12M20 80h69m142 0h69"/>
-                        <circle cx="160" cy="80" r="7" fill="#26aaa5" stroke="none"/>
-                    </svg>
-                </button>
-            </section>
-        </div>
-    </main>
-
-    <dialog class="research-detail" aria-labelledby="detail-title">
-        <div class="detail-head">
-            <strong id="detail-group"></strong>
-            <button class="detail-close" aria-label="Close" autofocus>×</button>
-        </div>
-        <div class="detail-body">
-            <h2 id="detail-title"></h2>
-            <div class="detail-columns">
-                <div class="detail-art"></div>
-                <div class="detail-text"></div>
+                        <span class="topic-action">
+                            View details
+                            <span aria-hidden="true">↗</span>
+                        </span>
+                        <svg
+                            viewBox="0 0 320 160"
+                            aria-hidden="true"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <circle cx="160" cy="80" r="69" fill="white" />
+                            <circle
+                                cx="160"
+                                cy="80"
+                                r="54"
+                                stroke-width="24"
+                                stroke-dasharray="2 4"
+                                opacity=".65"
+                            />
+                            <circle cx="160" cy="80" r="30" />
+                            <path
+                                transform="rotate(0 160 80)"
+                                stroke="#26aaa5"
+                                d="M160 68V21m-5 6 5-6 5 6"
+                            />
+                            <path
+                                transform="rotate(60 160 80)"
+                                stroke="#26aaa5"
+                                d="M160 68V21m-5 6 5-6 5 6"
+                            />
+                            <path
+                                transform="rotate(120 160 80)"
+                                stroke="#26aaa5"
+                                d="M160 68V21m-5 6 5-6 5 6"
+                            />
+                            <path
+                                transform="rotate(180 160 80)"
+                                stroke="#26aaa5"
+                                d="M160 68V21m-5 6 5-6 5 6"
+                            />
+                            <path
+                                transform="rotate(240 160 80)"
+                                stroke="#26aaa5"
+                                d="M160 68V21m-5 6 5-6 5 6"
+                            />
+                            <path
+                                transform="rotate(300 160 80)"
+                                stroke="#26aaa5"
+                                d="M160 68V21m-5 6 5-6 5 6"
+                            />
+                            <path
+                                d="M50 62a110 110 0 0 1 29-46l-12 2m12-2-1 12M270 98a110 110 0 0 1-29 46l12-2m-12 2 1-12M20 80h69m142 0h69"
+                            />
+                            <circle cx="160" cy="80" r="7" fill="#26aaa5" stroke="none" />
+                        </svg>
+                    </button>
+                </section>
             </div>
-        </div>
-    </dialog>
+        </main>
 
-    <!-- Edit English and Korean summaries below. -->
-    <template id="separation">
-        <div lang="en">
-            <p>Our research focuses on Aspen Plus-based modeling and optimization of downstream ethylene glycol (EG)/water separation and purification processes in biorefineries. By coupling Aspen process simulations with a Python-based optimization framework, <strong>we evaluate separation performance, energy consumption, and process feasibility</strong> for the recovery of bio-derived EG. Heat integration and operating condition optimization are performed to enhance energy efficiency and support the design of sustainable bio-based chemical production processes.</p>
-            <p class="associated-member">Associated member: Won Jun Lee</p>
-        </div>
-        <div lang="ko">
-            <p>본 연구는 바이오리파이너리에서 생산된 에틸렌글리콜(EG)의 회수 및 정제를 위한 Aspen Plus 기반 EG/H₂O 분리·정제 공정 모델링과 최적화에 초점을 둡니다. Aspen 공정모사와 Python 기반 최적화 프레임워크를 연동하여 바이오 기반 EG 회수 공정의 <strong>분리 성능, 에너지 소비량, 공정 타당성을 평가</strong>합니다. 또한 열통합과 운전조건 최적화를 통해 에너지 효율을 향상시키고, 지속가능한 바이오 기반 화학제품 생산공정 설계를 지원합니다.</p>
-            <p class="associated-member">참여 연구원: 이원준</p>
-        </div>
-    </template>
+        <dialog class="research-detail" aria-labelledby="detail-title">
+            <div class="detail-head">
+                <strong id="detail-group"></strong>
+                <button class="detail-close" aria-label="Close" autofocus>×</button>
+            </div>
+            <div class="detail-body">
+                <h2 id="detail-title"></h2>
+                <div class="detail-columns">
+                    <div class="detail-art"></div>
+                    <div class="detail-text"></div>
+                </div>
+            </div>
+        </dialog>
 
-    <template id="pibo">
-        <div lang="en">
-            <p>Our research focuses on developing <strong>Prior-Informed Bayesian Optimization (PrBO) methods</strong> that incorporate physical and engineering knowledge to enable efficient optimization of complicated chemical processes. Rigorous process simulations are computationally expensive, making repeated optimization both time- and resource-intensive. To address this challenge, we use performance estimates derived from <strong>thermodynamic equilibrium, simplified models, and existing operating data as prior information</strong>. This approach enables promising operating regions to be identified with a limited number of process evaluations, thereby improving the search efficiency and reliability of conventional optimization methods.</p>
-            <p class="associated-member">Associated member: Haemin Seo</p>
-        </div>
-        <div lang="ko">
-            <p>본 연구는 물리적·공학적 사전지식을 베이지안 최적화에 반영하여, 복잡한 화학공정의 최적 운전조건을 더욱 효율적으로 탐색하는 <strong>Prior-Informed Bayesian Optimization (PrBO) 방법론</strong>을 개발하는 데 초점을 둡니다. 상세 공정 시뮬레이션은 높은 계산비용으로 인해 반복적인 최적화에 많은 계산 자원이 소요되므로, 이를 보완하기 위해 <strong>열역학적 평형·모델 단순화·기존 운전 데이터 등으로부터 얻은 성능 정보를 사전정보로 활용</strong>합니다. 이를 통해 제한된 공정 평가만으로도 유망한 운전영역을 빠르게 식별하고, 기존 최적화 방법론의 탐색 효율과 신뢰성을 보다 더 향상시킵니다.</p>
-            <p class="associated-member">참여 연구원: 서해민</p>
-        </div>
-    </template>
+        <!-- Edit English and Korean summaries below. -->
+        <template id="separation">
+            <div lang="en">
+                <p>
+                    Our research focuses on Aspen Plus-based modeling and optimization of downstream
+                    ethylene glycol (EG)/water separation and purification processes in
+                    biorefineries. By coupling Aspen process simulations with a Python-based
+                    optimization framework,
+                    <strong
+                        >we evaluate separation performance, energy consumption, and process
+                        feasibility</strong
+                    >
+                    for the recovery of bio-derived EG. Heat integration and operating condition
+                    optimization are performed to enhance energy efficiency and support the design
+                    of sustainable bio-based chemical production processes.
+                </p>
+                <p class="associated-member">Associated member: Won Jun Lee</p>
+            </div>
+            <div lang="ko">
+                <p>
+                    본 연구는 바이오리파이너리에서 생산된 에틸렌글리콜(EG)의 회수 및 정제를 위한
+                    Aspen Plus 기반 EG/H₂O 분리·정제 공정 모델링과 최적화에 초점을 둡니다. Aspen
+                    공정모사와 Python 기반 최적화 프레임워크를 연동하여 바이오 기반 EG 회수 공정의
+                    <strong>분리 성능, 에너지 소비량, 공정 타당성을 평가</strong>합니다. 또한
+                    열통합과 운전조건 최적화를 통해 에너지 효율을 향상시키고, 지속가능한 바이오 기반
+                    화학제품 생산공정 설계를 지원합니다.
+                </p>
+                <p class="associated-member">참여 연구원: 이원준</p>
+            </div>
+        </template>
 
-    <template id="operation">
-        <p>To Be Updated</p>
-    </template>
+        <template id="pibo">
+            <div lang="en">
+                <p>
+                    Our research focuses on developing
+                    <strong>Prior-Informed Bayesian Optimization (PrBO) methods</strong> that
+                    incorporate physical and engineering knowledge to enable efficient optimization
+                    of complicated chemical processes. Rigorous process simulations are
+                    computationally expensive, making repeated optimization both time- and
+                    resource-intensive. To address this challenge, we use performance estimates
+                    derived from
+                    <strong
+                        >thermodynamic equilibrium, simplified models, and existing operating data
+                        as prior information</strong
+                    >. This approach enables promising operating regions to be identified with a
+                    limited number of process evaluations, thereby improving the search efficiency
+                    and reliability of conventional optimization methods.
+                </p>
+                <p class="associated-member">Associated member: Haemin Seo</p>
+            </div>
+            <div lang="ko">
+                <p>
+                    본 연구는 물리적·공학적 사전지식을 베이지안 최적화에 반영하여, 복잡한 화학공정의
+                    최적 운전조건을 더욱 효율적으로 탐색하는
+                    <strong>Prior-Informed Bayesian Optimization (PrBO) 방법론</strong>을 개발하는
+                    데 초점을 둡니다. 상세 공정 시뮬레이션은 높은 계산비용으로 인해 반복적인
+                    최적화에 많은 계산 자원이 소요되므로, 이를 보완하기 위해
+                    <strong
+                        >열역학적 평형·모델 단순화·기존 운전 데이터 등으로부터 얻은 성능 정보를
+                        사전정보로 활용</strong
+                    >합니다. 이를 통해 제한된 공정 평가만으로도 유망한 운전영역을 빠르게 식별하고,
+                    기존 최적화 방법론의 탐색 효율과 신뢰성을 보다 더 향상시킵니다.
+                </p>
+                <p class="associated-member">참여 연구원: 서해민</p>
+            </div>
+        </template>
 
-    <template id="dac">
-        <div lang="en">
-            <p>Our research aims to advance <strong>Direct Air Capture (DAC)</strong> technologies through dynamic modeling, optimization, and climate-aware process design. We develop detailed process models that capture the interactions among sorbent behavior, operating conditions, and ambient climate, and use <strong>Bayesian Optimization (BO)</strong> to efficiently search for high-performance operating strategies. Through this approach, we seek to improve the energy efficiency and adaptability of DAC systems and to support their practical deployment across diverse environmental conditions.</p>
-            <p class="associated-member">Associated member: Haemin Seo</p>
-        </div>
-        <div lang="ko">
-            <p>본 연구는 동적 모델링, 최적화, 그리고 기후 변동을 고려한 공정 설계를 통해 <strong>공기직접포집 (DAC)</strong> 기술의 성능을 정량적으로 평가하고 고도화하는 데 중점을 둡니다. 이를 위해 흡착제 거동, 운전 조건, 주변 기후 요건 사이의 상호작용을 반영할 수 있는 상세 공정 모델을 개발하고, <strong>베이지안 최적화(BO)를 활용</strong>하여 에너지 효율이 높고 성능이 우수한 운전 전략을 효율적으로 탐색합니다. 나아가 다양한 환경 조건에서의 DAC 시스템의 실질적인 적용 가능성을 평가하고, 지역별 특성을 고려한 배치 및 운전 전략 수립에 기여합니다.</p>
-            <p class="associated-member">참여 연구원: 서해민</p>
-        </div>
-    </template>
+        <template id="operation">
+            <p>To Be Updated</p>
+        </template>
 
-    <template id="rpb">
-        <div lang="en">
-            <p>Our research focuses on enhancing the performance of CO₂ capture processes through <strong>Process Intensification (PI) using Rotating Packed Beds (RPBs)</strong>. The high centrifugal force generated by RPBs enhances mass transfer, enabling compact and energy-efficient separation units. We conduct process modeling, performance evaluation, cost-based optimization, and scale-up feasibility studies of <strong>RPB-based CO₂ capture technologies</strong>, while exploring their potential applications in sustainable energy systems.</p>
-            <p class="associated-member">Associated member: Howoun Jung</p>
-        </div>
-        <div lang="ko">
-            <p>본 연구는 <strong>회전충전층(RPB)을 활용한 공정강화(PI)</strong> 기술을 통해 기체 흡수 및 분리 공정의 성능을 향상시키는 데 초점을 둡니다. RPB는 높은 원심력을 바탕으로 물질전달을 크게 증진시켜 장치 소형화와 공정 효율 향상에 유리한 장치입니다. 저희는 <strong>RPB 기반 CO₂ 포집 공정</strong>의 모델링, 성능 평가, 비용 단위 최적화와 규모화 가능성 탐색을 수행하며, 지속가능 분리/에너지 시스템에의 적용 가능성을 연구합니다.</p>
-            <p class="associated-member">참여 연구원: 정호원</p>
-        </div>
-    </template>
+        <template id="dac">
+            <div lang="en">
+                <p>
+                    Our research aims to advance
+                    <strong>Direct Air Capture (DAC)</strong> technologies through dynamic modeling,
+                    optimization, and climate-aware process design. We develop detailed process
+                    models that capture the interactions among sorbent behavior, operating
+                    conditions, and ambient climate, and use
+                    <strong>Bayesian Optimization (BO)</strong> to efficiently search for
+                    high-performance operating strategies. Through this approach, we seek to improve
+                    the energy efficiency and adaptability of DAC systems and to support their
+                    practical deployment across diverse environmental conditions.
+                </p>
+                <p class="associated-member">Associated member: Haemin Seo</p>
+            </div>
+            <div lang="ko">
+                <p>
+                    본 연구는 동적 모델링, 최적화, 그리고 기후 변동을 고려한 공정 설계를 통해
+                    <strong>공기직접포집 (DAC)</strong> 기술의 성능을 정량적으로 평가하고 고도화하는
+                    데 중점을 둡니다. 이를 위해 흡착제 거동, 운전 조건, 주변 기후 요건 사이의
+                    상호작용을 반영할 수 있는 상세 공정 모델을 개발하고,
+                    <strong>베이지안 최적화(BO)를 활용</strong>하여 에너지 효율이 높고 성능이 우수한
+                    운전 전략을 효율적으로 탐색합니다. 나아가 다양한 환경 조건에서의 DAC 시스템의
+                    실질적인 적용 가능성을 평가하고, 지역별 특성을 고려한 배치 및 운전 전략 수립에
+                    기여합니다.
+                </p>
+                <p class="associated-member">참여 연구원: 서해민</p>
+            </div>
+        </template>
 
-    <footer id="contact"></footer>
-</body>
+        <template id="rpb">
+            <div lang="en">
+                <p>
+                    Our research focuses on enhancing the performance of CO₂ capture processes
+                    through
+                    <strong>Process Intensification (PI) using Rotating Packed Beds (RPBs)</strong>.
+                    The high centrifugal force generated by RPBs enhances mass transfer, enabling
+                    compact and energy-efficient separation units. We conduct process modeling,
+                    performance evaluation, cost-based optimization, and scale-up feasibility
+                    studies of <strong>RPB-based CO₂ capture technologies</strong>, while exploring
+                    their potential applications in sustainable energy systems.
+                </p>
+                <p class="associated-member">Associated member: Howoun Jung</p>
+            </div>
+            <div lang="ko">
+                <p>
+                    본 연구는 <strong>회전충전층(RPB)을 활용한 공정강화(PI)</strong> 기술을 통해
+                    기체 흡수 및 분리 공정의 성능을 향상시키는 데 초점을 둡니다. RPB는 높은 원심력을
+                    바탕으로 물질전달을 크게 증진시켜 장치 소형화와 공정 효율 향상에 유리한
+                    장치입니다. 저희는 <strong>RPB 기반 CO₂ 포집 공정</strong>의 모델링, 성능 평가,
+                    비용 단위 최적화와 규모화 가능성 탐색을 수행하며, 지속가능 분리/에너지
+                    시스템에의 적용 가능성을 연구합니다.
+                </p>
+                <p class="associated-member">참여 연구원: 정호원</p>
+            </div>
+        </template>
+
+        <footer id="contact"></footer>
+    </body>
 </html>
