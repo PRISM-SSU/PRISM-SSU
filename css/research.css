@@ -184,19 +184,40 @@
 
 @media (width > 960px) {
 
-    /* Category Heading */
+        /* ========================================
+       Category Heading
+    ======================================== */
 
     .topic-group h2 {
         display: flex;
         align-items: center;
 
-        gap: 18px;
+        width: 100%;
+        height: 68px;
 
-        font-size: 26px;
+        gap: 24px;
+
+        background: var(--wash);
+
+        color: var(--ink);
+
+        font-family: var(--font-heading);
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 1.3;
+        letter-spacing: -0.03em;
+
+        border-radius: 4px;
+
+        overflow: hidden;
+
+        margin: 0;
     }
 
 
-    /* Category Number & Vertical Divider */
+    /* ========================================
+       Category Number
+    ======================================== */
 
     .topic-group h2::before {
         content: counter(
@@ -205,35 +226,42 @@
         );
 
         display: flex;
+        justify-content: center;
         align-items: center;
 
-        height: 30px;
+        width: 90px;
+        height: 100%;
 
-        padding-right: 18px;
+        flex-shrink: 0;
 
-        border-right: 3px solid var(--accent);
+        background: var(--ink);
 
-        font-size: 38px;
+        color: #FFFFFF;
+
+        font-family: var(--font-heading);
+        font-size: 34px;
         font-weight: 700;
         line-height: 1;
-        letter-spacing: -0.045em;
-
-        color: #B3C5DB;
+        letter-spacing: -0.035em;
     }
 
 
-    /* Horizontal Divider */
+    /* ========================================
+       Right Vertical Divider
+    ======================================== */
 
     .topic-group h2::after {
         content: "";
 
-        flex: 1;
+        width: 5px;
+        height: 100%;
 
-        height: 1px;
+        margin-left: auto;
 
-        background: var(--border);
+        flex-shrink: 0;
+
+        background: var(--ink);
     }
-
 
     /* ========================================
        Research Card
