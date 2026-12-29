@@ -469,7 +469,7 @@
     ======================================== */
 
     .topic.is-dimmed {
-        filter: grayscale(100%);
+        filter: grayscale(70%);
 
         opacity: 0.4;
 
