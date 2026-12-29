@@ -2,10 +2,6 @@
     padding-bottom: 104px;
 }
 
-.publications-page .page-heading {
-    padding-block: 58px 48px;
-}
-
 .publication-group + .publication-group {
     margin-top: 56px;
 }
@@ -13,7 +9,7 @@
 .publication-group h2 {
     color: var(--primary);
     font: 700 28px/1.25 var(--font-heading);
-    letter-spacing: -.03em;
+    letter-spacing: -0.03em;
     border-left: 4px solid var(--accent);
     padding-left: 18px;
     margin-bottom: 16px;
@@ -50,35 +46,28 @@
     font-style: italic;
 }
 
-/* ========================================
-   PUBLICATION LINKS
-======================================== */
+/* PUBLICATION LINKS */
 
 .publication-link {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-
     margin-left: 10px;
-
     font-family: var(--font-heading);
     font-size: 15px;
     font-weight: 700;
     line-height: 1.4;
-
-    color: #59358C;
-
+    color: #59358c;
     white-space: nowrap;
     vertical-align: baseline;
     text-decoration: none;
-
     transition:
         color 0.25s ease,
         transform 0.25s ease;
 }
 
 .publication-link:hover {
-    color: #3E206B;
+    color: #3e206b;
     transform: translateY(-3px);
 }
 
@@ -86,7 +75,6 @@
     width: 14px;
     height: 14px;
     flex-shrink: 0;
-
     fill: none;
     stroke: currentColor;
     stroke-width: 2;
@@ -95,7 +83,7 @@
 }
 
 .publication-link:focus-visible {
-    outline: 2px solid #70529E;
+    outline: 2px solid #70529e;
     outline-offset: 4px;
 }
 
@@ -119,4 +107,3 @@
         gap: 10px;
     }
 }
-
