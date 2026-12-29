@@ -262,7 +262,7 @@
     // 현재 선택된 연구 분야
     // null이면 전체 연구 분야 표시
 
-    let selectedCategory = null;
+    let selectedCategory = 0;
 
 
     // 카테고리 버튼 목록
@@ -386,9 +386,11 @@
 
     if (topicGrid) {
 
-        topicGrid.before(filterContainer);
+    topicGrid.before(filterContainer);
 
-    }
+    updateResearchFilter();
+
+}
 
 
     /* ========================================
