@@ -1,59 +1,49 @@
-/* DESIGN SYSTEM */
+/* ========================================
+   01. DESIGN SYSTEM
+======================================== */
+
 :root {
     /* Brand Colors */
-    --primary: #0c2852;
-    --secondary: #456db7;
-    --accent: #40b8b5;
+    --primary: #0C2852;
+    --secondary: #456DB7;
+    --accent: #40B8B5;
+
     /* Background */
-    /* Background */
-    --background: #ffffff;
-    --sub-background: #f1f5f9;
+    --background: #FFFFFF;
+    --sub-background: #F1F5F9;
+
     /* Text */
-    --text: #1e293b;
-    --text-muted: #64748b;
+    --text: #1E293B;
+    --text-muted: #64748B;
+
     /* Border */
-    --border: #e2e8f0;
+    --border: #E2E8F0;
+
     /* Typography */
     --font-heading: "Manrope", "Pretendard", sans-serif;
     --font-body: "Inter", "Pretendard", sans-serif;
+
     /* Layout */
     --content-width: 1200px;
     --header-height: 80px;
 }
 
-/* BASIC SETTINGS */
+
+/* ========================================
+   02. RESET
+======================================== */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 html {
     -webkit-text-size-adjust: 100%;
     scroll-behavior: smooth;
     scroll-padding-top: calc(var(--header-height) + 30px);
 }
+
 body {
     font-family: var(--font-body);
-    background: var(--background);
-    color: var(--text);
-}
-a {
-    color: inherit;
-    text-decoration: none;
-}
-button {
-    font: inherit;
-    cursor: pointer;
-    border: none;
-    background: none;
-}
-img {
-    display: block;
-    max-width: 100%;
-}
-[lang="ko"] {
-    font-family: "Pretendard", sans-serif;
-    word-break: keep-all;
-}
-
-.section-container {
