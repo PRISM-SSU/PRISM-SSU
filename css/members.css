@@ -120,11 +120,19 @@
 
 .professor-profile {
     display: flex;
+    justify-content: center;
     align-items: center;
+
     gap: 75px;
+
+    background: #F5F4F0;
+
+    padding: 50px 40px;
+
+    border-radius: 4px;
+
     margin-bottom: 85px;
 }
-
 .professor-photo {
     width: 260px;
 }
@@ -134,7 +142,11 @@
 }
 
 .professor-info {
-    flex: 1;
+    flex: 0 1 auto;
+
+    max-width: 550px;
+
+    text-align: left;
 }
 
 .professor-info h2 {
