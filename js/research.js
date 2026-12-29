@@ -232,6 +232,226 @@
 
     let lastTopic = null;
 
+        /* ========================================
+       04-1. RESEARCH CATEGORY FILTER
+    ======================================== */
+
+    const topicGrid =
+        document.querySelector(".topic-grid");
+
+    const topicGroups =
+        document.querySelectorAll(".topic-group");
+
+    const filterContainer =
+        document.createElement("div");
+
+    filterContainer.className =
+        "research-filters";
+
+    filterContainer.setAttribute(
+        "role",
+        "group"
+    );
+
+    filterContainer.setAttribute(
+        "aria-label",
+        "Research categories"
+    );
+
+
+    // 현재 선택된 연구 분야
+    // null이면 전체 연구 분야 표시
+
+    let selectedCategory = null;
+
+
+    // 카테고리 버튼 목록
+
+    const filterButtons = [];
+
+
+    /* ========================================
+       Create Category Buttons
+    ======================================== */
+
+    topicGroups.forEach(function (group, index) {
+
+        const heading =
+            group.querySelector("h2");
+
+        if (!heading) return;
+
+
+        // 연구 분야 이름
+
+        const categoryName =
+            heading.textContent.trim();
+
+
+        // 연구 분야별 고유 색상
+
+        const colors =
+            getComputedStyle(group);
+
+        const categoryColor =
+            colors.getPropertyValue("--ink").trim();
+
+
+        // 버튼 생성
+
+        const button =
+            document.createElement("button");
+
+        button.type = "button";
+
+        button.className =
+            "research-filter";
+
+        button.style.setProperty(
+            "--ink",
+            categoryColor
+        );
+
+        button.setAttribute(
+            "aria-pressed",
+            "false"
+        );
+
+
+        // 연구 분야 번호 생성
+
+        const number =
+            document.createElement("span");
+
+        number.className =
+            "research-filter-number";
+
+        number.textContent =
+            String(index + 1).padStart(2, "0");
+
+        number.setAttribute(
+            "aria-hidden",
+            "true"
+        );
+
+
+        // 연구 분야 제목 생성
+
+        const label =
+            document.createElement("span");
+
+        label.className =
+            "research-filter-label";
+
+        label.textContent =
+            categoryName;
+
+
+        // 버튼 내부 구성
+
+        button.append(number, label);
+
+
+        // 버튼 클릭 이벤트
+
+        button.addEventListener("click", function () {
+
+            if (selectedCategory === index) {
+
+                selectedCategory = null;
+
+            } else {
+
+                selectedCategory = index;
+
+            }
+
+            updateResearchFilter();
+
+        });
+
+
+        // 버튼 등록
+
+        filterButtons.push(button);
+
+        filterContainer.appendChild(button);
+
+    });
+
+
+    /* ========================================
+       Insert Category Buttons
+    ======================================== */
+
+    if (topicGrid) {
+
+        topicGrid.before(filterContainer);
+
+    }
+
+
+    /* ========================================
+       Update Research Filter
+    ======================================== */
+
+    function updateResearchFilter() {
+
+        // 상단 연구 분야 버튼 상태 변경
+
+        filterButtons.forEach(function (button, index) {
+
+            const isActive =
+                selectedCategory === index;
+
+            const isInactive =
+                selectedCategory !== null &&
+                selectedCategory !== index;
+
+
+            button.classList.toggle(
+                "is-active",
+                isActive
+            );
+
+            button.classList.toggle(
+                "is-inactive",
+                isInactive
+            );
+
+            button.setAttribute(
+                "aria-pressed",
+                String(isActive)
+            );
+
+        });
+
+
+        // 연구 카드 색상 변경
+
+        topicGroups.forEach(function (group, index) {
+
+            const cards =
+                group.querySelectorAll(".topic");
+
+            const isDimmed =
+                selectedCategory !== null &&
+                selectedCategory !== index;
+
+
+            cards.forEach(function (card) {
+
+                card.classList.toggle(
+                    "is-dimmed",
+                    isDimmed
+                );
+
+            });
+
+        });
+
+    }
+
 
     /* ========================================
        05. RESEARCH CARD IMAGES
