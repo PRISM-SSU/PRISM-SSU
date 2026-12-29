@@ -279,10 +279,10 @@
     filter: grayscale(0%);
 }
 
-    .research-filter:focus-visible {
-        outline: 3px solid var(--accent);
-        outline-offset: 4px;
-    }
+.research-filter:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
 
 
     /* ========================================
