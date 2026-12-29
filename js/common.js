@@ -220,19 +220,9 @@
 
         banner.appendChild(title);
 
-        // 배너 표시
-
-        function updateBanner() {
-            heading.hidden = desktop.matches;
-            if (desktop.matches) {
-                header.insertAdjacentElement("afterend", banner);
-            } else {
-                banner.remove();
-            }
-        }
-
-        desktop.addEventListener("change", updateBanner);
-        updateBanner();
+        // 모든 화면에서 같은 제목 배너를 사용하고, 크기만 CSS로 조정합니다.
+        heading.hidden = true;
+        header.insertAdjacentElement("afterend", banner);
     })();
 
     /* YEAR ACCORDION
