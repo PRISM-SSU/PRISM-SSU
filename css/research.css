@@ -230,11 +230,11 @@
         cursor: pointer;
 
         transition:
-            background-color 0.35s ease,
-            transform 0.25s ease,
-            box-shadow 0.25s ease,
-            opacity 0.35s ease;
-    }
+    background-color 0.35s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    opacity 0.35s ease,
+    filter 0.35s ease;
 
 
     /* Category Number */
@@ -272,12 +272,12 @@
     /* Unselected Button */
 
     .research-filter.is-inactive {
-        background: #929BA8;
-    }
+    filter: grayscale(70%);
+}
 
-    .research-filter.is-inactive:hover {
-        background: var(--ink);
-    }
+.research-filter.is-inactive:hover {
+    filter: grayscale(0%);
+}
 
     .research-filter:focus-visible {
         outline: 3px solid var(--accent);
