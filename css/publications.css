@@ -50,6 +50,55 @@
     font-style: italic;
 }
 
+/* ========================================
+   PUBLICATION LINKS
+======================================== */
+
+.publication-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    margin-left: 10px;
+
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    color: #70529E;
+
+    white-space: nowrap;
+    vertical-align: baseline;
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.publication-link:hover {
+    color: #503578;
+    transform: translateY(-3px);
+}
+
+.publication-link svg {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.publication-link:focus-visible {
+    outline: 2px solid #70529E;
+    outline-offset: 4px;
+}
+
 @media (max-width: 700px) {
     .publications-page {
         padding-bottom: 64px;
