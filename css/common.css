@@ -47,3 +47,13 @@ button {
     border: none;
     background: none;
 }
+img {
+    display: block;
+    max-width: 100%;
+}
+[lang="ko"] {
+    font-family: "Pretendard", sans-serif;
+    word-break: keep-all;
+}
+
+.section-container {
