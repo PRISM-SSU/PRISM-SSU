@@ -559,8 +559,7 @@ desktop.addEventListener(
 
         const latestYears = [...new Set(years)]
     .sort((a, b) => b - a)
-    .slice(0, 2);
-
+    .slice(0, page === "publications" ? 3 : 2);
 
         /* Create Accordion */
 
