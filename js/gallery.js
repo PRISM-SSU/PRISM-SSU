@@ -16,14 +16,14 @@
             count: 3,
         },
         {
-            date: "2026.08.",
+            date: "2026.08.07.",
             title: "2026 PRISM Summer Workshop",
             description: "2026 PRISM 하계 워크샵",
             folder: "PRISM_Summer_Workshop",
             count: 3,
         },
         {
-            date: "2026.07. – 08.",
+            date: "2026.06.23 – 08.31.",
             title: "2026 Summer Co-curricular Program",
             description: "2026 하계 비교과 프로그램 (AI기반 화학공정 데이터 분석 및 최적화)",
             folder: "Summer_Program",
