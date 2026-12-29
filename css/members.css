@@ -47,3 +47,443 @@
 .members-tabs a:hover {
     filter: grayscale(0%);
     opacity: 1;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(12, 40, 82, 0.15);
+}
+/* PROFILE PHOTO */
+
+.profile-photo {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #edf3fa;
+    overflow: hidden;
+    flex-shrink: 0;
+    aspect-ratio: 3 / 4;
+    border: 1px solid #cbd5e1;
+}
+
+.profile-photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    z-index: 1;
+}
+
+.profile-photo img[hidden] {
+    display: none;
+}
+
+.profile-photo span {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    color: #6785ac;
+}
+
+/* PROFESSOR PROFILE */
+
+.professor-page {
+    max-width: 1050px;
+    padding-bottom: 120px;
+}
+
+.professor-profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 75px;
+    background: #ffffff;
+    border: 1px solid #dce2ea;
+    border-left: 5px solid var(--primary);
+    padding: 50px 40px;
+    border-radius: 4px;
+    margin-bottom: 85px;
+}
+.professor-photo {
+    width: 260px;
+}
+
+.professor-photo span {
+    font-size: 65px;
+}
+
+.professor-info {
+    flex: 0 1 auto;
+    max-width: 550px;
+    text-align: left;
+}
+
+.professor-info h2 {
+    font-family: var(--font-heading);
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.3;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.professor-korean {
+    font-family: "Pretendard", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+.professor-position {
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+.professor-affiliation {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #475569;
+    margin-bottom: 25px;
+}
+/* Contact Information */
+
+.profile-contact {
+    display: grid;
+    grid-template-columns: 85px 1fr;
+    row-gap: 8px;
+    font-size: 15px;
+}
+
+.profile-contact dt {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.profile-contact dd {
+    color: #475569;
+}
+
+.profile-contact a {
+    color: var(--secondary);
+}
+
+.profile-contact a:hover {
+    text-decoration: underline;
+}
+
+/* EDUCATION & EXPERIENCE */
+
+.cv-section {
+    margin-top: 50px;
+}
+
+.members-section-title {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    color: var(--primary);
+    padding-bottom: 18px;
+    border-bottom: 2px solid var(--primary);
+}
+
+.cv-item {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 25px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.cv-date {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--secondary);
+    line-height: 1.5;
+}
+
+.cv-content h3 {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.cv-content p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #475569;
+}
+
+.cv-content .advisor {
+    margin-top: 3px;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* CURRENT MEMBERS */
+
+.current-page {
+    padding-bottom: 120px;
+}
+
+.member-group {
+    margin-bottom: 90px;
+}
+
+.member-group:last-child {
+    margin-bottom: 0;
+}
+
+.members-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 25px;
+    row-gap: 25px;
+    margin-top: 30px;
+}
+
+.member-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    min-width: 0;
+    padding: 16px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.student-photo {
+    width: 150px;
+}
+
+.member-info {
+    flex: 1;
+    min-width: 0;
+    padding-top: 0;
+}
+
+.member-info h3 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    color: var(--primary);
+    line-height: 1.25;
+    margin-bottom: 3px;
+}
+
+.member-korean {
+    font-family: "Pretendard", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #475569;
+    margin-bottom: 9px;
+}
+
+.member-degree {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--secondary);
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.member-education {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.4;
+    margin-bottom: 9px;
+}
+
+.member-research {
+    margin-bottom: 9px;
+}
+
+.member-research strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 3px;
+}
+
+.member-research p {
+    font-size: 15px;
+    line-height: 1.4;
+    color: #475569;
+}
+
+.member-email {
+    font-size: 14px;
+    color: var(--secondary);
+    overflow-wrap: anywhere;
+}
+
+.member-email:hover {
+    text-decoration: underline;
+}
+
+/* ALUMNI */
+
+.alumni-page {
+    min-height: 55vh;
+    padding-bottom: 120px;
+}
+
+.alumni-group {
+    margin-bottom: 65px;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 55px 20px;
+    font-size: 16px;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border);
+}
+
+/* MEMBERS RESPONSIVE */
+
+@media screen and (max-width: 1050px) {
+    .members-grid {
+        column-gap: 35px;
+    }
+    .student-photo {
+        width: 115px;
+    }
+    .member-card {
+        gap: 20px;
+    }
+    .professor-profile {
+        gap: 50px;
+    }
+    .professor-photo {
+        width: 220px;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .members-grid {
+        grid-template-columns: 1fr;
+        row-gap: 45px;
+    }
+    .student-photo {
+        width: 145px;
+    }
+    .professor-profile {
+        gap: 35px;
+    }
+    .professor-info h2 {
+        font-size: 30px;
+    }
+    .cv-item {
+        grid-template-columns: 170px 1fr;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .page-heading {
+        padding: 50px 0 45px;
+    }
+    .page-heading h1 {
+        font-size: 34px;
+    }
+    .page-heading::after {
+        width: 35px;
+        margin-top: 16px;
+    }
+    .members-tabs {
+        gap: 8px;
+        margin-bottom: 36px;
+        display: grid;
+        grid-template-columns: 1fr 1.5fr 0.85fr;
+    }
+    .members-tabs a {
+        font-size: 14px;
+        padding: 0 4px;
+        white-space: normal;
+        text-align: center;
+        line-height: 1.25;
+    }
+    .professor-profile {
+        padding: 28px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        margin-bottom: 60px;
+    }
+    .professor-photo {
+        width: 190px;
+        margin: 0 auto;
+    }
+    .profile-contact {
+        grid-template-columns: 60px minmax(0, 1fr);
+        overflow-wrap: anywhere;
+    }
+    .professor-info {
+        width: 100%;
+    }
+    .professor-info h2 {
+        font-size: 28px;
+    }
+    .members-section-title {
+        font-size: 24px;
+    }
+    .cv-section {
+        margin-top: 50px;
+    }
+    .cv-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 22px 0;
+    }
+    .cv-content h3 {
+        font-size: 17px;
+    }
+    .student-photo {
+        width: clamp(86px, 24vw, 120px);
+    }
+    .student-photo span {
+        font-size: 25px;
+    }
+    .member-card {
+        gap: 16px;
+        padding-inline: 0;
+    }
+    .member-info h3 {
+        font-size: 20px;
+    }
+    .member-group {
+        margin-bottom: 65px;
+    }
+    .professor-page,
+    .current-page,
+    .alumni-page {
+        padding-bottom: 80px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .member-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .student-photo {
+        width: 130px;
+    }
+    .members-tabs {
+        gap: 6px;
+    }
+}
