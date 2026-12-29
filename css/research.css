@@ -660,7 +660,7 @@ html:has(.research-detail[open]) {
 .detail-text .associated-member {
     margin-top: 12px;
 
-    color: #08736F;
+    color: var(--ink);
 
     font-weight: 600;
     line-height: 1.6;
