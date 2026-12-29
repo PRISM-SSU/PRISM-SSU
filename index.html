@@ -1,206 +1,176 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>PRISM Lab | Soongsil University</title>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>PRISM Lab | Soongsil University</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+            rel="stylesheet"
+        />
 
-    <!-- Pretendard -->
-    <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+        <!-- Pretendard -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css"
+        />
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/common.css?v=3">
-    <link rel="stylesheet" href="css/home.css?v=1">
-    <script src="js/common.js?v=2" defer></script>
-    <script src="js/home.js?v=1" defer></script>
-    <script src="js/research.js?v=5" defer></script>
-</head>
-<body data-page="home">
-    <header class="header" id="shared-header">
-        <a href="index.html">PRISM Lab</a>
-    </header>
+        <!-- CSS -->
+        <link rel="stylesheet" href="css/common.css?v=11" />
+        <link rel="stylesheet" href="css/home.css?v=10" />
+        <script src="js/common.js?v=10" defer></script>
+        <script src="js/home.js?v=10" defer></script>
+        <script src="js/research.js?v=10" defer></script>
+        <script src="js/news.js?v=10" defer></script>
+    </head>
+    <body data-page="home">
+        <header class="header" id="shared-header">
+            <a href="index.html">PRISM Lab</a>
+        </header>
 
-    <!-- ========================================
-         02. INTRO
-    ========================================= -->
-    <section id="intro">
-        <canvas id="network" aria-hidden="true"></canvas>
-        <div class="intro-content">
-            <p class="intro-subtitle">
-                HWJ's GROUP
-            </p>
-            <h1>
-                Welcome to <span>PRISM Lab<b>.</b></span>
-            </h1>
-        </div>
-    </section>
-
-    <!-- ========================================
-         03. MAIN CONTENT
-    ========================================= -->
-    <main>
-
-        <!-- About PRISM -->
-        <section class="about section-container">
-            <div class="about-text">
-                <p class="section-label">
-                    ABOUT PRISM
-                </p>
-                <h2>
-                    Process Integration &<br>
-                    Systems Modeling Laboratory
-                </h2>
-                <p class="description">
-                    Our team, PRISM develops <strong>physics-based modeling</strong>, <strong>process evaluation</strong>,
-                    <strong>optimization</strong>, and <strong>machine learning</strong>
-                    methods for sustainable chemical and energy systems.
-                </p>
-                <p class="description">
-                    By integrating process simulation with <strong>Artificial Intelligence (AI)</strong> and
-                    <strong>Machine Learning (ML)</strong> approaches, we aim to improve the performance and
-                    practical scalability of sustainable and advanced chemical-/bio-processes.
-                </p>
-            </div>
-
-            <!-- Laboratory Logo -->
-            <div class="about-logo">
-                <img src="images/logo/Logo_full.webp"
-                     alt="Process Integration and Systems Modeling Laboratory">
+        <!-- INTRO -->
+        <section id="intro">
+            <canvas id="network" aria-hidden="true"></canvas>
+            <div class="intro-content">
+                <p class="intro-subtitle">HWJ's GROUP</p>
+                <h1>
+                    Welcome to <span>PRISM Lab<b>.</b></span>
+                </h1>
             </div>
         </section>
 
-        <!-- ========================================
-             04. POSITIONS AVAILABLE
-        ========================================= -->
-        <section class="positions section-container">
-            <div class="positions-box">
-                <div>
-                    <h3>
-                        Positions Available
-                    </h3>
-                    <p lang="ko">
-                        PRISM 연구실에서 함께 연구할 대학원생 및
-                        학부연구생을 모집합니다.
+        <!-- MAIN CONTENT -->
+        <main>
+            <!-- About PRISM -->
+            <section class="about section-container">
+                <div class="about-text">
+                    <p class="section-label">ABOUT PRISM</p>
+                    <h2>
+                        Process Integration &<br />
+                        Systems Modeling Laboratory
+                    </h2>
+                    <p class="description">
+                        Our team, PRISM develops <strong>physics-based modeling</strong>,
+                        <strong>process evaluation</strong>, <strong>optimization</strong>, and
+                        <strong>machine learning</strong>
+                        methods for sustainable chemical and energy systems.
+                    </p>
+                    <p class="description">
+                        By integrating process simulation with
+                        <strong>Artificial Intelligence (AI)</strong> and
+                        <strong>Machine Learning (ML)</strong> approaches, we aim to improve the
+                        performance and practical scalability of sustainable and advanced
+                        chemical-/bio-processes.
                     </p>
                 </div>
-                <a href="contact.html"
-                   class="contact-button">
-                    Contact Us
-                    <span>↗</span>
-                </a>
-            </div>
-        </section>
 
-        <!-- ========================================
-             05. RESEARCH
-        ========================================= -->
-        <section id="research"
-                 class="research section-container">
-            <div class="section-header">
-                <h2 class="section-title">
-                    Research
-                </h2>
-                <a data-research-link href="research.html"
-                   class="more-link">
-                    See Full Research Scope ↗
-                </a>
-            </div>
-            <div class="research-grid">
+                <!-- Laboratory Logo -->
+                <div class="about-logo">
+                    <img
+                        src="images/logo/Logo_full.webp"
+                        alt="Process Integration and Systems Modeling Laboratory"
+                    />
+                </div>
+            </section>
 
-                <!-- Research 01 -->
-                <article class="research-card">
-                    <div class="research-graphic graphic-one">
-                        <svg viewBox="0 0 320 180"
-                             aria-hidden="true">
-                            <g fill="none"
-                               stroke="currentColor"
-                               stroke-width="1.5">
-                                <rect x="55" y="65"
-                                      width="45" height="60"
-                                      rx="6"/>
-                                <rect x="140" y="30"
-                                      width="40" height="120"
-                                      rx="15"/>
-                                <rect x="225" y="65"
-                                      width="45" height="60"
-                                      rx="6"/>
-                                <path d="M15 95 H55
-                                         M100 95 H140
-                                         M180 95 H225
-                                         M270 95 H305"/>
-                                <path d="M160 30 V15 H77 V65"/>
-                                <path d="M160 150 V165 H248 V125"/>
-                                <path d="M140 60 H180
-                                         M140 80 H180
-                                         M140 100 H180
-                                         M140 120 H180"/>
-                            </g>
-                        </svg>
-                    </div>
-                    <div class="research-info">
-                        <span>01</span>
-                        <h3>Process Modeling</h3>
-                    </div>
-                </article>
-
-                <!-- Research 02 -->
-                <article class="research-card">
-                    <div class="research-graphic graphic-two">
-                        <svg viewBox="0 0 320 180"
-                             aria-hidden="true">
-                            <g fill="none"
-                               stroke="currentColor"
-                               stroke-width="1.4"
-                               transform="rotate(-25 160 90)">
-                                <ellipse cx="160" cy="90"
-                                         rx="125" ry="65"/>
-                                <ellipse cx="160" cy="90"
-                                         rx="105" ry="54"/>
-                                <ellipse cx="160" cy="90"
-                                         rx="85" ry="43"/>
-                                <ellipse cx="160" cy="90"
-                                         rx="65" ry="32"/>
-                                <ellipse cx="160" cy="90"
-                                         rx="45" ry="21"/>
-                                <ellipse cx="160" cy="90"
-                                         rx="25" ry="10"/>
-                            </g>
-                            <path d="M55 34 L120 135
-                                     L195 60 L160 90"
-                                  fill="none"
-                                  stroke="#40B8B5"
-                                  stroke-width="2.5"/>
-                            <circle cx="160" cy="90"
-                                    r="5"
-                                    fill="#40B8B5"/>
-                        </svg>
-                    </div>
-                    <div class="research-info">
-                        <span>02</span>
-                        <h3>Optimization &amp; ML</h3>
+            <!-- POSITIONS AVAILABLE -->
+            <section class="positions section-container">
+                <div class="positions-box">
+                    <div>
+                        <h3>Positions Available</h3>
+                        <p lang="ko">
+                            PRISM 연구실에서 함께 연구할 대학원생 및 학부연구생을 모집합니다.
                         </p>
                     </div>
-                </article>
+                    <a href="contact.html" class="contact-button">
+                        Contact Us
+                        <span>↗</span>
+                    </a>
+                </div>
+            </section>
 
-                <!-- Research 03 -->
-                <article class="research-card">
-                    <div class="research-graphic graphic-three">
-                        <svg viewBox="0 0 320 180"
-                             aria-hidden="true">
-                            <g stroke="currentColor"
-                               stroke-width="1.2"
-                               opacity="0.65">
-                                <path d="M65 50 L160 25
+            <!-- RESEARCH -->
+            <section id="research" class="research section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Research</h2>
+                    <a href="research.html" class="more-link"> See Full Research Scope ↗ </a>
+                </div>
+                <div class="research-grid">
+                    <!-- Research 01 -->
+                    <article class="research-card">
+                        <div class="research-graphic graphic-one">
+                            <svg viewBox="0 0 320 180" aria-hidden="true">
+                                <g fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="55" y="65" width="45" height="60" rx="6" />
+                                    <rect x="140" y="30" width="40" height="120" rx="15" />
+                                    <rect x="225" y="65" width="45" height="60" rx="6" />
+                                    <path
+                                        d="M15 95 H55
+                                         M100 95 H140
+                                         M180 95 H225
+                                         M270 95 H305"
+                                    />
+                                    <path d="M160 30 V15 H77 V65" />
+                                    <path d="M160 150 V165 H248 V125" />
+                                    <path
+                                        d="M140 60 H180
+                                         M140 80 H180
+                                         M140 100 H180
+                                         M140 120 H180"
+                                    />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="research-info">
+                            <span>01</span>
+                            <h3>Process Modeling</h3>
+                        </div>
+                    </article>
+
+                    <!-- Research 02 -->
+                    <article class="research-card">
+                        <div class="research-graphic graphic-two">
+                            <svg viewBox="0 0 320 180" aria-hidden="true">
+                                <g
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.4"
+                                    transform="rotate(-25 160 90)"
+                                >
+                                    <ellipse cx="160" cy="90" rx="125" ry="65" />
+                                    <ellipse cx="160" cy="90" rx="105" ry="54" />
+                                    <ellipse cx="160" cy="90" rx="85" ry="43" />
+                                    <ellipse cx="160" cy="90" rx="65" ry="32" />
+                                    <ellipse cx="160" cy="90" rx="45" ry="21" />
+                                    <ellipse cx="160" cy="90" rx="25" ry="10" />
+                                </g>
+                                <path
+                                    d="M55 34 L120 135
+                                     L195 60 L160 90"
+                                    fill="none"
+                                    stroke="#40B8B5"
+                                    stroke-width="2.5"
+                                />
+                                <circle cx="160" cy="90" r="5" fill="#40B8B5" />
+                            </svg>
+                        </div>
+                        <div class="research-info">
+                            <span>02</span>
+                            <h3>Optimization &amp; ML</h3>
+                        </div>
+                    </article>
+
+                    <!-- Research 03 -->
+                    <article class="research-card">
+                        <div class="research-graphic graphic-three">
+                            <svg viewBox="0 0 320 180" aria-hidden="true">
+                                <g stroke="currentColor" stroke-width="1.2" opacity="0.65">
+                                    <path
+                                        d="M65 50 L160 25
                                          M65 50 L160 90
                                          M65 50 L160 155
                                          M65 130 L160 25
@@ -211,40 +181,37 @@
                                          M160 90 L255 50
                                          M160 90 L255 130
                                          M160 155 L255 50
-                                         M160 155 L255 130"/>
-                            </g>
-                            <g fill="currentColor">
-                                <circle cx="65" cy="50" r="8"/>
-                                <circle cx="65" cy="130" r="8"/>
-                                <circle cx="160" cy="25" r="8"/>
-                                <circle cx="160" cy="90" r="8"/>
-                                <circle cx="160" cy="155" r="8"/>
-                                <circle cx="255" cy="50" r="8"/>
-                                <circle cx="255" cy="130" r="8"/>
-                            </g>
-                        </svg>
-                    </div>
-                    <div class="research-info">
-                        <span>03</span>
-                        <h3>CCUS</h3>
-                    </div>
-                </article>
-            </div>
-        </section>
+                                         M160 155 L255 130"
+                                    />
+                                </g>
+                                <g fill="currentColor">
+                                    <circle cx="65" cy="50" r="8" />
+                                    <circle cx="65" cy="130" r="8" />
+                                    <circle cx="160" cy="25" r="8" />
+                                    <circle cx="160" cy="90" r="8" />
+                                    <circle cx="160" cy="155" r="8" />
+                                    <circle cx="255" cy="50" r="8" />
+                                    <circle cx="255" cy="130" r="8" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="research-info">
+                            <span>03</span>
+                            <h3>CCUS</h3>
+                        </div>
+                    </article>
+                </div>
+            </section>
 
-        <!-- ========================================
-             06. RECENT NEWS
-        ========================================= -->
-        <section id="news" class="news section-container">
-    <div class="section-header">
-        <h2 class="section-title">Recent News</h2>
-        <a href="news.html" class="more-link">View All News ↗</a>
-    </div>
-    <div class="news-list" id="recent-news"></div>
-</section>
-<script src="js/news.js?v=3" defer></script>
-    
-    </main>
-    <footer id="contact"></footer>
-</body>
+            <!-- RECENT NEWS -->
+            <section id="news" class="news section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Recent News</h2>
+                    <a href="news.html" class="more-link">View All News ↗</a>
+                </div>
+                <div class="news-list" id="recent-news"></div>
+            </section>
+        </main>
+        <footer id="contact"></footer>
+    </body>
 </html>
