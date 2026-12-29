@@ -273,10 +273,12 @@
 
     .research-filter.is-inactive {
     filter: grayscale(70%);
+    opacity: 0.4;
 }
 
 .research-filter.is-inactive:hover {
     filter: grayscale(0%);
+    opacity: 1;
 }
 
 .research-filter:focus-visible {
