@@ -1,24 +1,15 @@
-/* ========================================
-   01. GALLERY PAGE
-======================================== */
+/* GALLERY PAGE */
 
 .gallery-page {
     max-width: 1100px;
     padding-bottom: 130px;
 }
 
-.gallery-page .page-heading {
-    padding-block: 58px 48px;
-}
-
 .gallery-year + .gallery-year {
     margin-top: 70px;
 }
 
-
-/* ========================================
-   02. YEAR TITLE
-======================================== */
+/* YEAR TITLE */
 
 .gallery-year h2 {
     color: var(--primary);
@@ -27,98 +18,76 @@
     font-weight: 700;
     line-height: 1.25;
     letter-spacing: -0.03em;
-
     padding-left: 18px;
     border-left: 4px solid var(--accent);
     margin-bottom: 16px;
 }
 
-
-/* ========================================
-   03. GALLERY GRID
-======================================== */
+/* GALLERY GRID */
 
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-
     column-gap: 28px;
     row-gap: 36px;
-
     border-top: 1px solid var(--border);
     padding-top: 28px;
 }
 
-
-/* ========================================
-   04. GALLERY CARD
-======================================== */
+/* GALLERY CARD */
 
 .gallery-card {
     display: flex;
     flex-direction: column;
-
     overflow: hidden;
-    background: #FFFFFF;
-
-    border: 1px solid #DCE2EA;
+    background: #ffffff;
+    border: 1px solid #dce2ea;
     border-radius: 4px;
-
     transition:
         border-color 0.25s ease,
         box-shadow 0.25s ease;
 }
 
 .gallery-card:hover {
-    border-color: #B8C7DB;
+    border-color: #b8c7db;
     box-shadow: 0 5px 16px rgba(12, 40, 82, 0.07);
 }
 
-/* ========================================
-   05. PHOTO FRAME
-======================================== */
+/* PHOTO FRAME */
 
 .gallery-frame {
     position: relative;
     display: grid;
     place-items: center;
-
     width: 100%;
     aspect-ratio: 4 / 3;
     flex-shrink: 0;
-
     overflow: hidden;
-    background: #F1F3F6;
-
+    background: #f1f3f6;
     border-bottom: 1px solid var(--border);
 }
 
 .gallery-open {
     position: absolute;
     inset: 0;
-
     width: 100%;
     height: 100%;
-
     padding: 0;
     cursor: zoom-in;
 }
 
 .gallery-open img {
     display: block;
-
     width: 100%;
     height: 100%;
-
     object-fit: contain;
     object-position: center center;
 }
 
-
 /* Logo Image */
 
 .gallery-frame.is-logo {
-    background: #FFFFFF;
+    background: #ffffff;
 }
 
 .gallery-frame.is-logo img {
@@ -126,50 +95,40 @@
     padding: 12%;
 }
 
-
 /* Missing Image */
 
 .gallery-empty {
-    font-family: 'Pretendard', sans-serif;
+    font-family: "Pretendard", sans-serif;
     font-size: 15px;
     font-weight: 500;
-    color: #60728A;
+    color: #60728a;
     text-align: center;
 }
 
-/* ========================================
-   06. EVENT INFORMATION
-======================================== */
+/* EVENT INFORMATION */
 
 .gallery-info {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-
     flex: 1;
     padding: 18px 20px 20px;
-
     text-align: left;
 }
-
 
 /* Event Date */
 
 .gallery-date {
     display: block;
-
     font-family: var(--font-heading);
     font-size: 14px;
     font-weight: 600;
     line-height: 1.5;
     letter-spacing: 0.01em;
-
-    color: #08736F;
-
+    color: #08736f;
     margin-bottom: 5px;
     font-variant-numeric: tabular-nums;
 }
-
 
 /* English Title */
 
@@ -179,71 +138,54 @@
     font-weight: 700;
     line-height: 1.4;
     letter-spacing: -0.025em;
-
     color: var(--primary);
-
     margin: 0;
     overflow-wrap: anywhere;
 }
 
-
 /* Korean Description */
 
 .gallery-info p {
-    font-family: 'Pretendard', sans-serif;
+    font-family: "Pretendard", sans-serif;
     font-size: 15px;
     font-weight: 400;
     line-height: 1.6;
     letter-spacing: -0.01em;
-
-    color: #64748B;
-
+    color: #64748b;
     margin-top: 6px;
-
     word-break: keep-all;
     overflow-wrap: anywhere;
 }
 
-
 /* Events without English Title */
 
 .gallery-info h3[lang="ko"] {
-    font-family: 'Pretendard', sans-serif;
+    font-family: "Pretendard", sans-serif;
     font-size: 19px;
     font-weight: 700;
     color: var(--primary);
 }
 
-/* ========================================
-   07. PHOTO COUNTER
-======================================== */
+/* PHOTO COUNTER */
 
 .gallery-counter {
     position: absolute;
     right: 12px;
     bottom: 12px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     padding: 4px 10px;
-
     background: rgba(12, 30, 52, 0.68);
     border-radius: 20px;
-
     font-family: var(--font-heading);
     font-size: 11.5px;
     font-weight: 600;
-    color: #FFFFFF;
-
+    color: #ffffff;
     pointer-events: none;
 }
 
-
-/* ========================================
-   08. NAVIGATION BUTTONS
-======================================== */
+/* NAVIGATION BUTTONS */
 
 .gallery-prev,
 .gallery-next,
@@ -251,16 +193,12 @@
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-
     width: 38px;
     height: 38px;
-
     border-radius: 50%;
     background: rgba(12, 30, 52, 0.65);
-
-    color: #FFFFFF;
+    color: #ffffff;
     font-size: 26px;
-
     transition:
         opacity 0.25s ease,
         background 0.25s ease;
@@ -284,13 +222,10 @@
 .gallery-next::before {
     content: "";
     display: block;
-
     width: 10px;
     height: 10px;
-
-    border: solid #FFFFFF;
+    border: solid #ffffff;
     border-width: 2px 2px 0 0;
-
     margin: auto;
     transform: translateX(-2px) rotate(45deg);
 }
@@ -298,7 +233,6 @@
 .gallery-prev::before {
     transform: translateX(2px) rotate(-135deg);
 }
-
 
 /* Show arrows on hover */
 
@@ -321,10 +255,7 @@
     outline-offset: -3px;
 }
 
-
-/* ========================================
-   09. PHOTO POPUP
-======================================== */
+/* PHOTO POPUP */
 
 html:has(#gallery-viewer[open]) {
     overflow: hidden;
@@ -333,41 +264,34 @@ html:has(#gallery-viewer[open]) {
 #gallery-viewer {
     margin: auto;
     padding: 52px 0 0;
-
     width: 96vw;
     max-width: 96vw;
     max-height: 98dvh;
-
     border: none;
     background: transparent;
-    color: #FFFFFF;
+    color: #ffffff;
 }
 
 #gallery-viewer::backdrop {
-    background: rgba(4, 15, 34, 0.90);
+    background: rgba(4, 15, 34, 0.9);
 }
 
 #gallery-viewer img {
     display: block;
-
     width: 100%;
     height: 78dvh;
-
     object-fit: contain;
     object-position: center;
-
     cursor: zoom-out;
 }
 
 #gallery-viewer p {
     padding: 16px;
-
     font-size: 16px;
     font-weight: 500;
     line-height: 1.5;
-
     text-align: center;
-    color: #FFFFFF;
+    color: #ffffff;
 }
 
 #gallery-viewer .gallery-prev,
@@ -380,16 +304,12 @@ html:has(#gallery-viewer[open]) {
     right: 12px;
     top: 2px;
     transform: none;
-
     width: 42px;
     height: 42px;
     font-size: 30px;
 }
 
-
-/* ========================================
-   10. RESPONSIVE
-======================================== */
+/* RESPONSIVE */
 
 @media (max-width: 1024px) {
     .gallery-grid {
@@ -397,7 +317,7 @@ html:has(#gallery-viewer[open]) {
     }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 640px) {
     .gallery-page {
         padding-bottom: 64px;
     }
@@ -422,5 +342,31 @@ html:has(#gallery-viewer[open]) {
 
     .gallery-info p {
         font-size: 15px;
+    }
+}
+@media (pointer: coarse) {
+    .gallery-frame .gallery-prev,
+    .gallery-frame .gallery-next,
+    .gallery-close {
+        width: 44px;
+        height: 44px;
+        opacity: 1;
+    }
+}
+@media (max-width: 760px), (max-height: 620px) {
+    #gallery-viewer[open] {
+        display: flex;
+        flex-direction: column;
+        height: 96dvh;
+    }
+    #gallery-viewer img {
+        flex: 1;
+        min-height: 0;
+        height: auto;
+    }
+    #gallery-viewer p {
+        font-size: 14px;
+        padding: 12px;
+        overflow-wrap: anywhere;
     }
 }
